@@ -1,0 +1,25 @@
+# safety_layer default parameters
+# Load with: ros2 run safety_layer <node> --ros-args --params-file config/safety_params.yaml
+
+confidence_checker:
+  ros__parameters:
+    confidence_threshold_high: 0.85   # ACCEPT if confidence >= this
+    confidence_threshold_low:  0.60   # REQUEST_REPEAT if confidence >= this
+    enable_repeat_request:     true   # false = binary accept/reject only
+    log_dir:                   "/root/safety_logs"
+    rapid_change_window_sec:   1.5    # seconds — flag rapid direction reversal
+
+safety_monitor:
+  ros__parameters:
+    obstacle_stop_dist:   0.30        # metres — emergency stop threshold
+    obstacle_warn_dist:   0.50        # metres — warning threshold
+    max_linear_vel:       0.30        # m/s — velocity cap
+    max_angular_vel:      1.00        # rad/s — angular velocity cap
+    forward_arc_deg:      30.0        # degrees either side of forward direction
+    log_dir:              "/root/safety_logs"
+
+command_validator:
+  ros__parameters:
+    log_dir:              "/root/safety_logs"
+    command_duration_sec: 0.50        # seconds to apply velocity before stopping
+    feedback_enabled:     true        # publish user feedback messages

@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>safety_layer</name>
+  <version>0.1.0</version>
+  <description>
+    Phase 5: Safety-aware voice command interpreter for VRC robot navigation.
+    Implements confidence-based filtering, SNR-aware dynamic thresholds,
+    obstacle-aware command validation, and safety event logging.
+  </description>
+
+  <maintainer email="m.naeem@stud.fra-uas.de">VRC Group 2</maintainer>
+  <license>MIT</license>
+
+  <depend>rclpy</depend>
+  <depend>std_msgs</depend>
+  <depend>sensor_msgs</depend>
+  <depend>geometry_msgs</depend>
+  <depend>nav_msgs</depend>
+
+  <test_depend>ament_copyright</test_depend>
+  <test_depend>ament_flake8</test_depend>
+  <test_depend>ament_pep257</test_depend>
+  <test_depend>python3-pytest</test_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

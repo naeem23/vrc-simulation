@@ -1,0 +1,241 @@
+filename,ground_truth,recognized,is_correct,wer,accuracy,confidence,latency_ms,noise_type,snr_db,command,take
+backward_1_crowd_snr-5db.wav,backward,well,False,1.0,0.0,0.628672,360.3630065917969,crowd,-5,backward,1
+backward_1_crowd_snr0db.wav,backward,well,False,1.0,0.0,0.463816,310.72282791137695,crowd,0,backward,1
+backward_1_crowd_snr10db.wav,backward,marc web,False,2.0,0.0,0.4625055,298.33173751831055,crowd,10,backward,1
+backward_1_crowd_snr20db.wav,backward,marc webb,False,2.0,0.0,0.662267,298.6950874328613,crowd,20,backward,1
+backward_1_machine_snr-5db.wav,backward,when,False,1.0,0.0,1.0,209.3651294708252,machine,-5,backward,1
+backward_1_machine_snr0db.wav,backward,when,False,1.0,0.0,0.850776,233.2913875579834,machine,0,backward,1
+backward_1_machine_snr10db.wav,backward,marc webb,False,2.0,0.0,0.719353,374.8645782470703,machine,10,backward,1
+backward_1_machine_snr20db.wav,backward,mark lead,False,2.0,0.0,0.58282,341.6743278503418,machine,20,backward,1
+backward_1_office_snr-5db.wav,backward,marc webb,False,2.0,0.0,0.374573,305.59444427490234,office,-5,backward,1
+backward_1_office_snr0db.wav,backward,web,False,1.0,0.0,0.264273,286.761999130249,office,0,backward,1
+backward_1_office_snr10db.wav,backward,mark lead,False,2.0,0.0,0.4007805,329.8017978668213,office,10,backward,1
+backward_1_office_snr20db.wav,backward,lead,False,1.0,0.0,0.63623,364.16172981262207,office,20,backward,1
+backward_1_street_snr-5db.wav,backward,with,False,1.0,0.0,0.680537,253.13282012939453,street,-5,backward,1
+backward_1_street_snr0db.wav,backward,web,False,1.0,0.0,0.384755,248.74615669250488,street,0,backward,1
+backward_1_street_snr10db.wav,backward,marc webb,False,2.0,0.0,0.466129,358.86645317077637,street,10,backward,1
+backward_1_street_snr20db.wav,backward,marc webb,False,2.0,0.0,0.530518,424.15308952331543,street,20,backward,1
+backward_2_crowd_snr-5db.wav,backward,well,False,1.0,0.0,1.0,318.6032772064209,crowd,-5,backward,2
+backward_2_crowd_snr0db.wav,backward,well,False,1.0,0.0,0.478847,319.90575790405273,crowd,0,backward,2
+backward_2_crowd_snr10db.wav,backward,the web,False,2.0,0.0,0.5177095,300.82178115844727,crowd,10,backward,2
+backward_2_crowd_snr20db.wav,backward,marc webb,False,2.0,0.0,0.6668825,286.56697273254395,crowd,20,backward,2
+backward_2_machine_snr-5db.wav,backward,when,False,1.0,0.0,1.0,187.91580200195312,machine,-5,backward,2
+backward_2_machine_snr0db.wav,backward,when,False,1.0,0.0,0.872771,227.66971588134766,machine,0,backward,2
+backward_2_machine_snr10db.wav,backward,marc webb,False,2.0,0.0,0.573652,327.146053314209,machine,10,backward,2
+backward_2_machine_snr20db.wav,backward,mark lead,False,2.0,0.0,0.6158915,331.1142921447754,machine,20,backward,2
+backward_2_office_snr-5db.wav,backward,web,False,1.0,0.0,0.449402,211.04955673217773,office,-5,backward,2
+backward_2_office_snr0db.wav,backward,back when,False,2.0,0.0,0.44876400000000005,365.72861671447754,office,0,backward,2
+backward_2_office_snr10db.wav,backward,the lead,False,2.0,0.0,0.380078,378.8001537322998,office,10,backward,2
+backward_2_office_snr20db.wav,backward,the lead,False,2.0,0.0,0.420103,344.2730903625488,office,20,backward,2
+backward_2_street_snr-5db.wav,backward,well,False,1.0,0.0,0.607561,259.3872547149658,street,-5,backward,2
+backward_2_street_snr0db.wav,backward,web,False,1.0,0.0,0.412042,256.7009925842285,street,0,backward,2
+backward_2_street_snr10db.wav,backward,marc webb,False,2.0,0.0,0.689583,319.6077346801758,street,10,backward,2
+backward_2_street_snr20db.wav,backward,marc webb,False,2.0,0.0,0.713723,366.1530017852783,street,20,backward,2
+backward_3_crowd_snr-5db.wav,backward,well,False,1.0,0.0,1.0,257.1859359741211,crowd,-5,backward,3
+backward_3_crowd_snr0db.wav,backward,web,False,1.0,0.0,0.591679,340.52085876464844,crowd,0,backward,3
+backward_3_crowd_snr10db.wav,backward,the web,False,2.0,0.0,0.7663055000000001,243.19052696228027,crowd,10,backward,3
+backward_3_crowd_snr20db.wav,backward,marc webb,False,2.0,0.0,0.870608,268.51344108581543,crowd,20,backward,3
+backward_3_machine_snr-5db.wav,backward,when,False,1.0,0.0,0.870611,194.77462768554688,machine,-5,backward,3
+backward_3_machine_snr0db.wav,backward,back when,False,2.0,0.0,0.758022,290.20190238952637,machine,0,backward,3
+backward_3_machine_snr10db.wav,backward,marc webb,False,2.0,0.0,0.753919,393.17965507507324,machine,10,backward,3
+backward_3_machine_snr20db.wav,backward,mark lead,False,2.0,0.0,0.522084,354.3510437011719,machine,20,backward,3
+backward_3_office_snr-5db.wav,backward,web,False,1.0,0.0,0.534965,288.0983352661133,office,-5,backward,3
+backward_3_office_snr0db.wav,backward,marc webb,False,2.0,0.0,0.507783,368.175745010376,office,0,backward,3
+backward_3_office_snr10db.wav,backward,mark lead,False,2.0,0.0,0.40726450000000003,362.69140243530273,office,10,backward,3
+backward_3_office_snr20db.wav,backward,the lead,False,2.0,0.0,0.4740405,365.16284942626953,office,20,backward,3
+backward_3_street_snr-5db.wav,backward,web,False,1.0,0.0,0.49664,243.2541847229004,street,-5,backward,3
+backward_3_street_snr0db.wav,backward,well,False,1.0,0.0,0.421367,223.7703800201416,street,0,backward,3
+backward_3_street_snr10db.wav,backward,marc webb,False,2.0,0.0,0.701934,359.5716953277588,street,10,backward,3
+backward_3_street_snr20db.wav,backward,marc webb,False,2.0,0.0,0.549069,367.0039176940918,street,20,backward,3
+forward_1_crowd_snr-5db.wav,forward,,False,1.0,0.0,0.0,229.04253005981445,crowd,-5,forward,1
+forward_1_crowd_snr0db.wav,forward,web,False,1.0,0.0,0.481736,223.4508991241455,crowd,0,forward,1
+forward_1_crowd_snr10db.wav,forward,the web,False,2.0,0.0,0.8128105,336.0579013824463,crowd,10,forward,1
+forward_1_crowd_snr20db.wav,forward,forward,True,0.0,1.0,0.738159,263.31400871276855,crowd,20,forward,1
+forward_1_machine_snr-5db.wav,forward,more when,False,2.0,0.0,0.7282755000000001,353.5177707672119,machine,-5,forward,1
+forward_1_machine_snr0db.wav,forward,the web,False,2.0,0.0,0.385915,404.5255184173584,machine,0,forward,1
+forward_1_machine_snr10db.wav,forward,the web,False,2.0,0.0,0.450538,378.4670829772949,machine,10,forward,1
+forward_1_machine_snr20db.wav,forward,the forward,False,1.0,1.0,0.440453,375.86283683776855,machine,20,forward,1
+forward_1_office_snr-5db.wav,forward,oh well,False,2.0,0.0,0.5544305,357.18512535095215,office,-5,forward,1
+forward_1_office_snr0db.wav,forward,oh well,False,2.0,0.0,1.0,255.76448440551758,office,0,forward,1
+forward_1_office_snr10db.wav,forward,for lead,False,2.0,0.0,0.399847,361.24300956726074,office,10,forward,1
+forward_1_office_snr20db.wav,forward,forward,True,0.0,1.0,1.0,331.8493366241455,office,20,forward,1
+forward_1_street_snr-5db.wav,forward,well,False,1.0,0.0,0.578252,323.55499267578125,street,-5,forward,1
+forward_1_street_snr0db.wav,forward,oh well,False,2.0,0.0,0.8267165000000001,311.2061023712158,street,0,forward,1
+forward_1_street_snr10db.wav,forward,oh well,False,2.0,0.0,0.598827,343.1413173675537,street,10,forward,1
+forward_1_street_snr20db.wav,forward,for when,False,2.0,0.0,0.3870025,338.4420871734619,street,20,forward,1
+forward_2_crowd_snr-5db.wav,forward,that,False,1.0,0.0,0.355163,206.33816719055176,crowd,-5,forward,2
+forward_2_crowd_snr0db.wav,forward,well,False,1.0,0.0,0.674012,251.93285942077637,crowd,0,forward,2
+forward_2_crowd_snr10db.wav,forward,the web,False,2.0,0.0,0.6497865,332.9658508300781,crowd,10,forward,2
+forward_2_crowd_snr20db.wav,forward,web,False,1.0,0.0,0.581347,308.6230754852295,crowd,20,forward,2
+forward_2_machine_snr-5db.wav,forward,more when,False,2.0,0.0,0.7219495,373.04067611694336,machine,-5,forward,2
+forward_2_machine_snr0db.wav,forward,when,False,1.0,0.0,0.627337,387.6798152923584,machine,0,forward,2
+forward_2_machine_snr10db.wav,forward,the wet,False,2.0,0.0,0.7929115,395.66898345947266,machine,10,forward,2
+forward_2_machine_snr20db.wav,forward,forward,True,0.0,1.0,0.468354,361.9344234466553,machine,20,forward,2
+forward_2_office_snr-5db.wav,forward,well,False,1.0,0.0,0.735434,323.8334655761719,office,-5,forward,2
+forward_2_office_snr0db.wav,forward,oh well,False,2.0,0.0,0.476749,424.46279525756836,office,0,forward,2
+forward_2_office_snr10db.wav,forward,forward,True,0.0,1.0,1.0,317.9166316986084,office,10,forward,2
+forward_2_office_snr20db.wav,forward,forward,True,0.0,1.0,1.0,362.39004135131836,office,20,forward,2
+forward_2_street_snr-5db.wav,forward,well,False,1.0,0.0,0.550269,310.4550838470459,street,-5,forward,2
+forward_2_street_snr0db.wav,forward,oh well,False,2.0,0.0,0.831222,277.8506278991699,street,0,forward,2
+forward_2_street_snr10db.wav,forward,oh well,False,2.0,0.0,0.951065,352.65421867370605,street,10,forward,2
+forward_2_street_snr20db.wav,forward,oh well,False,2.0,0.0,0.6253249999999999,320.8951950073242,street,20,forward,2
+forward_3_crowd_snr-5db.wav,forward,well,False,1.0,0.0,0.576331,269.41442489624023,crowd,-5,forward,3
+forward_3_crowd_snr0db.wav,forward,web,False,1.0,0.0,0.453629,447.71456718444824,crowd,0,forward,3
+forward_3_crowd_snr10db.wav,forward,the web,False,2.0,0.0,1.0,324.13339614868164,crowd,10,forward,3
+forward_3_crowd_snr20db.wav,forward,forward,True,0.0,1.0,1.0,305.8018684387207,crowd,20,forward,3
+forward_3_machine_snr-5db.wav,forward,more when,False,2.0,0.0,0.701888,387.1800899505615,machine,-5,forward,3
+forward_3_machine_snr0db.wav,forward,though when,False,2.0,0.0,0.542679,349.0285873413086,machine,0,forward,3
+forward_3_machine_snr10db.wav,forward,the web,False,2.0,0.0,0.539895,382.3866844177246,machine,10,forward,3
+forward_3_machine_snr20db.wav,forward,the forward,False,1.0,1.0,0.46075200000000005,430.1755428314209,machine,20,forward,3
+forward_3_office_snr-5db.wav,forward,oh well,False,2.0,0.0,0.7382015,332.5662612915039,office,-5,forward,3
+forward_3_office_snr0db.wav,forward,oh well,False,2.0,0.0,0.778932,388.26465606689453,office,0,forward,3
+forward_3_office_snr10db.wav,forward,forward,True,0.0,1.0,0.596438,341.4292335510254,office,10,forward,3
+forward_3_office_snr20db.wav,forward,forward,True,0.0,1.0,1.0,325.24776458740234,office,20,forward,3
+forward_3_street_snr-5db.wav,forward,well,False,1.0,0.0,0.645056,262.33386993408203,street,-5,forward,3
+forward_3_street_snr0db.wav,forward,oh well,False,2.0,0.0,0.8100685,336.1203670501709,street,0,forward,3
+forward_3_street_snr10db.wav,forward,oh well,False,2.0,0.0,1.0,303.1482696533203,street,10,forward,3
+forward_3_street_snr20db.wav,forward,forward,True,0.0,1.0,0.399456,379.10914421081543,street,20,forward,3
+left_1_crowd_snr-5db.wav,left,left,True,0.0,1.0,0.791442,231.99939727783203,crowd,-5,left,1
+left_1_crowd_snr0db.wav,left,left,True,0.0,1.0,0.896443,250.9591579437256,crowd,0,left,1
+left_1_crowd_snr10db.wav,left,left,True,0.0,1.0,0.910371,227.94246673583984,crowd,10,left,1
+left_1_crowd_snr20db.wav,left,left,True,0.0,1.0,0.723034,306.77199363708496,crowd,20,left,1
+left_1_machine_snr-5db.wav,left,them,False,1.0,0.0,0.764308,194.96393203735352,machine,-5,left,1
+left_1_machine_snr0db.wav,left,them,False,1.0,0.0,1.0,205.01470565795898,machine,0,left,1
+left_1_machine_snr10db.wav,left,the amd,False,2.0,0.0,0.7058960000000001,316.50662422180176,machine,10,left,1
+left_1_machine_snr20db.wav,left,left,True,0.0,1.0,0.531529,290.7290458679199,machine,20,left,1
+left_1_office_snr-5db.wav,left,that,False,1.0,0.0,0.797553,262.53318786621094,office,-5,left,1
+left_1_office_snr0db.wav,left,that,False,1.0,0.0,1.0,259.6604824066162,office,0,left,1
+left_1_office_snr10db.wav,left,left,True,0.0,1.0,1.0,408.9164733886719,office,10,left,1
+left_1_office_snr20db.wav,left,left,True,0.0,1.0,0.839921,347.3048210144043,office,20,left,1
+left_1_street_snr-5db.wav,left,that,False,1.0,0.0,1.0,191.04671478271484,street,-5,left,1
+left_1_street_snr0db.wav,left,that,False,1.0,0.0,1.0,190.84644317626953,street,0,left,1
+left_1_street_snr10db.wav,left,that,False,1.0,0.0,1.0,273.90360832214355,street,10,left,1
+left_1_street_snr20db.wav,left,left,True,0.0,1.0,0.853606,224.1370677947998,street,20,left,1
+left_2_crowd_snr-5db.wav,left,that,False,1.0,0.0,1.0,194.46754455566406,crowd,-5,left,2
+left_2_crowd_snr0db.wav,left,that,False,1.0,0.0,1.0,215.42811393737793,crowd,0,left,2
+left_2_crowd_snr10db.wav,left,left,True,0.0,1.0,0.717963,268.0315971374512,crowd,10,left,2
+left_2_crowd_snr20db.wav,left,left,True,0.0,1.0,0.745825,350.8131504058838,crowd,20,left,2
+left_2_machine_snr-5db.wav,left,them,False,1.0,0.0,0.88254,206.76660537719727,machine,-5,left,2
+left_2_machine_snr0db.wav,left,them,False,1.0,0.0,1.0,200.5774974822998,machine,0,left,2
+left_2_machine_snr10db.wav,left,the amd,False,2.0,0.0,0.949715,291.67866706848145,machine,10,left,2
+left_2_machine_snr20db.wav,left,left,True,0.0,1.0,0.685506,279.65831756591797,machine,20,left,2
+left_2_office_snr-5db.wav,left,that,False,1.0,0.0,0.815918,203.45735549926758,office,-5,left,2
+left_2_office_snr0db.wav,left,left,True,0.0,1.0,0.738294,243.35861206054688,office,0,left,2
+left_2_office_snr10db.wav,left,left,True,0.0,1.0,1.0,359.94958877563477,office,10,left,2
+left_2_office_snr20db.wav,left,left,True,0.0,1.0,0.836567,359.2875003814697,office,20,left,2
+left_2_street_snr-5db.wav,left,them,False,1.0,0.0,0.706097,211.1971378326416,street,-5,left,2
+left_2_street_snr0db.wav,left,that,False,1.0,0.0,1.0,192.08765029907227,street,0,left,2
+left_2_street_snr10db.wav,left,that,False,1.0,0.0,1.0,267.55595207214355,street,10,left,2
+left_2_street_snr20db.wav,left,left,True,0.0,1.0,0.632158,220.25036811828613,street,20,left,2
+left_3_crowd_snr-5db.wav,left,left,True,0.0,1.0,0.750514,225.12149810791016,crowd,-5,left,3
+left_3_crowd_snr0db.wav,left,the left,False,1.0,1.0,0.753753,239.0453815460205,crowd,0,left,3
+left_3_crowd_snr10db.wav,left,left,True,0.0,1.0,0.815803,270.14636993408203,crowd,10,left,3
+left_3_crowd_snr20db.wav,left,left,True,0.0,1.0,1.0,312.05272674560547,crowd,20,left,3
+left_3_machine_snr-5db.wav,left,them,False,1.0,0.0,1.0,207.808256149292,machine,-5,left,3
+left_3_machine_snr0db.wav,left,them,False,1.0,0.0,1.0,199.4633674621582,machine,0,left,3
+left_3_machine_snr10db.wav,left,the amd,False,2.0,0.0,0.8786039999999999,307.6908588409424,machine,10,left,3
+left_3_machine_snr20db.wav,left,left,True,0.0,1.0,0.620882,314.4516944885254,machine,20,left,3
+left_3_office_snr-5db.wav,left,that,False,1.0,0.0,0.775849,227.5090217590332,office,-5,left,3
+left_3_office_snr0db.wav,left,left,True,0.0,1.0,0.885884,305.9389591217041,office,0,left,3
+left_3_office_snr10db.wav,left,left,True,0.0,1.0,0.819128,358.5319519042969,office,10,left,3
+left_3_office_snr20db.wav,left,left,True,0.0,1.0,1.0,365.0686740875244,office,20,left,3
+left_3_street_snr-5db.wav,left,that,False,1.0,0.0,1.0,181.58364295959473,street,-5,left,3
+left_3_street_snr0db.wav,left,that,False,1.0,0.0,1.0,180.41419982910156,street,0,left,3
+left_3_street_snr10db.wav,left,that,False,1.0,0.0,1.0,257.9991817474365,street,10,left,3
+left_3_street_snr20db.wav,left,left,True,0.0,1.0,0.591926,225.6336212158203,street,20,left,3
+right_1_crowd_snr-5db.wav,right,right,True,0.0,1.0,1.0,180.0704002380371,crowd,-5,right,1
+right_1_crowd_snr0db.wav,right,right,True,0.0,1.0,1.0,296.3595390319824,crowd,0,right,1
+right_1_crowd_snr10db.wav,right,right,True,0.0,1.0,1.0,223.59919548034668,crowd,10,right,1
+right_1_crowd_snr20db.wav,right,right,True,0.0,1.0,1.0,322.5140571594238,crowd,20,right,1
+right_1_machine_snr-5db.wav,right,right,True,0.0,1.0,1.0,293.7607765197754,machine,-5,right,1
+right_1_machine_snr0db.wav,right,right,True,0.0,1.0,1.0,256.9410800933838,machine,0,right,1
+right_1_machine_snr10db.wav,right,right,True,0.0,1.0,1.0,328.6449909210205,machine,10,right,1
+right_1_machine_snr20db.wav,right,right,True,0.0,1.0,1.0,331.67195320129395,machine,20,right,1
+right_1_office_snr-5db.wav,right,right,True,0.0,1.0,1.0,329.9746513366699,office,-5,right,1
+right_1_office_snr0db.wav,right,right,True,0.0,1.0,1.0,294.02804374694824,office,0,right,1
+right_1_office_snr10db.wav,right,right,True,0.0,1.0,1.0,279.813289642334,office,10,right,1
+right_1_office_snr20db.wav,right,right,True,0.0,1.0,1.0,295.7022190093994,office,20,right,1
+right_1_street_snr-5db.wav,right,right,True,0.0,1.0,0.674715,211.11249923706055,street,-5,right,1
+right_1_street_snr0db.wav,right,right,True,0.0,1.0,1.0,282.789945602417,street,0,right,1
+right_1_street_snr10db.wav,right,right,True,0.0,1.0,1.0,259.71126556396484,street,10,right,1
+right_1_street_snr20db.wav,right,right,True,0.0,1.0,1.0,295.5636978149414,street,20,right,1
+right_2_crowd_snr-5db.wav,right,right,True,0.0,1.0,1.0,226.6678810119629,crowd,-5,right,2
+right_2_crowd_snr0db.wav,right,right,True,0.0,1.0,1.0,278.7206172943115,crowd,0,right,2
+right_2_crowd_snr10db.wav,right,right,True,0.0,1.0,1.0,322.8180408477783,crowd,10,right,2
+right_2_crowd_snr20db.wav,right,right,True,0.0,1.0,1.0,314.80908393859863,crowd,20,right,2
+right_2_machine_snr-5db.wav,right,right,True,0.0,1.0,1.0,234.63964462280273,machine,-5,right,2
+right_2_machine_snr0db.wav,right,right,True,0.0,1.0,1.0,275.59852600097656,machine,0,right,2
+right_2_machine_snr10db.wav,right,right,True,0.0,1.0,1.0,317.5930976867676,machine,10,right,2
+right_2_machine_snr20db.wav,right,right,True,0.0,1.0,1.0,344.7377681732178,machine,20,right,2
+right_2_office_snr-5db.wav,right,right,True,0.0,1.0,1.0,307.7514171600342,office,-5,right,2
+right_2_office_snr0db.wav,right,right,True,0.0,1.0,1.0,301.18775367736816,office,0,right,2
+right_2_office_snr10db.wav,right,right,True,0.0,1.0,1.0,287.0595455169678,office,10,right,2
+right_2_office_snr20db.wav,right,right,True,0.0,1.0,1.0,276.3409614562988,office,20,right,2
+right_2_street_snr-5db.wav,right,right,True,0.0,1.0,0.605723,200.31452178955078,street,-5,right,2
+right_2_street_snr0db.wav,right,right,True,0.0,1.0,1.0,214.4923210144043,street,0,right,2
+right_2_street_snr10db.wav,right,right,True,0.0,1.0,1.0,295.38679122924805,street,10,right,2
+right_2_street_snr20db.wav,right,right,True,0.0,1.0,1.0,309.340238571167,street,20,right,2
+right_3_crowd_snr-5db.wav,right,right,True,0.0,1.0,1.0,219.7244167327881,crowd,-5,right,3
+right_3_crowd_snr0db.wav,right,right,True,0.0,1.0,1.0,296.57506942749023,crowd,0,right,3
+right_3_crowd_snr10db.wav,right,right,True,0.0,1.0,1.0,308.34126472473145,crowd,10,right,3
+right_3_crowd_snr20db.wav,right,right,True,0.0,1.0,1.0,298.2959747314453,crowd,20,right,3
+right_3_machine_snr-5db.wav,right,right,True,0.0,1.0,1.0,265.79880714416504,machine,-5,right,3
+right_3_machine_snr0db.wav,right,right,True,0.0,1.0,1.0,217.67449378967285,machine,0,right,3
+right_3_machine_snr10db.wav,right,right,True,0.0,1.0,1.0,310.5506896972656,machine,10,right,3
+right_3_machine_snr20db.wav,right,right,True,0.0,1.0,1.0,351.9918918609619,machine,20,right,3
+right_3_office_snr-5db.wav,right,right,True,0.0,1.0,1.0,287.1203422546387,office,-5,right,3
+right_3_office_snr0db.wav,right,right,True,0.0,1.0,1.0,275.87080001831055,office,0,right,3
+right_3_office_snr10db.wav,right,right,True,0.0,1.0,1.0,294.85106468200684,office,10,right,3
+right_3_office_snr20db.wav,right,right,True,0.0,1.0,1.0,309.76200103759766,office,20,right,3
+right_3_street_snr-5db.wav,right,right,True,0.0,1.0,1.0,190.29641151428223,street,-5,right,3
+right_3_street_snr0db.wav,right,right,True,0.0,1.0,1.0,254.72712516784668,street,0,right,3
+right_3_street_snr10db.wav,right,right,True,0.0,1.0,1.0,263.75675201416016,street,10,right,3
+right_3_street_snr20db.wav,right,right,True,0.0,1.0,1.0,261.88206672668457,street,20,right,3
+stop_1_crowd_snr-5db.wav,stop,,False,1.0,0.0,0.0,164.72220420837402,crowd,-5,stop,1
+stop_1_crowd_snr0db.wav,stop,,False,1.0,0.0,0.0,179.75974082946777,crowd,0,stop,1
+stop_1_crowd_snr10db.wav,stop,stop,True,0.0,1.0,0.559359,278.0601978302002,crowd,10,stop,1
+stop_1_crowd_snr20db.wav,stop,stop,True,0.0,1.0,0.666684,258.91804695129395,crowd,20,stop,1
+stop_1_machine_snr-5db.wav,stop,the norm,False,2.0,0.0,0.617239,276.0646343231201,machine,-5,stop,1
+stop_1_machine_snr0db.wav,stop,the norm,False,2.0,0.0,1.0,312.58559226989746,machine,0,stop,1
+stop_1_machine_snr10db.wav,stop,the stop,False,1.0,1.0,0.5,318.17126274108887,machine,10,stop,1
+stop_1_machine_snr20db.wav,stop,stop,True,0.0,1.0,0.796252,284.9690914154053,machine,20,stop,1
+stop_1_office_snr-5db.wav,stop,help,False,1.0,0.0,0.572052,223.94299507141113,office,-5,stop,1
+stop_1_office_snr0db.wav,stop,op,False,1.0,0.0,0.396083,296.2465286254883,office,0,stop,1
+stop_1_office_snr10db.wav,stop,stop,True,0.0,1.0,0.797905,301.5124797821045,office,10,stop,1
+stop_1_office_snr20db.wav,stop,stop,True,0.0,1.0,1.0,364.8388385772705,office,20,stop,1
+stop_1_street_snr-5db.wav,stop,,False,1.0,0.0,0.0,204.0243148803711,street,-5,stop,1
+stop_1_street_snr0db.wav,stop,help,False,1.0,0.0,0.310876,205.70731163024902,street,0,stop,1
+stop_1_street_snr10db.wav,stop,stop,True,0.0,1.0,0.810946,227.6594638824463,street,10,stop,1
+stop_1_street_snr20db.wav,stop,stop,True,0.0,1.0,1.0,304.5189380645752,street,20,stop,1
+stop_2_crowd_snr-5db.wav,stop,,False,1.0,0.0,0.0,162.06669807434082,crowd,-5,stop,2
+stop_2_crowd_snr0db.wav,stop,top,False,1.0,0.0,0.526991,294.7719097137451,crowd,0,stop,2
+stop_2_crowd_snr10db.wav,stop,top,False,1.0,0.0,0.34786,256.88982009887695,crowd,10,stop,2
+stop_2_crowd_snr20db.wav,stop,stop,True,0.0,1.0,0.514185,234.71879959106445,crowd,20,stop,2
+stop_2_machine_snr-5db.wav,stop,norm,False,1.0,0.0,0.298695,270.13444900512695,machine,-5,stop,2
+stop_2_machine_snr0db.wav,stop,the norm,False,2.0,0.0,0.839209,297.1315383911133,machine,0,stop,2
+stop_2_machine_snr10db.wav,stop,stop,True,0.0,1.0,0.313418,325.0741958618164,machine,10,stop,2
+stop_2_machine_snr20db.wav,stop,stop,True,0.0,1.0,0.714098,275.0229835510254,machine,20,stop,2
+stop_2_office_snr-5db.wav,stop,the top,False,2.0,0.0,0.735892,232.45525360107422,office,-5,stop,2
+stop_2_office_snr0db.wav,stop,top,False,1.0,0.0,0.408117,219.41113471984863,office,0,stop,2
+stop_2_office_snr10db.wav,stop,stop,True,0.0,1.0,1.0,306.2162399291992,office,10,stop,2
+stop_2_office_snr20db.wav,stop,stop,True,0.0,1.0,1.0,301.7756938934326,office,20,stop,2
+stop_2_street_snr-5db.wav,stop,,False,1.0,0.0,0.0,227.492094039917,street,-5,stop,2
+stop_2_street_snr0db.wav,stop,help,False,1.0,0.0,0.524158,229.03990745544434,street,0,stop,2
+stop_2_street_snr10db.wav,stop,stop,True,0.0,1.0,0.806596,229.49695587158203,street,10,stop,2
+stop_2_street_snr20db.wav,stop,stop,True,0.0,1.0,1.0,211.31324768066406,street,20,stop,2
+stop_3_crowd_snr-5db.wav,stop,top,False,1.0,0.0,0.477883,311.92612648010254,crowd,-5,stop,3
+stop_3_crowd_snr0db.wav,stop,top,False,1.0,0.0,0.334074,211.592435836792,crowd,0,stop,3
+stop_3_crowd_snr10db.wav,stop,stop,True,0.0,1.0,0.498323,283.2684516906738,crowd,10,stop,3
+stop_3_crowd_snr20db.wav,stop,stop,True,0.0,1.0,0.781505,247.48635292053223,crowd,20,stop,3
+stop_3_machine_snr-5db.wav,stop,norm,False,1.0,0.0,0.317549,299.6785640716553,machine,-5,stop,3
+stop_3_machine_snr0db.wav,stop,the norm,False,2.0,0.0,0.68496,294.31676864624023,machine,0,stop,3
+stop_3_machine_snr10db.wav,stop,stop,True,0.0,1.0,0.574473,319.5059299468994,machine,10,stop,3
+stop_3_machine_snr20db.wav,stop,stop,True,0.0,1.0,0.346195,303.1928539276123,machine,20,stop,3
+stop_3_office_snr-5db.wav,stop,the top,False,2.0,0.0,0.512775,199.10573959350586,office,-5,stop,3
+stop_3_office_snr0db.wav,stop,op,False,1.0,0.0,0.422293,289.959192276001,office,0,stop,3
+stop_3_office_snr10db.wav,stop,stop,True,0.0,1.0,0.850745,221.80676460266113,office,10,stop,3
+stop_3_office_snr20db.wav,stop,stop,True,0.0,1.0,1.0,320.5559253692627,office,20,stop,3
+stop_3_street_snr-5db.wav,stop,,False,1.0,0.0,0.0,184.64303016662598,street,-5,stop,3
+stop_3_street_snr0db.wav,stop,op,False,1.0,0.0,0.299359,198.61388206481934,street,0,stop,3
+stop_3_street_snr10db.wav,stop,stop,True,0.0,1.0,0.798831,276.7469882965088,street,10,stop,3
+stop_3_street_snr20db.wav,stop,stop,True,0.0,1.0,1.0,318.58325004577637,street,20,stop,3

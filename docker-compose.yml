@@ -1,0 +1,20 @@
+services:
+  ros2-vrc:
+    build: .
+    container_name: vrc_robot_sim
+    image: vrc-ros2-humble:latest
+    stdin_open: true
+    tty: true
+    network_mode: "host"
+    environment:
+      - DISPLAY=host.docker.internal:0.0
+      - QT_X11_NO_MITSHM=1
+      - TURTLEBOT3_MODEL=burger
+      - GAZEBO_MODEL_PATH=/opt/ros/humble/share/turtlebot3_gazebo/models
+    volumes:
+      - ./vrc_ws:/root/vrc_ws
+      - /tmp/.X11-unix:/tmp/.X11-unix:rw
+    devices:
+      - /dev/snd:/dev/snd
+    privileged: true
+    command: /bin/bash

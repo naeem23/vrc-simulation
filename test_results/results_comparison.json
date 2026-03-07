@@ -1,0 +1,98 @@
+{
+  "generated_at": "2026-02-25T11:50:43.140488",
+  "baseline_file": "/root/test_results/results_20260218_141308.json",
+  "enhanced_file": "/root/test_results/results_enhanced_20260225_113712.json",
+  "overall": {
+    "accuracy": {
+      "baseline": 0.44166666666666665,
+      "enhanced": 0.7,
+      "delta_pp": 25.83333333333333
+    },
+    "wer": {
+      "baseline": 0.8291666666666667,
+      "enhanced": 0.3,
+      "delta_pp": -52.91666666666668
+    },
+    "confidence": {
+      "baseline": 0.7354231916666671,
+      "enhanced": 0.7571932936346003,
+      "delta": 0.021770101967933164
+    },
+    "latency_ms": {
+      "baseline": 288.15762400627136,
+      "enhanced": 315.2189294407243,
+      "delta_ms": 27.061305434452947
+    }
+  },
+  "by_snr": {
+    "-5": {
+      "baseline": 0.23333333333333334,
+      "enhanced": 0.5,
+      "delta_pp": 26.666666666666668
+    },
+    "0": {
+      "baseline": 0.25,
+      "enhanced": 0.45,
+      "delta_pp": 20.0
+    },
+    "10": {
+      "baseline": 0.5,
+      "enhanced": 0.9,
+      "delta_pp": 40.0
+    },
+    "20": {
+      "baseline": 0.7166666666666667,
+      "enhanced": 0.95,
+      "delta_pp": 23.33333333333333
+    }
+  },
+  "by_noise": {
+    "crowd": {
+      "baseline": 0.4666666666666667,
+      "enhanced": 0.65,
+      "delta_pp": 18.333333333333336
+    },
+    "machine": {
+      "baseline": 0.35,
+      "enhanced": 0.9,
+      "delta_pp": 55.00000000000001
+    },
+    "office": {
+      "baseline": 0.5166666666666667,
+      "enhanced": 0.6,
+      "delta_pp": 8.333333333333325
+    },
+    "street": {
+      "baseline": 0.36666666666666664,
+      "enhanced": 0.65,
+      "delta_pp": 28.33333333333334
+    }
+  },
+  "by_command": {
+    "backward": {
+      "baseline": 0.0,
+      "enhanced": 0.6875,
+      "delta_pp": 68.75
+    },
+    "forward": {
+      "baseline": 0.1875,
+      "enhanced": 0.8125,
+      "delta_pp": 62.5
+    },
+    "left": {
+      "baseline": 0.4791666666666667,
+      "enhanced": 0.6875,
+      "delta_pp": 20.833333333333332
+    },
+    "right": {
+      "baseline": 1.0,
+      "enhanced": 0.625,
+      "delta_pp": -37.5
+    },
+    "stop": {
+      "baseline": 0.4583333333333333,
+      "enhanced": 0.6875,
+      "delta_pp": 22.916666666666668
+    }
+  }
+}
