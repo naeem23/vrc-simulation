@@ -162,14 +162,16 @@ class VRCSimulationDriver(Node):
         super().__init__("vrc_simulation_driver")
 
         # ── declare parameters ────────────────────────────────────────────
-        self.declare_parameter("test_data_dir",      "/root/test_data")
-        self.declare_parameter("manifest_file",      "")
-        self.declare_parameter("model_path",         "/root/vosk-models/vosk-model-small-en-us-0.15")
-        self.declare_parameter("delay_between_cmds", 3.0)
-        self.declare_parameter("enable_enhancement", True)
-        self.declare_parameter("mode",               "full")
-        self.declare_parameter("loop",               False)
-        self.declare_parameter("file_pattern",       "*.wav")
+        self.declare_parameter("test_data_dir",        "/root/vrc_ws/data/test_data")
+        self.declare_parameter("manifest_file",        "")
+        self.declare_parameter("model_path",           "/root/vosk-models/vosk-model-small-en-us-0.15")
+        self.declare_parameter("delay_between_cmds",   3.0)
+        self.declare_parameter("enable_enhancement",   True)
+        self.declare_parameter("mode",                 "full")
+        self.declare_parameter("loop",                 False)
+        self.declare_parameter("file_pattern",         "*.wav")
+        self.declare_parameter("enhanced_output_dir",  "/root/vrc_ws/data/enhanced_data")
+        self.declare_parameter("save_enhanced",        True)
 
         # ── read parameters ────────────────────────────────────────────────
         self.test_data_dir    = self.get_parameter("test_data_dir").value
@@ -180,6 +182,8 @@ class VRCSimulationDriver(Node):
         self.mode             = self.get_parameter("mode").value.lower()
         self.loop             = self.get_parameter("loop").value
         self.file_pattern     = self.get_parameter("file_pattern").value
+        self.enhanced_out_dir = self.get_parameter("enhanced_output_dir").value
+        self.save_enhanced    = self.get_parameter("save_enhanced").value
 
         # Validate mode
         if self.mode not in ("baseline", "enhanced", "full"):
@@ -191,6 +195,10 @@ class VRCSimulationDriver(Node):
         # In baseline mode, enhancement is off by definition
         if self.mode == "baseline":
             self.enable_enh = False
+
+        # Create enhanced output directory if needed
+        if self.enable_enh and self.save_enhanced:
+            os.makedirs(self.enhanced_out_dir, exist_ok=True)
 
         # ── publishers ────────────────────────────────────────────────────
         self.pub_raw    = self.create_publisher(String, "/voice/raw_result",      10)
@@ -234,12 +242,13 @@ class VRCSimulationDriver(Node):
         self.get_logger().info("=" * 60)
         self.get_logger().info("  VRC Simulation Driver — Bridge Node")
         self.get_logger().info("=" * 60)
-        self.get_logger().info(f"  Mode:        {self.mode.upper()}")
-        self.get_logger().info(f"  Enhancement: {'ON' if self.enable_enh else 'OFF'}")
-        self.get_logger().info(f"  WAV files:   {len(self.wav_files)}")
-        self.get_logger().info(f"  Delay:       {self.delay}s between commands")
-        self.get_logger().info(f"  Loop:        {self.loop}")
-        self.get_logger().info(f"  Vosk model:  {self.model_path}")
+        self.get_logger().info(f"  Mode:         {self.mode.upper()}")
+        self.get_logger().info(f"  Enhancement:  {'ON' if self.enable_enh else 'OFF'}")
+        self.get_logger().info(f"  Save enhanced:{'ON  → ' + self.enhanced_out_dir if self.enable_enh and self.save_enhanced else 'OFF'}")
+        self.get_logger().info(f"  WAV files:    {len(self.wav_files)}")
+        self.get_logger().info(f"  Delay:        {self.delay}s between commands")
+        self.get_logger().info(f"  Loop:         {self.loop}")
+        self.get_logger().info(f"  Vosk model:   {self.model_path}")
         self.get_logger().info("=" * 60)
 
     # ─────────────────────────────────────────────────────────────────────
@@ -313,13 +322,13 @@ class VRCSimulationDriver(Node):
     def _load_and_enhance(self, filepath: str) -> Tuple[Optional[np.ndarray], int]:
         """
         Load a WAV file and optionally apply noise enhancement.
+        If save_enhanced=True, writes the enhanced file to enhanced_output_dir.
         Returns (audio_array_float32, sample_rate) or (None, 0) on error.
         """
         try:
             if HAS_ENHANCER:
                 sr, audio = load_wav(filepath)
             else:
-                # Manual fallback using wave + numpy
                 import wave as wave_mod
                 with wave_mod.open(filepath, "rb") as wf:
                     sr = wf.getframerate()
@@ -328,7 +337,18 @@ class VRCSimulationDriver(Node):
                     audio = np.frombuffer(raw, dtype=np.int16).astype(np.float32) / 32768.0
 
             if self.enable_enh and HAS_ENHANCER:
-                audio = enhance_audio(audio, sr)
+                enhanced = enhance_audio(audio, sr)
+
+                # Save enhanced file if requested
+                if self.save_enhanced:
+                    from noise_simulator.audio_enhancer import save_wav as _save_wav
+                    filename     = os.path.basename(filepath)
+                    stem, ext    = os.path.splitext(filename)
+                    out_filename = f"{stem}_enhanced{ext}"
+                    out_path     = os.path.join(self.enhanced_out_dir, out_filename)
+                    _save_wav(out_path, sr, enhanced)
+
+                return enhanced, sr
 
             return audio, sr
 
@@ -453,8 +473,13 @@ class VRCSimulationDriver(Node):
         Iterate through WAV files, process each one, publish results,
         then wait `delay` seconds before the next file.
         """
-        # Wait briefly for all nodes to finish startup
-        time.sleep(2.0)
+        # Wait for all nodes (confidence_checker, safety_monitor, command_validator)
+        # to finish startup and subscribe to topics before publishing the first result.
+        startup_wait = 2.0 if self.mode == "baseline" else 5.0
+        self.get_logger().info(
+            f"Waiting {startup_wait}s for safety layer nodes to be ready..."
+        )
+        time.sleep(startup_wait)
 
         if not self.wav_files:
             self.get_logger().error("No WAV files to process. Exiting driver loop.")

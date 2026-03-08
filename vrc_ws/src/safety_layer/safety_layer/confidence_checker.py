@@ -38,7 +38,7 @@ from rclpy.node import Node
 from rclpy.parameter import Parameter
 from std_msgs.msg import String
 
-from utils import (
+from safety_layer.utils import (
     VALID_COMMANDS,
     OPPOSITE_PAIRS,
     SafetyDecision,

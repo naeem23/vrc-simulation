@@ -44,7 +44,7 @@ try:
 except ImportError:
     HAS_SENSOR_MSGS = False
 
-from utils import (
+from safety_layer.utils import (
     SafetyDecision,
     RejectionReason,
     SafetyEvent,

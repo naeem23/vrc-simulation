@@ -29,7 +29,7 @@ from typing import Optional
 # ── import our safety layer utils (works without ROS) ────────────────────────
 import sys
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
-from utils import (
+from safety_layer.utils import (
     SafetyDecision,
     RejectionReason,
     SafetyEvent,

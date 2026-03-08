@@ -35,7 +35,7 @@ try:
 except ImportError:
     HAS_GEOMETRY = False
 
-from utils import SafetyEventLogger
+from safety_layer.utils import SafetyEventLogger
 
 # ── Velocity mapping ──────────────────────────────────────────────────────────
 # Each command maps to (linear_x, angular_z) in m/s and rad/s

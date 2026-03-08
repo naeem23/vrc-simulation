@@ -27,6 +27,8 @@ setup(
             'vosk_recognizer = voice_control.vosk_recognizer:main',
             'command_interpreter = voice_control.command_interpreter:main',
             'simple_voice_control = voice_control.simple_voice_control:main',
+            'audio_file_processor  = voice_control.audio_file_processor:main',
+            'vrc_simulation_driver = voice_control.vrc_simulation_driver:main',
         ],
     },
 )

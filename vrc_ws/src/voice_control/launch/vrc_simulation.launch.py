@@ -40,6 +40,8 @@ from launch.actions import (
 from launch.conditions import IfCondition, UnlessCondition
 from launch.substitutions import LaunchConfiguration, PythonExpression
 from launch_ros.actions import Node
+from launch_ros.parameter_descriptions import ParameterValue
+from launch.substitutions import TextSubstitution
 import os
 from ament_index_python.packages import get_package_share_directory
 
@@ -56,7 +58,7 @@ def generate_launch_description():
     args = [
         DeclareLaunchArgument(
             "test_data_dir",
-            default_value="/root/test_data",
+            default_value="/root/vrc_ws/data/test_data",
             description="Directory containing noisy WAV test files."
         ),
         DeclareLaunchArgument(
@@ -101,12 +103,19 @@ def generate_launch_description():
         ),
         DeclareLaunchArgument(
             "log_dir",
-            default_value="/root/safety_logs",
+            default_value="/root/vrc_ws/data/safety_logs",
             description="Directory where safety layer decision logs are written."
         ),
         DeclareLaunchArgument(
-            "confidence_threshold_high",
-            default_value="0.70",
+            "enhanced_output_dir",
+            default_value="/root/vrc_ws/data/enhanced_data",
+            description="Directory where enhanced (noise-reduced) WAV files are saved."
+        ),
+        DeclareLaunchArgument(
+            "save_enhanced",
+            default_value="true",
+            description="If true, save enhanced WAV files to enhanced_output_dir."
+        ),
             description="High confidence threshold for safety layer ACCEPT decision."
         ),
         DeclareLaunchArgument(
@@ -126,6 +135,8 @@ def generate_launch_description():
     loop                   = LaunchConfiguration("loop")
     file_pattern           = LaunchConfiguration("file_pattern")
     log_dir                = LaunchConfiguration("log_dir")
+    enhanced_output_dir    = LaunchConfiguration("enhanced_output_dir")
+    save_enhanced          = LaunchConfiguration("save_enhanced")
     conf_high              = LaunchConfiguration("confidence_threshold_high")
     conf_low               = LaunchConfiguration("confidence_threshold_low")
 
@@ -141,14 +152,16 @@ def generate_launch_description():
         name="vrc_simulation_driver",
         output="screen",
         parameters=[{
-            "test_data_dir":      test_data_dir,
-            "manifest_file":      manifest_file,
-            "model_path":         model_path,
-            "delay_between_cmds": delay_between_cmds,
-            "enable_enhancement": enable_enhancement,
-            "mode":               mode,
-            "loop":               loop,
-            "file_pattern":       file_pattern,
+            "test_data_dir":        ParameterValue(test_data_dir,       value_type=str),
+            "manifest_file":        ParameterValue(manifest_file,       value_type=str),
+            "model_path":           ParameterValue(model_path,          value_type=str),
+            "delay_between_cmds":   ParameterValue(delay_between_cmds,  value_type=float),
+            "enable_enhancement":   ParameterValue(enable_enhancement,  value_type=bool),
+            "mode":                 ParameterValue(mode,                value_type=str),
+            "loop":                 ParameterValue(loop,                value_type=bool),
+            "file_pattern":         ParameterValue(file_pattern,        value_type=str),
+            "enhanced_output_dir":  ParameterValue(enhanced_output_dir, value_type=str),
+            "save_enhanced":        ParameterValue(save_enhanced,       value_type=bool),
         }],
     )
 
@@ -164,9 +177,9 @@ def generate_launch_description():
         parameters=[
             safety_params_file,
             {
-                "confidence_threshold_high": conf_high,
-                "confidence_threshold_low":  conf_low,
-                "log_dir":                   log_dir,
+                "confidence_threshold_high": ParameterValue(conf_high, value_type=float),
+                "confidence_threshold_low":  ParameterValue(conf_low,  value_type=float),
+                "log_dir":                   ParameterValue(log_dir,   value_type=str),
             },
         ],
     )
@@ -182,7 +195,7 @@ def generate_launch_description():
         condition=IfCondition(is_not_baseline),
         parameters=[
             safety_params_file,
-            {"log_dir": log_dir},
+            {"log_dir": ParameterValue(log_dir, value_type=str)},
         ],
     )
 
@@ -202,7 +215,7 @@ def generate_launch_description():
                 condition=IfCondition(is_not_baseline),
                 parameters=[
                     safety_params_file,
-                    {"log_dir": log_dir},
+                    {"log_dir": ParameterValue(log_dir, value_type=str)},
                 ],
             )
         ],
