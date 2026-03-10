@@ -41,6 +41,7 @@ from std_msgs.msg import String
 from safety_layer.utils import (
     VALID_COMMANDS,
     OPPOSITE_PAIRS,
+    WAYPOINT_COMMANDS,
     SafetyDecision,
     RejectionReason,
     SafetyEvent,
@@ -133,9 +134,10 @@ class ConfidenceChecker(Node):
             rejection_reason = RejectionReason.CONFIDENCE_TOO_LOW
 
         # ── rapid direction change check (even for high-confidence) ───────
+        # Waypoint commands are intentional long routes — skip this check for them.
         now = time.time()
         rapid_change = False
-        if decision == SafetyDecision.ACCEPT and text:
+        if decision == SafetyDecision.ACCEPT and text and text not in WAYPOINT_COMMANDS:
             if self._is_opposite(text, self._last_command):
                 elapsed = now - self._last_command_time
                 if elapsed < self.rapid_window:

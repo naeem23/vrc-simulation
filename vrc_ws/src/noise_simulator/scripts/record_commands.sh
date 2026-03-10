@@ -10,11 +10,20 @@ echo "This script helps you record clean voice commands."
 echo "You'll record each command 3 times for testing."
 echo ""
 echo "Commands to record:"
+echo "  --- Basic movement ---"
 echo "  - forward"
 echo "  - backward"
 echo "  - left / turn left"
 echo "  - right / turn right"
 echo "  - stop"
+echo "  --- New: turns ---"
+echo "  - turn around"
+echo "  --- New: waypoint destinations ---"
+echo "  - go to kitchen"
+echo "  - go to room"
+echo "  - go to door"
+echo "  - go to table"
+echo "  - go to charging station"
 echo ""
 echo "Recording settings:"
 echo "  - Format: WAV"
@@ -25,7 +34,15 @@ echo ""
 read -p "Press Enter to start recording..."
 
 # Commands to record
-commands=("forward" "backward" "left" "right" "stop")
+commands=(
+    # basic movement
+    "forward" "backward" "left" "right" "stop"
+    # turn variants
+    "turn left" "turn right" "turn around"
+    # waypoint destinations
+    "go to kitchen" "go to room" "go to door"
+    "go to table" "go to charging station"
+)
 output_dir="clean_commands"
 
 mkdir -p "$output_dir"
@@ -97,4 +114,9 @@ echo "   ros2 run noise_simulator mix_audio_with_noise \\"
 echo "     --clean-dir /root/clean_commands \\"
 echo "     --noise-dir /root/noise_data \\"
 echo "     --output-dir /root/test_data"
+echo ""
+echo "4. Update your test manifest JSON to add entries for the new commands:"
+echo "   e.g. { \"audio_path\": \"/root/test_data/go to kitchen_1_office_snr20db.wav\","
+echo "           \"ground_truth\": \"go to kitchen\","
+echo "           \"noise_type\": \"office\", \"snr_db\": 20 }"
 echo ""

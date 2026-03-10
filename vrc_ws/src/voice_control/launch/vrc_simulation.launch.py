@@ -116,6 +116,9 @@ def generate_launch_description():
             default_value="true",
             description="If true, save enhanced WAV files to enhanced_output_dir."
         ),
+        DeclareLaunchArgument(
+            "confidence_threshold_high",
+            default_value="0.70",
             description="High confidence threshold for safety layer ACCEPT decision."
         ),
         DeclareLaunchArgument(

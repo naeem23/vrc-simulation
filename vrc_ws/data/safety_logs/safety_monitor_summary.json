@@ -1,11 +1,11 @@
 {
-  "total_commands": 13,
-  "accepted": 13,
+  "total_commands": 5,
+  "accepted": 5,
   "request_repeat": 0,
   "rejected": 0,
   "accept_rate": 1.0,
   "false_positives": 0,
   "correct_rejections": 0,
   "obstacle_rejections": 0,
-  "avg_latency_ms": 0.05
+  "avg_latency_ms": 0.04
 }

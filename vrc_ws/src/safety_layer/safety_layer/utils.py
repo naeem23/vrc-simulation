@@ -44,11 +44,20 @@ class RejectionReason(Enum):
 # ─────────────────────────────────────────────────────────────────────────────
 
 VALID_COMMANDS = {"forward", "backward", "left", "right", "stop",
-                  "turn left", "turn right", "go forward", "go backward"}
+                  "turn left", "turn right", "go forward", "go backward",
+                  # ── waypoint / named-destination commands ──────────────────
+                  "turn around",
+                  "go to kitchen", "go to room", "go to door",
+                  "go to table", "go to charging station"}
 
 DIRECTION_COMMANDS = {"forward", "backward", "go forward", "go backward"}
-TURN_COMMANDS      = {"left", "right", "turn left", "turn right"}
+TURN_COMMANDS      = {"left", "right", "turn left", "turn right",
+                      "turn around"}
 STOP_COMMANDS      = {"stop"}
+
+# Waypoint commands — handled as multi-step Twist sequences in command_validator
+WAYPOINT_COMMANDS  = {"go to kitchen", "go to room", "go to door",
+                      "go to table", "go to charging station"}
 
 # Commands considered "opposite" — rapid switch is suspicious
 OPPOSITE_PAIRS = [

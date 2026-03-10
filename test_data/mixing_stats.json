@@ -1,5 +1,149 @@
 [
   {
+    "clean_file": "/root/clean_commands/go-to-charging-station_3.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/go-to-charging-station_3_street_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.8833125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-charging-station_3.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/go-to-charging-station_3_street_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.8833125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-charging-station_3.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/go-to-charging-station_3_street_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": 0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.8833125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-charging-station_3.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/go-to-charging-station_3_street_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.8833125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-charging-station_3.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/go-to-charging-station_3_office_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.8833125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-charging-station_3.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/go-to-charging-station_3_office_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.8833125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-charging-station_3.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/go-to-charging-station_3_office_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": 0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.8833125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-charging-station_3.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/go-to-charging-station_3_office_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.8833125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-charging-station_3.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/go-to-charging-station_3_crowd_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.8833125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-charging-station_3.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/go-to-charging-station_3_crowd_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.8833125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-charging-station_3.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/go-to-charging-station_3_crowd_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": 0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.8833125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-charging-station_3.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/go-to-charging-station_3_crowd_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.8833125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-charging-station_3.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/go-to-charging-station_3_machine_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.8833125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-charging-station_3.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/go-to-charging-station_3_machine_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.8833125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-charging-station_3.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/go-to-charging-station_3_machine_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": 0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.8833125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-charging-station_3.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/go-to-charging-station_3_machine_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.8833125
+  },
+  {
     "clean_file": "/root/clean_commands/backward_2.wav",
     "noise_file": "/root/noise_data/street_noise.wav",
     "output_file": "/root/test_data/backward_2_street_snr20db.wav",
@@ -58,7 +202,7 @@
     "noise_file": "/root/noise_data/office_noise.wav",
     "output_file": "/root/test_data/backward_2_office_snr0db.wav",
     "target_snr_db": 0,
-    "actual_snr_db": -0.0,
+    "actual_snr_db": 0.0,
     "sample_rate": 16000,
     "duration_sec": 0.945
   },
@@ -144,6 +288,150 @@
     "duration_sec": 0.945
   },
   {
+    "clean_file": "/root/clean_commands/go-to-kitchen_1.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/go-to-kitchen_1_street_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.2675625
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-kitchen_1.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/go-to-kitchen_1_street_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.2675625
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-kitchen_1.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/go-to-kitchen_1_street_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": -0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.2675625
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-kitchen_1.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/go-to-kitchen_1_street_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.2675625
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-kitchen_1.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/go-to-kitchen_1_office_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.2675625
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-kitchen_1.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/go-to-kitchen_1_office_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.2675625
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-kitchen_1.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/go-to-kitchen_1_office_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": 0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.2675625
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-kitchen_1.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/go-to-kitchen_1_office_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.2675625
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-kitchen_1.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/go-to-kitchen_1_crowd_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.2675625
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-kitchen_1.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/go-to-kitchen_1_crowd_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.2675625
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-kitchen_1.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/go-to-kitchen_1_crowd_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": -0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.2675625
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-kitchen_1.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/go-to-kitchen_1_crowd_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.2675625
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-kitchen_1.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/go-to-kitchen_1_machine_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.2675625
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-kitchen_1.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/go-to-kitchen_1_machine_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.2675625
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-kitchen_1.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/go-to-kitchen_1_machine_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": 0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.2675625
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-kitchen_1.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/go-to-kitchen_1_machine_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.2675625
+  },
+  {
     "clean_file": "/root/clean_commands/left_1.wav",
     "noise_file": "/root/noise_data/street_noise.wav",
     "output_file": "/root/test_data/left_1_street_snr20db.wav",
@@ -166,7 +454,7 @@
     "noise_file": "/root/noise_data/street_noise.wav",
     "output_file": "/root/test_data/left_1_street_snr0db.wav",
     "target_snr_db": 0,
-    "actual_snr_db": -0.0,
+    "actual_snr_db": 0.0,
     "sample_rate": 16000,
     "duration_sec": 0.784625
   },
@@ -202,7 +490,7 @@
     "noise_file": "/root/noise_data/office_noise.wav",
     "output_file": "/root/test_data/left_1_office_snr0db.wav",
     "target_snr_db": 0,
-    "actual_snr_db": 0.0,
+    "actual_snr_db": -0.0,
     "sample_rate": 16000,
     "duration_sec": 0.784625
   },
@@ -238,7 +526,7 @@
     "noise_file": "/root/noise_data/crowd_noise.wav",
     "output_file": "/root/test_data/left_1_crowd_snr0db.wav",
     "target_snr_db": 0,
-    "actual_snr_db": -0.0,
+    "actual_snr_db": 0.0,
     "sample_rate": 16000,
     "duration_sec": 0.784625
   },
@@ -274,7 +562,7 @@
     "noise_file": "/root/noise_data/machine_noise.wav",
     "output_file": "/root/test_data/left_1_machine_snr0db.wav",
     "target_snr_db": 0,
-    "actual_snr_db": -0.0,
+    "actual_snr_db": 0.0,
     "sample_rate": 16000,
     "duration_sec": 0.784625
   },
@@ -286,6 +574,150 @@
     "actual_snr_db": -5.0,
     "sample_rate": 16000,
     "duration_sec": 0.784625
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-door_1.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/go-to-door_1_street_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.159375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-door_1.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/go-to-door_1_street_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.159375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-door_1.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/go-to-door_1_street_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": 0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.159375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-door_1.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/go-to-door_1_street_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.159375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-door_1.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/go-to-door_1_office_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.159375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-door_1.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/go-to-door_1_office_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.159375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-door_1.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/go-to-door_1_office_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": 0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.159375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-door_1.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/go-to-door_1_office_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.159375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-door_1.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/go-to-door_1_crowd_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.159375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-door_1.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/go-to-door_1_crowd_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.159375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-door_1.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/go-to-door_1_crowd_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": 0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.159375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-door_1.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/go-to-door_1_crowd_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.159375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-door_1.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/go-to-door_1_machine_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.159375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-door_1.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/go-to-door_1_machine_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.159375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-door_1.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/go-to-door_1_machine_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": 0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.159375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-door_1.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/go-to-door_1_machine_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.159375
   },
   {
     "clean_file": "/root/clean_commands/right_3.wav",
@@ -346,7 +778,7 @@
     "noise_file": "/root/noise_data/office_noise.wav",
     "output_file": "/root/test_data/right_3_office_snr0db.wav",
     "target_snr_db": 0,
-    "actual_snr_db": 0.0,
+    "actual_snr_db": -0.0,
     "sample_rate": 16000,
     "duration_sec": 0.7993125
   },
@@ -432,6 +864,150 @@
     "duration_sec": 0.7993125
   },
   {
+    "clean_file": "/root/clean_commands/turn-right_2.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/turn-right_2_street_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.085375
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-right_2.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/turn-right_2_street_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.085375
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-right_2.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/turn-right_2_street_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": -0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.085375
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-right_2.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/turn-right_2_street_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.085375
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-right_2.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/turn-right_2_office_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.085375
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-right_2.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/turn-right_2_office_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.085375
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-right_2.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/turn-right_2_office_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": 0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.085375
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-right_2.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/turn-right_2_office_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.085375
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-right_2.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/turn-right_2_crowd_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.085375
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-right_2.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/turn-right_2_crowd_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.085375
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-right_2.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/turn-right_2_crowd_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": 0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.085375
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-right_2.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/turn-right_2_crowd_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.085375
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-right_2.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/turn-right_2_machine_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.085375
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-right_2.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/turn-right_2_machine_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.085375
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-right_2.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/turn-right_2_machine_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": 0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.085375
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-right_2.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/turn-right_2_machine_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.085375
+  },
+  {
     "clean_file": "/root/clean_commands/right_1.wav",
     "noise_file": "/root/noise_data/street_noise.wav",
     "output_file": "/root/test_data/right_1_street_snr20db.wav",
@@ -454,7 +1030,7 @@
     "noise_file": "/root/noise_data/street_noise.wav",
     "output_file": "/root/test_data/right_1_street_snr0db.wav",
     "target_snr_db": 0,
-    "actual_snr_db": 0.0,
+    "actual_snr_db": -0.0,
     "sample_rate": 16000,
     "duration_sec": 0.7993125
   },
@@ -490,7 +1066,7 @@
     "noise_file": "/root/noise_data/office_noise.wav",
     "output_file": "/root/test_data/right_1_office_snr0db.wav",
     "target_snr_db": 0,
-    "actual_snr_db": -0.0,
+    "actual_snr_db": 0.0,
     "sample_rate": 16000,
     "duration_sec": 0.7993125
   },
@@ -526,7 +1102,7 @@
     "noise_file": "/root/noise_data/crowd_noise.wav",
     "output_file": "/root/test_data/right_1_crowd_snr0db.wav",
     "target_snr_db": 0,
-    "actual_snr_db": -0.0,
+    "actual_snr_db": 0.0,
     "sample_rate": 16000,
     "duration_sec": 0.7993125
   },
@@ -574,6 +1150,870 @@
     "actual_snr_db": -5.0,
     "sample_rate": 16000,
     "duration_sec": 0.7993125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-room_3.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/go-to-room_3_street_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.150375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-room_3.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/go-to-room_3_street_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.150375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-room_3.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/go-to-room_3_street_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": -0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.150375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-room_3.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/go-to-room_3_street_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.150375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-room_3.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/go-to-room_3_office_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.150375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-room_3.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/go-to-room_3_office_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.150375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-room_3.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/go-to-room_3_office_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": -0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.150375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-room_3.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/go-to-room_3_office_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.150375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-room_3.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/go-to-room_3_crowd_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.150375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-room_3.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/go-to-room_3_crowd_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.150375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-room_3.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/go-to-room_3_crowd_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": 0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.150375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-room_3.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/go-to-room_3_crowd_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.150375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-room_3.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/go-to-room_3_machine_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.150375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-room_3.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/go-to-room_3_machine_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.150375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-room_3.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/go-to-room_3_machine_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": -0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.150375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-room_3.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/go-to-room_3_machine_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.150375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-table_3.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/go-to-table_3_street_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.263125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-table_3.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/go-to-table_3_street_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.263125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-table_3.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/go-to-table_3_street_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": 0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.263125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-table_3.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/go-to-table_3_street_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.263125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-table_3.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/go-to-table_3_office_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.263125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-table_3.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/go-to-table_3_office_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.263125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-table_3.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/go-to-table_3_office_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": 0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.263125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-table_3.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/go-to-table_3_office_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.263125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-table_3.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/go-to-table_3_crowd_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.263125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-table_3.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/go-to-table_3_crowd_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.263125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-table_3.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/go-to-table_3_crowd_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": -0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.263125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-table_3.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/go-to-table_3_crowd_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.263125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-table_3.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/go-to-table_3_machine_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.263125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-table_3.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/go-to-table_3_machine_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.263125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-table_3.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/go-to-table_3_machine_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": -0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.263125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-table_3.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/go-to-table_3_machine_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.263125
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-left_2.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/turn-left_2_street_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.08875
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-left_2.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/turn-left_2_street_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.08875
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-left_2.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/turn-left_2_street_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": 0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.08875
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-left_2.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/turn-left_2_street_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.08875
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-left_2.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/turn-left_2_office_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.08875
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-left_2.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/turn-left_2_office_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.08875
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-left_2.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/turn-left_2_office_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": 0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.08875
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-left_2.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/turn-left_2_office_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.08875
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-left_2.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/turn-left_2_crowd_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.08875
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-left_2.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/turn-left_2_crowd_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.08875
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-left_2.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/turn-left_2_crowd_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": 0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.08875
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-left_2.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/turn-left_2_crowd_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.08875
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-left_2.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/turn-left_2_machine_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.08875
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-left_2.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/turn-left_2_machine_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.08875
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-left_2.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/turn-left_2_machine_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": 0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.08875
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-left_2.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/turn-left_2_machine_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.08875
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-right_1.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/turn-right_1_street_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.085375
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-right_1.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/turn-right_1_street_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.085375
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-right_1.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/turn-right_1_street_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": 0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.085375
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-right_1.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/turn-right_1_street_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.085375
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-right_1.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/turn-right_1_office_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.085375
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-right_1.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/turn-right_1_office_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.085375
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-right_1.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/turn-right_1_office_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": 0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.085375
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-right_1.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/turn-right_1_office_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.085375
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-right_1.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/turn-right_1_crowd_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.085375
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-right_1.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/turn-right_1_crowd_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.085375
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-right_1.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/turn-right_1_crowd_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": 0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.085375
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-right_1.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/turn-right_1_crowd_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.085375
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-right_1.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/turn-right_1_machine_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.085375
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-right_1.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/turn-right_1_machine_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.085375
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-right_1.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/turn-right_1_machine_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": 0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.085375
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-right_1.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/turn-right_1_machine_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.085375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-table_1.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/go-to-table_1_street_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.263125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-table_1.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/go-to-table_1_street_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.263125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-table_1.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/go-to-table_1_street_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": 0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.263125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-table_1.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/go-to-table_1_street_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.263125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-table_1.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/go-to-table_1_office_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.263125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-table_1.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/go-to-table_1_office_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.263125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-table_1.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/go-to-table_1_office_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": 0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.263125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-table_1.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/go-to-table_1_office_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.263125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-table_1.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/go-to-table_1_crowd_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.263125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-table_1.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/go-to-table_1_crowd_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.263125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-table_1.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/go-to-table_1_crowd_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": 0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.263125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-table_1.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/go-to-table_1_crowd_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.263125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-table_1.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/go-to-table_1_machine_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.263125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-table_1.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/go-to-table_1_machine_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.263125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-table_1.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/go-to-table_1_machine_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": 0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.263125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-table_1.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/go-to-table_1_machine_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.263125
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-left_3.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/turn-left_3_street_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.08875
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-left_3.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/turn-left_3_street_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.08875
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-left_3.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/turn-left_3_street_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": 0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.08875
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-left_3.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/turn-left_3_street_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.08875
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-left_3.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/turn-left_3_office_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.08875
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-left_3.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/turn-left_3_office_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.08875
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-left_3.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/turn-left_3_office_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": 0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.08875
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-left_3.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/turn-left_3_office_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.08875
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-left_3.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/turn-left_3_crowd_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.08875
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-left_3.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/turn-left_3_crowd_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.08875
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-left_3.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/turn-left_3_crowd_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": 0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.08875
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-left_3.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/turn-left_3_crowd_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.08875
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-left_3.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/turn-left_3_machine_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.08875
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-left_3.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/turn-left_3_machine_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.08875
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-left_3.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/turn-left_3_machine_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": -0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.08875
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-left_3.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/turn-left_3_machine_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.08875
   },
   {
     "clean_file": "/root/clean_commands/stop_1.wav",
@@ -814,7 +2254,7 @@
     "noise_file": "/root/noise_data/crowd_noise.wav",
     "output_file": "/root/test_data/stop_3_crowd_snr0db.wav",
     "target_snr_db": 0,
-    "actual_snr_db": 0.0,
+    "actual_snr_db": -0.0,
     "sample_rate": 16000,
     "duration_sec": 0.800875
   },
@@ -862,6 +2302,150 @@
     "actual_snr_db": -5.0,
     "sample_rate": 16000,
     "duration_sec": 0.800875
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-door_2.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/go-to-door_2_street_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.159375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-door_2.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/go-to-door_2_street_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.159375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-door_2.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/go-to-door_2_street_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": 0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.159375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-door_2.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/go-to-door_2_street_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.159375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-door_2.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/go-to-door_2_office_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.159375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-door_2.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/go-to-door_2_office_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.159375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-door_2.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/go-to-door_2_office_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": 0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.159375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-door_2.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/go-to-door_2_office_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.159375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-door_2.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/go-to-door_2_crowd_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.159375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-door_2.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/go-to-door_2_crowd_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.159375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-door_2.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/go-to-door_2_crowd_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": 0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.159375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-door_2.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/go-to-door_2_crowd_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.159375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-door_2.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/go-to-door_2_machine_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.159375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-door_2.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/go-to-door_2_machine_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.159375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-door_2.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/go-to-door_2_machine_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": 0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.159375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-door_2.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/go-to-door_2_machine_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.159375
   },
   {
     "clean_file": "/root/clean_commands/backward_3.wav",
@@ -1008,6 +2592,582 @@
     "duration_sec": 0.945
   },
   {
+    "clean_file": "/root/clean_commands/go-to-room_1.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/go-to-room_1_street_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.150375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-room_1.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/go-to-room_1_street_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.150375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-room_1.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/go-to-room_1_street_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": -0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.150375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-room_1.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/go-to-room_1_street_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.150375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-room_1.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/go-to-room_1_office_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.150375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-room_1.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/go-to-room_1_office_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.150375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-room_1.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/go-to-room_1_office_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": -0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.150375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-room_1.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/go-to-room_1_office_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.150375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-room_1.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/go-to-room_1_crowd_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.150375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-room_1.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/go-to-room_1_crowd_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.150375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-room_1.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/go-to-room_1_crowd_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": 0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.150375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-room_1.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/go-to-room_1_crowd_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.150375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-room_1.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/go-to-room_1_machine_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.150375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-room_1.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/go-to-room_1_machine_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.150375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-room_1.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/go-to-room_1_machine_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": 0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.150375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-room_1.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/go-to-room_1_machine_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.150375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-charging-station_2.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/go-to-charging-station_2_street_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.8833125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-charging-station_2.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/go-to-charging-station_2_street_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.8833125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-charging-station_2.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/go-to-charging-station_2_street_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": 0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.8833125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-charging-station_2.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/go-to-charging-station_2_street_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.8833125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-charging-station_2.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/go-to-charging-station_2_office_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.8833125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-charging-station_2.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/go-to-charging-station_2_office_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.8833125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-charging-station_2.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/go-to-charging-station_2_office_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": -0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.8833125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-charging-station_2.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/go-to-charging-station_2_office_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.8833125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-charging-station_2.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/go-to-charging-station_2_crowd_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.8833125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-charging-station_2.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/go-to-charging-station_2_crowd_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.8833125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-charging-station_2.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/go-to-charging-station_2_crowd_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": -0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.8833125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-charging-station_2.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/go-to-charging-station_2_crowd_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.8833125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-charging-station_2.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/go-to-charging-station_2_machine_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.8833125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-charging-station_2.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/go-to-charging-station_2_machine_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.8833125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-charging-station_2.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/go-to-charging-station_2_machine_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": 0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.8833125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-charging-station_2.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/go-to-charging-station_2_machine_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.8833125
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-around_2.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/turn-around_2_street_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.1725625
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-around_2.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/turn-around_2_street_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.1725625
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-around_2.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/turn-around_2_street_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": 0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.1725625
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-around_2.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/turn-around_2_street_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.1725625
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-around_2.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/turn-around_2_office_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.1725625
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-around_2.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/turn-around_2_office_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.1725625
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-around_2.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/turn-around_2_office_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": 0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.1725625
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-around_2.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/turn-around_2_office_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.1725625
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-around_2.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/turn-around_2_crowd_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.1725625
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-around_2.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/turn-around_2_crowd_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.1725625
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-around_2.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/turn-around_2_crowd_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": 0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.1725625
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-around_2.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/turn-around_2_crowd_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.1725625
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-around_2.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/turn-around_2_machine_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.1725625
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-around_2.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/turn-around_2_machine_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.1725625
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-around_2.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/turn-around_2_machine_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": 0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.1725625
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-around_2.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/turn-around_2_machine_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.1725625
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-charging-station_1.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/go-to-charging-station_1_street_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.8833125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-charging-station_1.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/go-to-charging-station_1_street_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.8833125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-charging-station_1.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/go-to-charging-station_1_street_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": 0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.8833125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-charging-station_1.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/go-to-charging-station_1_street_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.8833125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-charging-station_1.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/go-to-charging-station_1_office_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.8833125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-charging-station_1.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/go-to-charging-station_1_office_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.8833125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-charging-station_1.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/go-to-charging-station_1_office_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": 0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.8833125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-charging-station_1.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/go-to-charging-station_1_office_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.8833125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-charging-station_1.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/go-to-charging-station_1_crowd_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.8833125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-charging-station_1.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/go-to-charging-station_1_crowd_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.8833125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-charging-station_1.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/go-to-charging-station_1_crowd_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": -0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.8833125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-charging-station_1.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/go-to-charging-station_1_crowd_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.8833125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-charging-station_1.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/go-to-charging-station_1_machine_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.8833125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-charging-station_1.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/go-to-charging-station_1_machine_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.8833125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-charging-station_1.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/go-to-charging-station_1_machine_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": -0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.8833125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-charging-station_1.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/go-to-charging-station_1_machine_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.8833125
+  },
+  {
     "clean_file": "/root/clean_commands/left_3.wav",
     "noise_file": "/root/noise_data/street_noise.wav",
     "output_file": "/root/test_data/left_3_street_snr20db.wav",
@@ -1066,7 +3226,7 @@
     "noise_file": "/root/noise_data/office_noise.wav",
     "output_file": "/root/test_data/left_3_office_snr0db.wav",
     "target_snr_db": 0,
-    "actual_snr_db": -0.0,
+    "actual_snr_db": 0.0,
     "sample_rate": 16000,
     "duration_sec": 0.784625
   },
@@ -1150,6 +3310,294 @@
     "actual_snr_db": -5.0,
     "sample_rate": 16000,
     "duration_sec": 0.784625
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-room_2.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/go-to-room_2_street_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.150375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-room_2.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/go-to-room_2_street_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.150375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-room_2.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/go-to-room_2_street_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": -0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.150375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-room_2.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/go-to-room_2_street_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.150375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-room_2.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/go-to-room_2_office_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.150375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-room_2.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/go-to-room_2_office_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.150375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-room_2.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/go-to-room_2_office_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": -0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.150375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-room_2.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/go-to-room_2_office_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.150375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-room_2.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/go-to-room_2_crowd_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.150375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-room_2.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/go-to-room_2_crowd_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.150375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-room_2.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/go-to-room_2_crowd_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": 0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.150375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-room_2.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/go-to-room_2_crowd_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.150375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-room_2.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/go-to-room_2_machine_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.150375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-room_2.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/go-to-room_2_machine_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.150375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-room_2.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/go-to-room_2_machine_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": -0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.150375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-room_2.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/go-to-room_2_machine_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.150375
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-around_3.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/turn-around_3_street_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.1725625
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-around_3.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/turn-around_3_street_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.1725625
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-around_3.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/turn-around_3_street_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": 0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.1725625
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-around_3.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/turn-around_3_street_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.1725625
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-around_3.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/turn-around_3_office_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.1725625
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-around_3.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/turn-around_3_office_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.1725625
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-around_3.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/turn-around_3_office_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": 0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.1725625
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-around_3.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/turn-around_3_office_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.1725625
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-around_3.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/turn-around_3_crowd_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.1725625
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-around_3.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/turn-around_3_crowd_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.1725625
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-around_3.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/turn-around_3_crowd_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": 0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.1725625
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-around_3.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/turn-around_3_crowd_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.1725625
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-around_3.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/turn-around_3_machine_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.1725625
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-around_3.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/turn-around_3_machine_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.1725625
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-around_3.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/turn-around_3_machine_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": 0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.1725625
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-around_3.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/turn-around_3_machine_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.1725625
   },
   {
     "clean_file": "/root/clean_commands/backward_1.wav",
@@ -1318,7 +3766,7 @@
     "noise_file": "/root/noise_data/street_noise.wav",
     "output_file": "/root/test_data/left_2_street_snr0db.wav",
     "target_snr_db": 0,
-    "actual_snr_db": 0.0,
+    "actual_snr_db": -0.0,
     "sample_rate": 16000,
     "duration_sec": 0.784625
   },
@@ -1354,7 +3802,7 @@
     "noise_file": "/root/noise_data/office_noise.wav",
     "output_file": "/root/test_data/left_2_office_snr0db.wav",
     "target_snr_db": 0,
-    "actual_snr_db": 0.0,
+    "actual_snr_db": -0.0,
     "sample_rate": 16000,
     "duration_sec": 0.784625
   },
@@ -1426,7 +3874,7 @@
     "noise_file": "/root/noise_data/machine_noise.wav",
     "output_file": "/root/test_data/left_2_machine_snr0db.wav",
     "target_snr_db": 0,
-    "actual_snr_db": -0.0,
+    "actual_snr_db": 0.0,
     "sample_rate": 16000,
     "duration_sec": 0.784625
   },
@@ -1498,7 +3946,7 @@
     "noise_file": "/root/noise_data/office_noise.wav",
     "output_file": "/root/test_data/forward_3_office_snr0db.wav",
     "target_snr_db": 0,
-    "actual_snr_db": -0.0,
+    "actual_snr_db": 0.0,
     "sample_rate": 16000,
     "duration_sec": 0.975375
   },
@@ -1582,6 +4030,150 @@
     "actual_snr_db": -5.0,
     "sample_rate": 16000,
     "duration_sec": 0.975375
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-right_3.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/turn-right_3_street_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.085375
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-right_3.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/turn-right_3_street_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.085375
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-right_3.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/turn-right_3_street_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": -0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.085375
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-right_3.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/turn-right_3_street_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.085375
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-right_3.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/turn-right_3_office_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.085375
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-right_3.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/turn-right_3_office_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.085375
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-right_3.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/turn-right_3_office_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": -0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.085375
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-right_3.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/turn-right_3_office_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.085375
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-right_3.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/turn-right_3_crowd_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.085375
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-right_3.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/turn-right_3_crowd_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.085375
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-right_3.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/turn-right_3_crowd_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": 0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.085375
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-right_3.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/turn-right_3_crowd_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.085375
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-right_3.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/turn-right_3_machine_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.085375
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-right_3.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/turn-right_3_machine_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.085375
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-right_3.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/turn-right_3_machine_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": -0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.085375
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-right_3.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/turn-right_3_machine_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.085375
   },
   {
     "clean_file": "/root/clean_commands/stop_2.wav",
@@ -1858,7 +4450,7 @@
     "noise_file": "/root/noise_data/machine_noise.wav",
     "output_file": "/root/test_data/forward_1_machine_snr0db.wav",
     "target_snr_db": 0,
-    "actual_snr_db": 0.0,
+    "actual_snr_db": -0.0,
     "sample_rate": 16000,
     "duration_sec": 0.975375
   },
@@ -1894,7 +4486,7 @@
     "noise_file": "/root/noise_data/street_noise.wav",
     "output_file": "/root/test_data/forward_2_street_snr0db.wav",
     "target_snr_db": 0,
-    "actual_snr_db": 0.0,
+    "actual_snr_db": -0.0,
     "sample_rate": 16000,
     "duration_sec": 0.975375
   },
@@ -2016,6 +4608,294 @@
     "duration_sec": 0.975375
   },
   {
+    "clean_file": "/root/clean_commands/turn-around_1.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/turn-around_1_street_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.1725625
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-around_1.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/turn-around_1_street_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.1725625
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-around_1.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/turn-around_1_street_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": -0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.1725625
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-around_1.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/turn-around_1_street_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.1725625
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-around_1.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/turn-around_1_office_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.1725625
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-around_1.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/turn-around_1_office_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.1725625
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-around_1.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/turn-around_1_office_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": -0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.1725625
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-around_1.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/turn-around_1_office_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.1725625
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-around_1.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/turn-around_1_crowd_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.1725625
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-around_1.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/turn-around_1_crowd_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.1725625
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-around_1.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/turn-around_1_crowd_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": 0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.1725625
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-around_1.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/turn-around_1_crowd_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.1725625
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-around_1.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/turn-around_1_machine_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.1725625
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-around_1.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/turn-around_1_machine_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.1725625
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-around_1.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/turn-around_1_machine_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": 0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.1725625
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-around_1.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/turn-around_1_machine_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.1725625
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-left_1.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/turn-left_1_street_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.08875
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-left_1.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/turn-left_1_street_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.08875
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-left_1.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/turn-left_1_street_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": 0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.08875
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-left_1.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/turn-left_1_street_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.08875
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-left_1.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/turn-left_1_office_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.08875
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-left_1.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/turn-left_1_office_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.08875
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-left_1.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/turn-left_1_office_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": 0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.08875
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-left_1.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/turn-left_1_office_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.08875
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-left_1.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/turn-left_1_crowd_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.08875
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-left_1.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/turn-left_1_crowd_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.08875
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-left_1.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/turn-left_1_crowd_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": -0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.08875
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-left_1.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/turn-left_1_crowd_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.08875
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-left_1.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/turn-left_1_machine_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.08875
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-left_1.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/turn-left_1_machine_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.08875
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-left_1.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/turn-left_1_machine_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": 0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.08875
+  },
+  {
+    "clean_file": "/root/clean_commands/turn-left_1.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/turn-left_1_machine_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.08875
+  },
+  {
     "clean_file": "/root/clean_commands/right_2.wav",
     "noise_file": "/root/noise_data/street_noise.wav",
     "output_file": "/root/test_data/right_2_street_snr20db.wav",
@@ -2038,7 +4918,7 @@
     "noise_file": "/root/noise_data/street_noise.wav",
     "output_file": "/root/test_data/right_2_street_snr0db.wav",
     "target_snr_db": 0,
-    "actual_snr_db": 0.0,
+    "actual_snr_db": -0.0,
     "sample_rate": 16000,
     "duration_sec": 0.7993125
   },
@@ -2074,7 +4954,7 @@
     "noise_file": "/root/noise_data/office_noise.wav",
     "output_file": "/root/test_data/right_2_office_snr0db.wav",
     "target_snr_db": 0,
-    "actual_snr_db": -0.0,
+    "actual_snr_db": 0.0,
     "sample_rate": 16000,
     "duration_sec": 0.7993125
   },
@@ -2146,7 +5026,7 @@
     "noise_file": "/root/noise_data/machine_noise.wav",
     "output_file": "/root/test_data/right_2_machine_snr0db.wav",
     "target_snr_db": 0,
-    "actual_snr_db": 0.0,
+    "actual_snr_db": -0.0,
     "sample_rate": 16000,
     "duration_sec": 0.7993125
   },
@@ -2158,5 +5038,581 @@
     "actual_snr_db": -5.0,
     "sample_rate": 16000,
     "duration_sec": 0.7993125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-door_3.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/go-to-door_3_street_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.159375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-door_3.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/go-to-door_3_street_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.159375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-door_3.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/go-to-door_3_street_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": 0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.159375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-door_3.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/go-to-door_3_street_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.159375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-door_3.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/go-to-door_3_office_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.159375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-door_3.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/go-to-door_3_office_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.159375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-door_3.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/go-to-door_3_office_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": 0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.159375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-door_3.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/go-to-door_3_office_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.159375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-door_3.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/go-to-door_3_crowd_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.159375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-door_3.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/go-to-door_3_crowd_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.159375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-door_3.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/go-to-door_3_crowd_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": -0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.159375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-door_3.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/go-to-door_3_crowd_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.159375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-door_3.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/go-to-door_3_machine_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.159375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-door_3.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/go-to-door_3_machine_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.159375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-door_3.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/go-to-door_3_machine_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": 0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.159375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-door_3.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/go-to-door_3_machine_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.159375
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-kitchen_3.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/go-to-kitchen_3_street_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.2675625
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-kitchen_3.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/go-to-kitchen_3_street_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.2675625
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-kitchen_3.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/go-to-kitchen_3_street_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": -0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.2675625
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-kitchen_3.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/go-to-kitchen_3_street_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.2675625
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-kitchen_3.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/go-to-kitchen_3_office_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.2675625
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-kitchen_3.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/go-to-kitchen_3_office_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.2675625
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-kitchen_3.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/go-to-kitchen_3_office_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": 0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.2675625
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-kitchen_3.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/go-to-kitchen_3_office_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.2675625
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-kitchen_3.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/go-to-kitchen_3_crowd_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.2675625
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-kitchen_3.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/go-to-kitchen_3_crowd_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.2675625
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-kitchen_3.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/go-to-kitchen_3_crowd_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": 0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.2675625
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-kitchen_3.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/go-to-kitchen_3_crowd_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.2675625
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-kitchen_3.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/go-to-kitchen_3_machine_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.2675625
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-kitchen_3.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/go-to-kitchen_3_machine_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.2675625
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-kitchen_3.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/go-to-kitchen_3_machine_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": 0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.2675625
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-kitchen_3.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/go-to-kitchen_3_machine_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.2675625
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-kitchen_2.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/go-to-kitchen_2_street_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.2675625
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-kitchen_2.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/go-to-kitchen_2_street_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.2675625
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-kitchen_2.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/go-to-kitchen_2_street_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": 0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.2675625
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-kitchen_2.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/go-to-kitchen_2_street_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.2675625
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-kitchen_2.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/go-to-kitchen_2_office_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.2675625
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-kitchen_2.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/go-to-kitchen_2_office_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.2675625
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-kitchen_2.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/go-to-kitchen_2_office_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": 0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.2675625
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-kitchen_2.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/go-to-kitchen_2_office_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.2675625
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-kitchen_2.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/go-to-kitchen_2_crowd_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.2675625
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-kitchen_2.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/go-to-kitchen_2_crowd_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.2675625
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-kitchen_2.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/go-to-kitchen_2_crowd_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": 0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.2675625
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-kitchen_2.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/go-to-kitchen_2_crowd_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.2675625
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-kitchen_2.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/go-to-kitchen_2_machine_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.2675625
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-kitchen_2.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/go-to-kitchen_2_machine_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.2675625
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-kitchen_2.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/go-to-kitchen_2_machine_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": 0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.2675625
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-kitchen_2.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/go-to-kitchen_2_machine_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.2675625
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-table_2.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/go-to-table_2_street_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.263125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-table_2.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/go-to-table_2_street_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.263125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-table_2.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/go-to-table_2_street_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": 0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.263125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-table_2.wav",
+    "noise_file": "/root/noise_data/street_noise.wav",
+    "output_file": "/root/test_data/go-to-table_2_street_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.263125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-table_2.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/go-to-table_2_office_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.263125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-table_2.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/go-to-table_2_office_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.263125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-table_2.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/go-to-table_2_office_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": 0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.263125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-table_2.wav",
+    "noise_file": "/root/noise_data/office_noise.wav",
+    "output_file": "/root/test_data/go-to-table_2_office_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.263125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-table_2.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/go-to-table_2_crowd_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.263125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-table_2.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/go-to-table_2_crowd_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.263125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-table_2.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/go-to-table_2_crowd_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": -0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.263125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-table_2.wav",
+    "noise_file": "/root/noise_data/crowd_noise.wav",
+    "output_file": "/root/test_data/go-to-table_2_crowd_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.263125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-table_2.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/go-to-table_2_machine_snr20db.wav",
+    "target_snr_db": 20,
+    "actual_snr_db": 20.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.263125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-table_2.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/go-to-table_2_machine_snr10db.wav",
+    "target_snr_db": 10,
+    "actual_snr_db": 10.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.263125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-table_2.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/go-to-table_2_machine_snr0db.wav",
+    "target_snr_db": 0,
+    "actual_snr_db": 0.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.263125
+  },
+  {
+    "clean_file": "/root/clean_commands/go-to-table_2.wav",
+    "noise_file": "/root/noise_data/machine_noise.wav",
+    "output_file": "/root/test_data/go-to-table_2_machine_snr-5db.wav",
+    "target_snr_db": -5,
+    "actual_snr_db": -5.0,
+    "sample_rate": 16000,
+    "duration_sec": 1.263125
   }
 ]

@@ -48,16 +48,34 @@ if [ $num_clean -eq 0 ]; then
         apt-get update -qq && apt-get install -y -qq espeak ffmpeg
         
         echo "Generating TTS commands..."
-        for cmd in "forward" "backward" "left" "right" "stop"; do
+        # Multi-word commands use hyphens in the filename, e.g. go-to-kitchen_1.wav
+        declare -A tts_commands=(
+            ["forward"]="forward"
+            ["backward"]="backward"
+            ["left"]="left"
+            ["right"]="right"
+            ["stop"]="stop"
+            ["turn-left"]="turn left"
+            ["turn-right"]="turn right"
+            ["turn-around"]="turn around"
+            ["go-to-kitchen"]="go to kitchen"
+            ["go-to-room"]="go to room"
+            ["go-to-door"]="go to door"
+            ["go-to-table"]="go to table"
+            ["go-to-charging-station"]="go to charging station"
+        )
+
+        for file_stem in "${!tts_commands[@]}"; do
+            spoken="${tts_commands[$file_stem]}"
             for i in 1 2 3; do
-                echo "  Creating ${cmd}_${i}.wav"
-                espeak -v en -s 150 -w /tmp/${cmd}_${i}.wav "$cmd" 2>/dev/null
-                ffmpeg -i /tmp/${cmd}_${i}.wav -ar 16000 -ac 1 \
-                       /root/clean_commands/${cmd}_${i}.wav -y 2>/dev/null
+                echo "  Creating ${file_stem}_${i}.wav  (spoken: '$spoken')"
+                espeak -v en -s 150 -w /tmp/${file_stem}_${i}.wav "$spoken" 2>/dev/null
+                ffmpeg -i /tmp/${file_stem}_${i}.wav -ar 16000 -ac 1 \
+                       /root/clean_commands/${file_stem}_${i}.wav -y 2>/dev/null
             done
         done
         echo "✓ TTS commands generated"
-        num_clean=15
+        num_clean=39
     else
         echo "❌ Cannot proceed without clean commands"
         exit 1
@@ -87,34 +105,60 @@ python3 << 'PYTHON_SCRIPT'
 import json
 import os
 import glob
+import re
+
+# Maps the hyphenated file stem back to the spoken command string
+FILE_STEM_TO_COMMAND = {
+    "forward":              "forward",
+    "backward":             "backward",
+    "left":                 "left",
+    "right":                "right",
+    "stop":                 "stop",
+    "turn-left":            "turn left",
+    "turn-right":           "turn right",
+    "turn-around":          "turn around",
+    "go-to-kitchen":        "go to kitchen",
+    "go-to-room":           "go to room",
+    "go-to-door":           "go to door",
+    "go-to-table":          "go to table",
+    "go-to-charging-station": "go to charging station",
+}
 
 test_data_dir = '/root/test_data'
 manifest = []
 
-# Find all mixed wav files
 wav_files = glob.glob(os.path.join(test_data_dir, '*_snr*.wav'))
 
 for filepath in sorted(wav_files):
     filename = os.path.basename(filepath)
-    
-    # Parse filename: command_take_noisetype_snrXXdb.wav
-    parts = filename.replace('.wav', '').split('_')
-    
-    if len(parts) >= 4:
-        command = parts[0]
-        take = int(parts[1]) if parts[1].isdigit() else 1
-        noise_type = parts[2]
-        snr_part = parts[3]  # snr20db
-        snr_db = int(snr_part.replace('snr', '').replace('db', ''))
-        
-        manifest.append({
-            "audio_path": filepath,
-            "ground_truth": command,
-            "noise_type": noise_type,
-            "snr_db": snr_db,
-            "command": command,
-            "take": take
-        })
+
+    # Expected format: <cmd-stem>_<take>_<noise_type>_snr<N>db.wav
+    # e.g.  go-to-kitchen_1_office_snr20db.wav
+    #        forward_2_street_snr10db.wav
+    m = re.match(r'^(.+?)_(\d+)_([^_]+)_snr(-?\d+)db\.wav$', filename)
+    if not m:
+        print(f"  ⚠ Skipping unrecognised filename format: {filename}")
+        continue
+
+    file_stem  = m.group(1)          # e.g. "go-to-kitchen"
+    take       = int(m.group(2))     # e.g. 1
+    noise_type = m.group(3)          # e.g. "office"
+    snr_db     = int(m.group(4))     # e.g. 20
+
+    command = FILE_STEM_TO_COMMAND.get(file_stem)
+    if command is None:
+        print(f"  ⚠ Unknown command stem '{file_stem}' in {filename} — skipping")
+        continue
+
+    manifest.append({
+        "audio_path":   filepath,
+        "ground_truth": command,
+        "noise_type":   noise_type,
+        "snr_db":       snr_db,
+        "command":      command,
+        "file_stem":    file_stem,
+        "take":         take,
+    })
 
 manifest_path = os.path.join(test_data_dir, 'test_manifest.json')
 with open(manifest_path, 'w') as f:
@@ -122,6 +166,12 @@ with open(manifest_path, 'w') as f:
 
 print(f"✓ Created manifest with {len(manifest)} test cases")
 print(f"  Saved to: {manifest_path}")
+
+# Quick breakdown by command
+from collections import Counter
+counts = Counter(e['command'] for e in manifest)
+for cmd, n in sorted(counts.items()):
+    print(f"  {cmd:<30} {n} entries")
 PYTHON_SCRIPT
 
 echo ""
@@ -131,7 +181,7 @@ echo "========================================"
 echo ""
 echo "Summary:"
 echo "  - Noise samples: 4 types (office, street, machine, crowd)"
-echo "  - Clean commands: $num_clean files"
+echo "  - Clean commands: $num_clean files (13 commands × 3 takes)"
 num_test=$(ls /root/test_data/*_snr*.wav 2>/dev/null | wc -l)
 echo "  - Test samples: $num_test files"
 echo ""

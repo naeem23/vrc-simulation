@@ -5,6 +5,7 @@
     "noise_type": "crowd",
     "snr_db": -5,
     "command": "backward",
+    "file_stem": "backward",
     "take": 1
   },
   {
@@ -13,6 +14,7 @@
     "noise_type": "crowd",
     "snr_db": 0,
     "command": "backward",
+    "file_stem": "backward",
     "take": 1
   },
   {
@@ -21,6 +23,7 @@
     "noise_type": "crowd",
     "snr_db": 10,
     "command": "backward",
+    "file_stem": "backward",
     "take": 1
   },
   {
@@ -29,6 +32,7 @@
     "noise_type": "crowd",
     "snr_db": 20,
     "command": "backward",
+    "file_stem": "backward",
     "take": 1
   },
   {
@@ -37,6 +41,7 @@
     "noise_type": "machine",
     "snr_db": -5,
     "command": "backward",
+    "file_stem": "backward",
     "take": 1
   },
   {
@@ -45,6 +50,7 @@
     "noise_type": "machine",
     "snr_db": 0,
     "command": "backward",
+    "file_stem": "backward",
     "take": 1
   },
   {
@@ -53,6 +59,7 @@
     "noise_type": "machine",
     "snr_db": 10,
     "command": "backward",
+    "file_stem": "backward",
     "take": 1
   },
   {
@@ -61,6 +68,7 @@
     "noise_type": "machine",
     "snr_db": 20,
     "command": "backward",
+    "file_stem": "backward",
     "take": 1
   },
   {
@@ -69,6 +77,7 @@
     "noise_type": "office",
     "snr_db": -5,
     "command": "backward",
+    "file_stem": "backward",
     "take": 1
   },
   {
@@ -77,6 +86,7 @@
     "noise_type": "office",
     "snr_db": 0,
     "command": "backward",
+    "file_stem": "backward",
     "take": 1
   },
   {
@@ -85,6 +95,7 @@
     "noise_type": "office",
     "snr_db": 10,
     "command": "backward",
+    "file_stem": "backward",
     "take": 1
   },
   {
@@ -93,6 +104,7 @@
     "noise_type": "office",
     "snr_db": 20,
     "command": "backward",
+    "file_stem": "backward",
     "take": 1
   },
   {
@@ -101,6 +113,7 @@
     "noise_type": "street",
     "snr_db": -5,
     "command": "backward",
+    "file_stem": "backward",
     "take": 1
   },
   {
@@ -109,6 +122,7 @@
     "noise_type": "street",
     "snr_db": 0,
     "command": "backward",
+    "file_stem": "backward",
     "take": 1
   },
   {
@@ -117,6 +131,7 @@
     "noise_type": "street",
     "snr_db": 10,
     "command": "backward",
+    "file_stem": "backward",
     "take": 1
   },
   {
@@ -125,6 +140,7 @@
     "noise_type": "street",
     "snr_db": 20,
     "command": "backward",
+    "file_stem": "backward",
     "take": 1
   },
   {
@@ -133,6 +149,7 @@
     "noise_type": "crowd",
     "snr_db": -5,
     "command": "backward",
+    "file_stem": "backward",
     "take": 2
   },
   {
@@ -141,6 +158,7 @@
     "noise_type": "crowd",
     "snr_db": 0,
     "command": "backward",
+    "file_stem": "backward",
     "take": 2
   },
   {
@@ -149,6 +167,7 @@
     "noise_type": "crowd",
     "snr_db": 10,
     "command": "backward",
+    "file_stem": "backward",
     "take": 2
   },
   {
@@ -157,6 +176,7 @@
     "noise_type": "crowd",
     "snr_db": 20,
     "command": "backward",
+    "file_stem": "backward",
     "take": 2
   },
   {
@@ -165,6 +185,7 @@
     "noise_type": "machine",
     "snr_db": -5,
     "command": "backward",
+    "file_stem": "backward",
     "take": 2
   },
   {
@@ -173,6 +194,7 @@
     "noise_type": "machine",
     "snr_db": 0,
     "command": "backward",
+    "file_stem": "backward",
     "take": 2
   },
   {
@@ -181,6 +203,7 @@
     "noise_type": "machine",
     "snr_db": 10,
     "command": "backward",
+    "file_stem": "backward",
     "take": 2
   },
   {
@@ -189,6 +212,7 @@
     "noise_type": "machine",
     "snr_db": 20,
     "command": "backward",
+    "file_stem": "backward",
     "take": 2
   },
   {
@@ -197,6 +221,7 @@
     "noise_type": "office",
     "snr_db": -5,
     "command": "backward",
+    "file_stem": "backward",
     "take": 2
   },
   {
@@ -205,6 +230,7 @@
     "noise_type": "office",
     "snr_db": 0,
     "command": "backward",
+    "file_stem": "backward",
     "take": 2
   },
   {
@@ -213,6 +239,7 @@
     "noise_type": "office",
     "snr_db": 10,
     "command": "backward",
+    "file_stem": "backward",
     "take": 2
   },
   {
@@ -221,6 +248,7 @@
     "noise_type": "office",
     "snr_db": 20,
     "command": "backward",
+    "file_stem": "backward",
     "take": 2
   },
   {
@@ -229,6 +257,7 @@
     "noise_type": "street",
     "snr_db": -5,
     "command": "backward",
+    "file_stem": "backward",
     "take": 2
   },
   {
@@ -237,6 +266,7 @@
     "noise_type": "street",
     "snr_db": 0,
     "command": "backward",
+    "file_stem": "backward",
     "take": 2
   },
   {
@@ -245,6 +275,7 @@
     "noise_type": "street",
     "snr_db": 10,
     "command": "backward",
+    "file_stem": "backward",
     "take": 2
   },
   {
@@ -253,6 +284,7 @@
     "noise_type": "street",
     "snr_db": 20,
     "command": "backward",
+    "file_stem": "backward",
     "take": 2
   },
   {
@@ -261,6 +293,7 @@
     "noise_type": "crowd",
     "snr_db": -5,
     "command": "backward",
+    "file_stem": "backward",
     "take": 3
   },
   {
@@ -269,6 +302,7 @@
     "noise_type": "crowd",
     "snr_db": 0,
     "command": "backward",
+    "file_stem": "backward",
     "take": 3
   },
   {
@@ -277,6 +311,7 @@
     "noise_type": "crowd",
     "snr_db": 10,
     "command": "backward",
+    "file_stem": "backward",
     "take": 3
   },
   {
@@ -285,6 +320,7 @@
     "noise_type": "crowd",
     "snr_db": 20,
     "command": "backward",
+    "file_stem": "backward",
     "take": 3
   },
   {
@@ -293,6 +329,7 @@
     "noise_type": "machine",
     "snr_db": -5,
     "command": "backward",
+    "file_stem": "backward",
     "take": 3
   },
   {
@@ -301,6 +338,7 @@
     "noise_type": "machine",
     "snr_db": 0,
     "command": "backward",
+    "file_stem": "backward",
     "take": 3
   },
   {
@@ -309,6 +347,7 @@
     "noise_type": "machine",
     "snr_db": 10,
     "command": "backward",
+    "file_stem": "backward",
     "take": 3
   },
   {
@@ -317,6 +356,7 @@
     "noise_type": "machine",
     "snr_db": 20,
     "command": "backward",
+    "file_stem": "backward",
     "take": 3
   },
   {
@@ -325,6 +365,7 @@
     "noise_type": "office",
     "snr_db": -5,
     "command": "backward",
+    "file_stem": "backward",
     "take": 3
   },
   {
@@ -333,6 +374,7 @@
     "noise_type": "office",
     "snr_db": 0,
     "command": "backward",
+    "file_stem": "backward",
     "take": 3
   },
   {
@@ -341,6 +383,7 @@
     "noise_type": "office",
     "snr_db": 10,
     "command": "backward",
+    "file_stem": "backward",
     "take": 3
   },
   {
@@ -349,6 +392,7 @@
     "noise_type": "office",
     "snr_db": 20,
     "command": "backward",
+    "file_stem": "backward",
     "take": 3
   },
   {
@@ -357,6 +401,7 @@
     "noise_type": "street",
     "snr_db": -5,
     "command": "backward",
+    "file_stem": "backward",
     "take": 3
   },
   {
@@ -365,6 +410,7 @@
     "noise_type": "street",
     "snr_db": 0,
     "command": "backward",
+    "file_stem": "backward",
     "take": 3
   },
   {
@@ -373,6 +419,7 @@
     "noise_type": "street",
     "snr_db": 10,
     "command": "backward",
+    "file_stem": "backward",
     "take": 3
   },
   {
@@ -381,6 +428,7 @@
     "noise_type": "street",
     "snr_db": 20,
     "command": "backward",
+    "file_stem": "backward",
     "take": 3
   },
   {
@@ -389,6 +437,7 @@
     "noise_type": "crowd",
     "snr_db": -5,
     "command": "forward",
+    "file_stem": "forward",
     "take": 1
   },
   {
@@ -397,6 +446,7 @@
     "noise_type": "crowd",
     "snr_db": 0,
     "command": "forward",
+    "file_stem": "forward",
     "take": 1
   },
   {
@@ -405,6 +455,7 @@
     "noise_type": "crowd",
     "snr_db": 10,
     "command": "forward",
+    "file_stem": "forward",
     "take": 1
   },
   {
@@ -413,6 +464,7 @@
     "noise_type": "crowd",
     "snr_db": 20,
     "command": "forward",
+    "file_stem": "forward",
     "take": 1
   },
   {
@@ -421,6 +473,7 @@
     "noise_type": "machine",
     "snr_db": -5,
     "command": "forward",
+    "file_stem": "forward",
     "take": 1
   },
   {
@@ -429,6 +482,7 @@
     "noise_type": "machine",
     "snr_db": 0,
     "command": "forward",
+    "file_stem": "forward",
     "take": 1
   },
   {
@@ -437,6 +491,7 @@
     "noise_type": "machine",
     "snr_db": 10,
     "command": "forward",
+    "file_stem": "forward",
     "take": 1
   },
   {
@@ -445,6 +500,7 @@
     "noise_type": "machine",
     "snr_db": 20,
     "command": "forward",
+    "file_stem": "forward",
     "take": 1
   },
   {
@@ -453,6 +509,7 @@
     "noise_type": "office",
     "snr_db": -5,
     "command": "forward",
+    "file_stem": "forward",
     "take": 1
   },
   {
@@ -461,6 +518,7 @@
     "noise_type": "office",
     "snr_db": 0,
     "command": "forward",
+    "file_stem": "forward",
     "take": 1
   },
   {
@@ -469,6 +527,7 @@
     "noise_type": "office",
     "snr_db": 10,
     "command": "forward",
+    "file_stem": "forward",
     "take": 1
   },
   {
@@ -477,6 +536,7 @@
     "noise_type": "office",
     "snr_db": 20,
     "command": "forward",
+    "file_stem": "forward",
     "take": 1
   },
   {
@@ -485,6 +545,7 @@
     "noise_type": "street",
     "snr_db": -5,
     "command": "forward",
+    "file_stem": "forward",
     "take": 1
   },
   {
@@ -493,6 +554,7 @@
     "noise_type": "street",
     "snr_db": 0,
     "command": "forward",
+    "file_stem": "forward",
     "take": 1
   },
   {
@@ -501,6 +563,7 @@
     "noise_type": "street",
     "snr_db": 10,
     "command": "forward",
+    "file_stem": "forward",
     "take": 1
   },
   {
@@ -509,6 +572,7 @@
     "noise_type": "street",
     "snr_db": 20,
     "command": "forward",
+    "file_stem": "forward",
     "take": 1
   },
   {
@@ -517,6 +581,7 @@
     "noise_type": "crowd",
     "snr_db": -5,
     "command": "forward",
+    "file_stem": "forward",
     "take": 2
   },
   {
@@ -525,6 +590,7 @@
     "noise_type": "crowd",
     "snr_db": 0,
     "command": "forward",
+    "file_stem": "forward",
     "take": 2
   },
   {
@@ -533,6 +599,7 @@
     "noise_type": "crowd",
     "snr_db": 10,
     "command": "forward",
+    "file_stem": "forward",
     "take": 2
   },
   {
@@ -541,6 +608,7 @@
     "noise_type": "crowd",
     "snr_db": 20,
     "command": "forward",
+    "file_stem": "forward",
     "take": 2
   },
   {
@@ -549,6 +617,7 @@
     "noise_type": "machine",
     "snr_db": -5,
     "command": "forward",
+    "file_stem": "forward",
     "take": 2
   },
   {
@@ -557,6 +626,7 @@
     "noise_type": "machine",
     "snr_db": 0,
     "command": "forward",
+    "file_stem": "forward",
     "take": 2
   },
   {
@@ -565,6 +635,7 @@
     "noise_type": "machine",
     "snr_db": 10,
     "command": "forward",
+    "file_stem": "forward",
     "take": 2
   },
   {
@@ -573,6 +644,7 @@
     "noise_type": "machine",
     "snr_db": 20,
     "command": "forward",
+    "file_stem": "forward",
     "take": 2
   },
   {
@@ -581,6 +653,7 @@
     "noise_type": "office",
     "snr_db": -5,
     "command": "forward",
+    "file_stem": "forward",
     "take": 2
   },
   {
@@ -589,6 +662,7 @@
     "noise_type": "office",
     "snr_db": 0,
     "command": "forward",
+    "file_stem": "forward",
     "take": 2
   },
   {
@@ -597,6 +671,7 @@
     "noise_type": "office",
     "snr_db": 10,
     "command": "forward",
+    "file_stem": "forward",
     "take": 2
   },
   {
@@ -605,6 +680,7 @@
     "noise_type": "office",
     "snr_db": 20,
     "command": "forward",
+    "file_stem": "forward",
     "take": 2
   },
   {
@@ -613,6 +689,7 @@
     "noise_type": "street",
     "snr_db": -5,
     "command": "forward",
+    "file_stem": "forward",
     "take": 2
   },
   {
@@ -621,6 +698,7 @@
     "noise_type": "street",
     "snr_db": 0,
     "command": "forward",
+    "file_stem": "forward",
     "take": 2
   },
   {
@@ -629,6 +707,7 @@
     "noise_type": "street",
     "snr_db": 10,
     "command": "forward",
+    "file_stem": "forward",
     "take": 2
   },
   {
@@ -637,6 +716,7 @@
     "noise_type": "street",
     "snr_db": 20,
     "command": "forward",
+    "file_stem": "forward",
     "take": 2
   },
   {
@@ -645,6 +725,7 @@
     "noise_type": "crowd",
     "snr_db": -5,
     "command": "forward",
+    "file_stem": "forward",
     "take": 3
   },
   {
@@ -653,6 +734,7 @@
     "noise_type": "crowd",
     "snr_db": 0,
     "command": "forward",
+    "file_stem": "forward",
     "take": 3
   },
   {
@@ -661,6 +743,7 @@
     "noise_type": "crowd",
     "snr_db": 10,
     "command": "forward",
+    "file_stem": "forward",
     "take": 3
   },
   {
@@ -669,6 +752,7 @@
     "noise_type": "crowd",
     "snr_db": 20,
     "command": "forward",
+    "file_stem": "forward",
     "take": 3
   },
   {
@@ -677,6 +761,7 @@
     "noise_type": "machine",
     "snr_db": -5,
     "command": "forward",
+    "file_stem": "forward",
     "take": 3
   },
   {
@@ -685,6 +770,7 @@
     "noise_type": "machine",
     "snr_db": 0,
     "command": "forward",
+    "file_stem": "forward",
     "take": 3
   },
   {
@@ -693,6 +779,7 @@
     "noise_type": "machine",
     "snr_db": 10,
     "command": "forward",
+    "file_stem": "forward",
     "take": 3
   },
   {
@@ -701,6 +788,7 @@
     "noise_type": "machine",
     "snr_db": 20,
     "command": "forward",
+    "file_stem": "forward",
     "take": 3
   },
   {
@@ -709,6 +797,7 @@
     "noise_type": "office",
     "snr_db": -5,
     "command": "forward",
+    "file_stem": "forward",
     "take": 3
   },
   {
@@ -717,6 +806,7 @@
     "noise_type": "office",
     "snr_db": 0,
     "command": "forward",
+    "file_stem": "forward",
     "take": 3
   },
   {
@@ -725,6 +815,7 @@
     "noise_type": "office",
     "snr_db": 10,
     "command": "forward",
+    "file_stem": "forward",
     "take": 3
   },
   {
@@ -733,6 +824,7 @@
     "noise_type": "office",
     "snr_db": 20,
     "command": "forward",
+    "file_stem": "forward",
     "take": 3
   },
   {
@@ -741,6 +833,7 @@
     "noise_type": "street",
     "snr_db": -5,
     "command": "forward",
+    "file_stem": "forward",
     "take": 3
   },
   {
@@ -749,6 +842,7 @@
     "noise_type": "street",
     "snr_db": 0,
     "command": "forward",
+    "file_stem": "forward",
     "take": 3
   },
   {
@@ -757,6 +851,7 @@
     "noise_type": "street",
     "snr_db": 10,
     "command": "forward",
+    "file_stem": "forward",
     "take": 3
   },
   {
@@ -765,6 +860,2167 @@
     "noise_type": "street",
     "snr_db": 20,
     "command": "forward",
+    "file_stem": "forward",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-charging-station_1_crowd_snr-5db.wav",
+    "ground_truth": "go to charging station",
+    "noise_type": "crowd",
+    "snr_db": -5,
+    "command": "go to charging station",
+    "file_stem": "go-to-charging-station",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-charging-station_1_crowd_snr0db.wav",
+    "ground_truth": "go to charging station",
+    "noise_type": "crowd",
+    "snr_db": 0,
+    "command": "go to charging station",
+    "file_stem": "go-to-charging-station",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-charging-station_1_crowd_snr10db.wav",
+    "ground_truth": "go to charging station",
+    "noise_type": "crowd",
+    "snr_db": 10,
+    "command": "go to charging station",
+    "file_stem": "go-to-charging-station",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-charging-station_1_crowd_snr20db.wav",
+    "ground_truth": "go to charging station",
+    "noise_type": "crowd",
+    "snr_db": 20,
+    "command": "go to charging station",
+    "file_stem": "go-to-charging-station",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-charging-station_1_machine_snr-5db.wav",
+    "ground_truth": "go to charging station",
+    "noise_type": "machine",
+    "snr_db": -5,
+    "command": "go to charging station",
+    "file_stem": "go-to-charging-station",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-charging-station_1_machine_snr0db.wav",
+    "ground_truth": "go to charging station",
+    "noise_type": "machine",
+    "snr_db": 0,
+    "command": "go to charging station",
+    "file_stem": "go-to-charging-station",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-charging-station_1_machine_snr10db.wav",
+    "ground_truth": "go to charging station",
+    "noise_type": "machine",
+    "snr_db": 10,
+    "command": "go to charging station",
+    "file_stem": "go-to-charging-station",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-charging-station_1_machine_snr20db.wav",
+    "ground_truth": "go to charging station",
+    "noise_type": "machine",
+    "snr_db": 20,
+    "command": "go to charging station",
+    "file_stem": "go-to-charging-station",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-charging-station_1_office_snr-5db.wav",
+    "ground_truth": "go to charging station",
+    "noise_type": "office",
+    "snr_db": -5,
+    "command": "go to charging station",
+    "file_stem": "go-to-charging-station",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-charging-station_1_office_snr0db.wav",
+    "ground_truth": "go to charging station",
+    "noise_type": "office",
+    "snr_db": 0,
+    "command": "go to charging station",
+    "file_stem": "go-to-charging-station",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-charging-station_1_office_snr10db.wav",
+    "ground_truth": "go to charging station",
+    "noise_type": "office",
+    "snr_db": 10,
+    "command": "go to charging station",
+    "file_stem": "go-to-charging-station",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-charging-station_1_office_snr20db.wav",
+    "ground_truth": "go to charging station",
+    "noise_type": "office",
+    "snr_db": 20,
+    "command": "go to charging station",
+    "file_stem": "go-to-charging-station",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-charging-station_1_street_snr-5db.wav",
+    "ground_truth": "go to charging station",
+    "noise_type": "street",
+    "snr_db": -5,
+    "command": "go to charging station",
+    "file_stem": "go-to-charging-station",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-charging-station_1_street_snr0db.wav",
+    "ground_truth": "go to charging station",
+    "noise_type": "street",
+    "snr_db": 0,
+    "command": "go to charging station",
+    "file_stem": "go-to-charging-station",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-charging-station_1_street_snr10db.wav",
+    "ground_truth": "go to charging station",
+    "noise_type": "street",
+    "snr_db": 10,
+    "command": "go to charging station",
+    "file_stem": "go-to-charging-station",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-charging-station_1_street_snr20db.wav",
+    "ground_truth": "go to charging station",
+    "noise_type": "street",
+    "snr_db": 20,
+    "command": "go to charging station",
+    "file_stem": "go-to-charging-station",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-charging-station_2_crowd_snr-5db.wav",
+    "ground_truth": "go to charging station",
+    "noise_type": "crowd",
+    "snr_db": -5,
+    "command": "go to charging station",
+    "file_stem": "go-to-charging-station",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-charging-station_2_crowd_snr0db.wav",
+    "ground_truth": "go to charging station",
+    "noise_type": "crowd",
+    "snr_db": 0,
+    "command": "go to charging station",
+    "file_stem": "go-to-charging-station",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-charging-station_2_crowd_snr10db.wav",
+    "ground_truth": "go to charging station",
+    "noise_type": "crowd",
+    "snr_db": 10,
+    "command": "go to charging station",
+    "file_stem": "go-to-charging-station",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-charging-station_2_crowd_snr20db.wav",
+    "ground_truth": "go to charging station",
+    "noise_type": "crowd",
+    "snr_db": 20,
+    "command": "go to charging station",
+    "file_stem": "go-to-charging-station",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-charging-station_2_machine_snr-5db.wav",
+    "ground_truth": "go to charging station",
+    "noise_type": "machine",
+    "snr_db": -5,
+    "command": "go to charging station",
+    "file_stem": "go-to-charging-station",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-charging-station_2_machine_snr0db.wav",
+    "ground_truth": "go to charging station",
+    "noise_type": "machine",
+    "snr_db": 0,
+    "command": "go to charging station",
+    "file_stem": "go-to-charging-station",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-charging-station_2_machine_snr10db.wav",
+    "ground_truth": "go to charging station",
+    "noise_type": "machine",
+    "snr_db": 10,
+    "command": "go to charging station",
+    "file_stem": "go-to-charging-station",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-charging-station_2_machine_snr20db.wav",
+    "ground_truth": "go to charging station",
+    "noise_type": "machine",
+    "snr_db": 20,
+    "command": "go to charging station",
+    "file_stem": "go-to-charging-station",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-charging-station_2_office_snr-5db.wav",
+    "ground_truth": "go to charging station",
+    "noise_type": "office",
+    "snr_db": -5,
+    "command": "go to charging station",
+    "file_stem": "go-to-charging-station",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-charging-station_2_office_snr0db.wav",
+    "ground_truth": "go to charging station",
+    "noise_type": "office",
+    "snr_db": 0,
+    "command": "go to charging station",
+    "file_stem": "go-to-charging-station",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-charging-station_2_office_snr10db.wav",
+    "ground_truth": "go to charging station",
+    "noise_type": "office",
+    "snr_db": 10,
+    "command": "go to charging station",
+    "file_stem": "go-to-charging-station",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-charging-station_2_office_snr20db.wav",
+    "ground_truth": "go to charging station",
+    "noise_type": "office",
+    "snr_db": 20,
+    "command": "go to charging station",
+    "file_stem": "go-to-charging-station",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-charging-station_2_street_snr-5db.wav",
+    "ground_truth": "go to charging station",
+    "noise_type": "street",
+    "snr_db": -5,
+    "command": "go to charging station",
+    "file_stem": "go-to-charging-station",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-charging-station_2_street_snr0db.wav",
+    "ground_truth": "go to charging station",
+    "noise_type": "street",
+    "snr_db": 0,
+    "command": "go to charging station",
+    "file_stem": "go-to-charging-station",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-charging-station_2_street_snr10db.wav",
+    "ground_truth": "go to charging station",
+    "noise_type": "street",
+    "snr_db": 10,
+    "command": "go to charging station",
+    "file_stem": "go-to-charging-station",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-charging-station_2_street_snr20db.wav",
+    "ground_truth": "go to charging station",
+    "noise_type": "street",
+    "snr_db": 20,
+    "command": "go to charging station",
+    "file_stem": "go-to-charging-station",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-charging-station_3_crowd_snr-5db.wav",
+    "ground_truth": "go to charging station",
+    "noise_type": "crowd",
+    "snr_db": -5,
+    "command": "go to charging station",
+    "file_stem": "go-to-charging-station",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-charging-station_3_crowd_snr0db.wav",
+    "ground_truth": "go to charging station",
+    "noise_type": "crowd",
+    "snr_db": 0,
+    "command": "go to charging station",
+    "file_stem": "go-to-charging-station",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-charging-station_3_crowd_snr10db.wav",
+    "ground_truth": "go to charging station",
+    "noise_type": "crowd",
+    "snr_db": 10,
+    "command": "go to charging station",
+    "file_stem": "go-to-charging-station",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-charging-station_3_crowd_snr20db.wav",
+    "ground_truth": "go to charging station",
+    "noise_type": "crowd",
+    "snr_db": 20,
+    "command": "go to charging station",
+    "file_stem": "go-to-charging-station",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-charging-station_3_machine_snr-5db.wav",
+    "ground_truth": "go to charging station",
+    "noise_type": "machine",
+    "snr_db": -5,
+    "command": "go to charging station",
+    "file_stem": "go-to-charging-station",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-charging-station_3_machine_snr0db.wav",
+    "ground_truth": "go to charging station",
+    "noise_type": "machine",
+    "snr_db": 0,
+    "command": "go to charging station",
+    "file_stem": "go-to-charging-station",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-charging-station_3_machine_snr10db.wav",
+    "ground_truth": "go to charging station",
+    "noise_type": "machine",
+    "snr_db": 10,
+    "command": "go to charging station",
+    "file_stem": "go-to-charging-station",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-charging-station_3_machine_snr20db.wav",
+    "ground_truth": "go to charging station",
+    "noise_type": "machine",
+    "snr_db": 20,
+    "command": "go to charging station",
+    "file_stem": "go-to-charging-station",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-charging-station_3_office_snr-5db.wav",
+    "ground_truth": "go to charging station",
+    "noise_type": "office",
+    "snr_db": -5,
+    "command": "go to charging station",
+    "file_stem": "go-to-charging-station",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-charging-station_3_office_snr0db.wav",
+    "ground_truth": "go to charging station",
+    "noise_type": "office",
+    "snr_db": 0,
+    "command": "go to charging station",
+    "file_stem": "go-to-charging-station",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-charging-station_3_office_snr10db.wav",
+    "ground_truth": "go to charging station",
+    "noise_type": "office",
+    "snr_db": 10,
+    "command": "go to charging station",
+    "file_stem": "go-to-charging-station",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-charging-station_3_office_snr20db.wav",
+    "ground_truth": "go to charging station",
+    "noise_type": "office",
+    "snr_db": 20,
+    "command": "go to charging station",
+    "file_stem": "go-to-charging-station",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-charging-station_3_street_snr-5db.wav",
+    "ground_truth": "go to charging station",
+    "noise_type": "street",
+    "snr_db": -5,
+    "command": "go to charging station",
+    "file_stem": "go-to-charging-station",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-charging-station_3_street_snr0db.wav",
+    "ground_truth": "go to charging station",
+    "noise_type": "street",
+    "snr_db": 0,
+    "command": "go to charging station",
+    "file_stem": "go-to-charging-station",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-charging-station_3_street_snr10db.wav",
+    "ground_truth": "go to charging station",
+    "noise_type": "street",
+    "snr_db": 10,
+    "command": "go to charging station",
+    "file_stem": "go-to-charging-station",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-charging-station_3_street_snr20db.wav",
+    "ground_truth": "go to charging station",
+    "noise_type": "street",
+    "snr_db": 20,
+    "command": "go to charging station",
+    "file_stem": "go-to-charging-station",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-door_1_crowd_snr-5db.wav",
+    "ground_truth": "go to door",
+    "noise_type": "crowd",
+    "snr_db": -5,
+    "command": "go to door",
+    "file_stem": "go-to-door",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-door_1_crowd_snr0db.wav",
+    "ground_truth": "go to door",
+    "noise_type": "crowd",
+    "snr_db": 0,
+    "command": "go to door",
+    "file_stem": "go-to-door",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-door_1_crowd_snr10db.wav",
+    "ground_truth": "go to door",
+    "noise_type": "crowd",
+    "snr_db": 10,
+    "command": "go to door",
+    "file_stem": "go-to-door",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-door_1_crowd_snr20db.wav",
+    "ground_truth": "go to door",
+    "noise_type": "crowd",
+    "snr_db": 20,
+    "command": "go to door",
+    "file_stem": "go-to-door",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-door_1_machine_snr-5db.wav",
+    "ground_truth": "go to door",
+    "noise_type": "machine",
+    "snr_db": -5,
+    "command": "go to door",
+    "file_stem": "go-to-door",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-door_1_machine_snr0db.wav",
+    "ground_truth": "go to door",
+    "noise_type": "machine",
+    "snr_db": 0,
+    "command": "go to door",
+    "file_stem": "go-to-door",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-door_1_machine_snr10db.wav",
+    "ground_truth": "go to door",
+    "noise_type": "machine",
+    "snr_db": 10,
+    "command": "go to door",
+    "file_stem": "go-to-door",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-door_1_machine_snr20db.wav",
+    "ground_truth": "go to door",
+    "noise_type": "machine",
+    "snr_db": 20,
+    "command": "go to door",
+    "file_stem": "go-to-door",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-door_1_office_snr-5db.wav",
+    "ground_truth": "go to door",
+    "noise_type": "office",
+    "snr_db": -5,
+    "command": "go to door",
+    "file_stem": "go-to-door",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-door_1_office_snr0db.wav",
+    "ground_truth": "go to door",
+    "noise_type": "office",
+    "snr_db": 0,
+    "command": "go to door",
+    "file_stem": "go-to-door",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-door_1_office_snr10db.wav",
+    "ground_truth": "go to door",
+    "noise_type": "office",
+    "snr_db": 10,
+    "command": "go to door",
+    "file_stem": "go-to-door",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-door_1_office_snr20db.wav",
+    "ground_truth": "go to door",
+    "noise_type": "office",
+    "snr_db": 20,
+    "command": "go to door",
+    "file_stem": "go-to-door",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-door_1_street_snr-5db.wav",
+    "ground_truth": "go to door",
+    "noise_type": "street",
+    "snr_db": -5,
+    "command": "go to door",
+    "file_stem": "go-to-door",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-door_1_street_snr0db.wav",
+    "ground_truth": "go to door",
+    "noise_type": "street",
+    "snr_db": 0,
+    "command": "go to door",
+    "file_stem": "go-to-door",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-door_1_street_snr10db.wav",
+    "ground_truth": "go to door",
+    "noise_type": "street",
+    "snr_db": 10,
+    "command": "go to door",
+    "file_stem": "go-to-door",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-door_1_street_snr20db.wav",
+    "ground_truth": "go to door",
+    "noise_type": "street",
+    "snr_db": 20,
+    "command": "go to door",
+    "file_stem": "go-to-door",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-door_2_crowd_snr-5db.wav",
+    "ground_truth": "go to door",
+    "noise_type": "crowd",
+    "snr_db": -5,
+    "command": "go to door",
+    "file_stem": "go-to-door",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-door_2_crowd_snr0db.wav",
+    "ground_truth": "go to door",
+    "noise_type": "crowd",
+    "snr_db": 0,
+    "command": "go to door",
+    "file_stem": "go-to-door",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-door_2_crowd_snr10db.wav",
+    "ground_truth": "go to door",
+    "noise_type": "crowd",
+    "snr_db": 10,
+    "command": "go to door",
+    "file_stem": "go-to-door",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-door_2_crowd_snr20db.wav",
+    "ground_truth": "go to door",
+    "noise_type": "crowd",
+    "snr_db": 20,
+    "command": "go to door",
+    "file_stem": "go-to-door",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-door_2_machine_snr-5db.wav",
+    "ground_truth": "go to door",
+    "noise_type": "machine",
+    "snr_db": -5,
+    "command": "go to door",
+    "file_stem": "go-to-door",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-door_2_machine_snr0db.wav",
+    "ground_truth": "go to door",
+    "noise_type": "machine",
+    "snr_db": 0,
+    "command": "go to door",
+    "file_stem": "go-to-door",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-door_2_machine_snr10db.wav",
+    "ground_truth": "go to door",
+    "noise_type": "machine",
+    "snr_db": 10,
+    "command": "go to door",
+    "file_stem": "go-to-door",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-door_2_machine_snr20db.wav",
+    "ground_truth": "go to door",
+    "noise_type": "machine",
+    "snr_db": 20,
+    "command": "go to door",
+    "file_stem": "go-to-door",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-door_2_office_snr-5db.wav",
+    "ground_truth": "go to door",
+    "noise_type": "office",
+    "snr_db": -5,
+    "command": "go to door",
+    "file_stem": "go-to-door",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-door_2_office_snr0db.wav",
+    "ground_truth": "go to door",
+    "noise_type": "office",
+    "snr_db": 0,
+    "command": "go to door",
+    "file_stem": "go-to-door",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-door_2_office_snr10db.wav",
+    "ground_truth": "go to door",
+    "noise_type": "office",
+    "snr_db": 10,
+    "command": "go to door",
+    "file_stem": "go-to-door",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-door_2_office_snr20db.wav",
+    "ground_truth": "go to door",
+    "noise_type": "office",
+    "snr_db": 20,
+    "command": "go to door",
+    "file_stem": "go-to-door",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-door_2_street_snr-5db.wav",
+    "ground_truth": "go to door",
+    "noise_type": "street",
+    "snr_db": -5,
+    "command": "go to door",
+    "file_stem": "go-to-door",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-door_2_street_snr0db.wav",
+    "ground_truth": "go to door",
+    "noise_type": "street",
+    "snr_db": 0,
+    "command": "go to door",
+    "file_stem": "go-to-door",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-door_2_street_snr10db.wav",
+    "ground_truth": "go to door",
+    "noise_type": "street",
+    "snr_db": 10,
+    "command": "go to door",
+    "file_stem": "go-to-door",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-door_2_street_snr20db.wav",
+    "ground_truth": "go to door",
+    "noise_type": "street",
+    "snr_db": 20,
+    "command": "go to door",
+    "file_stem": "go-to-door",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-door_3_crowd_snr-5db.wav",
+    "ground_truth": "go to door",
+    "noise_type": "crowd",
+    "snr_db": -5,
+    "command": "go to door",
+    "file_stem": "go-to-door",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-door_3_crowd_snr0db.wav",
+    "ground_truth": "go to door",
+    "noise_type": "crowd",
+    "snr_db": 0,
+    "command": "go to door",
+    "file_stem": "go-to-door",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-door_3_crowd_snr10db.wav",
+    "ground_truth": "go to door",
+    "noise_type": "crowd",
+    "snr_db": 10,
+    "command": "go to door",
+    "file_stem": "go-to-door",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-door_3_crowd_snr20db.wav",
+    "ground_truth": "go to door",
+    "noise_type": "crowd",
+    "snr_db": 20,
+    "command": "go to door",
+    "file_stem": "go-to-door",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-door_3_machine_snr-5db.wav",
+    "ground_truth": "go to door",
+    "noise_type": "machine",
+    "snr_db": -5,
+    "command": "go to door",
+    "file_stem": "go-to-door",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-door_3_machine_snr0db.wav",
+    "ground_truth": "go to door",
+    "noise_type": "machine",
+    "snr_db": 0,
+    "command": "go to door",
+    "file_stem": "go-to-door",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-door_3_machine_snr10db.wav",
+    "ground_truth": "go to door",
+    "noise_type": "machine",
+    "snr_db": 10,
+    "command": "go to door",
+    "file_stem": "go-to-door",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-door_3_machine_snr20db.wav",
+    "ground_truth": "go to door",
+    "noise_type": "machine",
+    "snr_db": 20,
+    "command": "go to door",
+    "file_stem": "go-to-door",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-door_3_office_snr-5db.wav",
+    "ground_truth": "go to door",
+    "noise_type": "office",
+    "snr_db": -5,
+    "command": "go to door",
+    "file_stem": "go-to-door",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-door_3_office_snr0db.wav",
+    "ground_truth": "go to door",
+    "noise_type": "office",
+    "snr_db": 0,
+    "command": "go to door",
+    "file_stem": "go-to-door",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-door_3_office_snr10db.wav",
+    "ground_truth": "go to door",
+    "noise_type": "office",
+    "snr_db": 10,
+    "command": "go to door",
+    "file_stem": "go-to-door",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-door_3_office_snr20db.wav",
+    "ground_truth": "go to door",
+    "noise_type": "office",
+    "snr_db": 20,
+    "command": "go to door",
+    "file_stem": "go-to-door",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-door_3_street_snr-5db.wav",
+    "ground_truth": "go to door",
+    "noise_type": "street",
+    "snr_db": -5,
+    "command": "go to door",
+    "file_stem": "go-to-door",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-door_3_street_snr0db.wav",
+    "ground_truth": "go to door",
+    "noise_type": "street",
+    "snr_db": 0,
+    "command": "go to door",
+    "file_stem": "go-to-door",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-door_3_street_snr10db.wav",
+    "ground_truth": "go to door",
+    "noise_type": "street",
+    "snr_db": 10,
+    "command": "go to door",
+    "file_stem": "go-to-door",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-door_3_street_snr20db.wav",
+    "ground_truth": "go to door",
+    "noise_type": "street",
+    "snr_db": 20,
+    "command": "go to door",
+    "file_stem": "go-to-door",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-kitchen_1_crowd_snr-5db.wav",
+    "ground_truth": "go to kitchen",
+    "noise_type": "crowd",
+    "snr_db": -5,
+    "command": "go to kitchen",
+    "file_stem": "go-to-kitchen",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-kitchen_1_crowd_snr0db.wav",
+    "ground_truth": "go to kitchen",
+    "noise_type": "crowd",
+    "snr_db": 0,
+    "command": "go to kitchen",
+    "file_stem": "go-to-kitchen",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-kitchen_1_crowd_snr10db.wav",
+    "ground_truth": "go to kitchen",
+    "noise_type": "crowd",
+    "snr_db": 10,
+    "command": "go to kitchen",
+    "file_stem": "go-to-kitchen",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-kitchen_1_crowd_snr20db.wav",
+    "ground_truth": "go to kitchen",
+    "noise_type": "crowd",
+    "snr_db": 20,
+    "command": "go to kitchen",
+    "file_stem": "go-to-kitchen",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-kitchen_1_machine_snr-5db.wav",
+    "ground_truth": "go to kitchen",
+    "noise_type": "machine",
+    "snr_db": -5,
+    "command": "go to kitchen",
+    "file_stem": "go-to-kitchen",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-kitchen_1_machine_snr0db.wav",
+    "ground_truth": "go to kitchen",
+    "noise_type": "machine",
+    "snr_db": 0,
+    "command": "go to kitchen",
+    "file_stem": "go-to-kitchen",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-kitchen_1_machine_snr10db.wav",
+    "ground_truth": "go to kitchen",
+    "noise_type": "machine",
+    "snr_db": 10,
+    "command": "go to kitchen",
+    "file_stem": "go-to-kitchen",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-kitchen_1_machine_snr20db.wav",
+    "ground_truth": "go to kitchen",
+    "noise_type": "machine",
+    "snr_db": 20,
+    "command": "go to kitchen",
+    "file_stem": "go-to-kitchen",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-kitchen_1_office_snr-5db.wav",
+    "ground_truth": "go to kitchen",
+    "noise_type": "office",
+    "snr_db": -5,
+    "command": "go to kitchen",
+    "file_stem": "go-to-kitchen",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-kitchen_1_office_snr0db.wav",
+    "ground_truth": "go to kitchen",
+    "noise_type": "office",
+    "snr_db": 0,
+    "command": "go to kitchen",
+    "file_stem": "go-to-kitchen",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-kitchen_1_office_snr10db.wav",
+    "ground_truth": "go to kitchen",
+    "noise_type": "office",
+    "snr_db": 10,
+    "command": "go to kitchen",
+    "file_stem": "go-to-kitchen",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-kitchen_1_office_snr20db.wav",
+    "ground_truth": "go to kitchen",
+    "noise_type": "office",
+    "snr_db": 20,
+    "command": "go to kitchen",
+    "file_stem": "go-to-kitchen",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-kitchen_1_street_snr-5db.wav",
+    "ground_truth": "go to kitchen",
+    "noise_type": "street",
+    "snr_db": -5,
+    "command": "go to kitchen",
+    "file_stem": "go-to-kitchen",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-kitchen_1_street_snr0db.wav",
+    "ground_truth": "go to kitchen",
+    "noise_type": "street",
+    "snr_db": 0,
+    "command": "go to kitchen",
+    "file_stem": "go-to-kitchen",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-kitchen_1_street_snr10db.wav",
+    "ground_truth": "go to kitchen",
+    "noise_type": "street",
+    "snr_db": 10,
+    "command": "go to kitchen",
+    "file_stem": "go-to-kitchen",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-kitchen_1_street_snr20db.wav",
+    "ground_truth": "go to kitchen",
+    "noise_type": "street",
+    "snr_db": 20,
+    "command": "go to kitchen",
+    "file_stem": "go-to-kitchen",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-kitchen_2_crowd_snr-5db.wav",
+    "ground_truth": "go to kitchen",
+    "noise_type": "crowd",
+    "snr_db": -5,
+    "command": "go to kitchen",
+    "file_stem": "go-to-kitchen",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-kitchen_2_crowd_snr0db.wav",
+    "ground_truth": "go to kitchen",
+    "noise_type": "crowd",
+    "snr_db": 0,
+    "command": "go to kitchen",
+    "file_stem": "go-to-kitchen",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-kitchen_2_crowd_snr10db.wav",
+    "ground_truth": "go to kitchen",
+    "noise_type": "crowd",
+    "snr_db": 10,
+    "command": "go to kitchen",
+    "file_stem": "go-to-kitchen",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-kitchen_2_crowd_snr20db.wav",
+    "ground_truth": "go to kitchen",
+    "noise_type": "crowd",
+    "snr_db": 20,
+    "command": "go to kitchen",
+    "file_stem": "go-to-kitchen",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-kitchen_2_machine_snr-5db.wav",
+    "ground_truth": "go to kitchen",
+    "noise_type": "machine",
+    "snr_db": -5,
+    "command": "go to kitchen",
+    "file_stem": "go-to-kitchen",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-kitchen_2_machine_snr0db.wav",
+    "ground_truth": "go to kitchen",
+    "noise_type": "machine",
+    "snr_db": 0,
+    "command": "go to kitchen",
+    "file_stem": "go-to-kitchen",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-kitchen_2_machine_snr10db.wav",
+    "ground_truth": "go to kitchen",
+    "noise_type": "machine",
+    "snr_db": 10,
+    "command": "go to kitchen",
+    "file_stem": "go-to-kitchen",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-kitchen_2_machine_snr20db.wav",
+    "ground_truth": "go to kitchen",
+    "noise_type": "machine",
+    "snr_db": 20,
+    "command": "go to kitchen",
+    "file_stem": "go-to-kitchen",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-kitchen_2_office_snr-5db.wav",
+    "ground_truth": "go to kitchen",
+    "noise_type": "office",
+    "snr_db": -5,
+    "command": "go to kitchen",
+    "file_stem": "go-to-kitchen",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-kitchen_2_office_snr0db.wav",
+    "ground_truth": "go to kitchen",
+    "noise_type": "office",
+    "snr_db": 0,
+    "command": "go to kitchen",
+    "file_stem": "go-to-kitchen",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-kitchen_2_office_snr10db.wav",
+    "ground_truth": "go to kitchen",
+    "noise_type": "office",
+    "snr_db": 10,
+    "command": "go to kitchen",
+    "file_stem": "go-to-kitchen",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-kitchen_2_office_snr20db.wav",
+    "ground_truth": "go to kitchen",
+    "noise_type": "office",
+    "snr_db": 20,
+    "command": "go to kitchen",
+    "file_stem": "go-to-kitchen",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-kitchen_2_street_snr-5db.wav",
+    "ground_truth": "go to kitchen",
+    "noise_type": "street",
+    "snr_db": -5,
+    "command": "go to kitchen",
+    "file_stem": "go-to-kitchen",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-kitchen_2_street_snr0db.wav",
+    "ground_truth": "go to kitchen",
+    "noise_type": "street",
+    "snr_db": 0,
+    "command": "go to kitchen",
+    "file_stem": "go-to-kitchen",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-kitchen_2_street_snr10db.wav",
+    "ground_truth": "go to kitchen",
+    "noise_type": "street",
+    "snr_db": 10,
+    "command": "go to kitchen",
+    "file_stem": "go-to-kitchen",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-kitchen_2_street_snr20db.wav",
+    "ground_truth": "go to kitchen",
+    "noise_type": "street",
+    "snr_db": 20,
+    "command": "go to kitchen",
+    "file_stem": "go-to-kitchen",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-kitchen_3_crowd_snr-5db.wav",
+    "ground_truth": "go to kitchen",
+    "noise_type": "crowd",
+    "snr_db": -5,
+    "command": "go to kitchen",
+    "file_stem": "go-to-kitchen",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-kitchen_3_crowd_snr0db.wav",
+    "ground_truth": "go to kitchen",
+    "noise_type": "crowd",
+    "snr_db": 0,
+    "command": "go to kitchen",
+    "file_stem": "go-to-kitchen",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-kitchen_3_crowd_snr10db.wav",
+    "ground_truth": "go to kitchen",
+    "noise_type": "crowd",
+    "snr_db": 10,
+    "command": "go to kitchen",
+    "file_stem": "go-to-kitchen",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-kitchen_3_crowd_snr20db.wav",
+    "ground_truth": "go to kitchen",
+    "noise_type": "crowd",
+    "snr_db": 20,
+    "command": "go to kitchen",
+    "file_stem": "go-to-kitchen",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-kitchen_3_machine_snr-5db.wav",
+    "ground_truth": "go to kitchen",
+    "noise_type": "machine",
+    "snr_db": -5,
+    "command": "go to kitchen",
+    "file_stem": "go-to-kitchen",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-kitchen_3_machine_snr0db.wav",
+    "ground_truth": "go to kitchen",
+    "noise_type": "machine",
+    "snr_db": 0,
+    "command": "go to kitchen",
+    "file_stem": "go-to-kitchen",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-kitchen_3_machine_snr10db.wav",
+    "ground_truth": "go to kitchen",
+    "noise_type": "machine",
+    "snr_db": 10,
+    "command": "go to kitchen",
+    "file_stem": "go-to-kitchen",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-kitchen_3_machine_snr20db.wav",
+    "ground_truth": "go to kitchen",
+    "noise_type": "machine",
+    "snr_db": 20,
+    "command": "go to kitchen",
+    "file_stem": "go-to-kitchen",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-kitchen_3_office_snr-5db.wav",
+    "ground_truth": "go to kitchen",
+    "noise_type": "office",
+    "snr_db": -5,
+    "command": "go to kitchen",
+    "file_stem": "go-to-kitchen",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-kitchen_3_office_snr0db.wav",
+    "ground_truth": "go to kitchen",
+    "noise_type": "office",
+    "snr_db": 0,
+    "command": "go to kitchen",
+    "file_stem": "go-to-kitchen",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-kitchen_3_office_snr10db.wav",
+    "ground_truth": "go to kitchen",
+    "noise_type": "office",
+    "snr_db": 10,
+    "command": "go to kitchen",
+    "file_stem": "go-to-kitchen",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-kitchen_3_office_snr20db.wav",
+    "ground_truth": "go to kitchen",
+    "noise_type": "office",
+    "snr_db": 20,
+    "command": "go to kitchen",
+    "file_stem": "go-to-kitchen",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-kitchen_3_street_snr-5db.wav",
+    "ground_truth": "go to kitchen",
+    "noise_type": "street",
+    "snr_db": -5,
+    "command": "go to kitchen",
+    "file_stem": "go-to-kitchen",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-kitchen_3_street_snr0db.wav",
+    "ground_truth": "go to kitchen",
+    "noise_type": "street",
+    "snr_db": 0,
+    "command": "go to kitchen",
+    "file_stem": "go-to-kitchen",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-kitchen_3_street_snr10db.wav",
+    "ground_truth": "go to kitchen",
+    "noise_type": "street",
+    "snr_db": 10,
+    "command": "go to kitchen",
+    "file_stem": "go-to-kitchen",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-kitchen_3_street_snr20db.wav",
+    "ground_truth": "go to kitchen",
+    "noise_type": "street",
+    "snr_db": 20,
+    "command": "go to kitchen",
+    "file_stem": "go-to-kitchen",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-room_1_crowd_snr-5db.wav",
+    "ground_truth": "go to room",
+    "noise_type": "crowd",
+    "snr_db": -5,
+    "command": "go to room",
+    "file_stem": "go-to-room",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-room_1_crowd_snr0db.wav",
+    "ground_truth": "go to room",
+    "noise_type": "crowd",
+    "snr_db": 0,
+    "command": "go to room",
+    "file_stem": "go-to-room",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-room_1_crowd_snr10db.wav",
+    "ground_truth": "go to room",
+    "noise_type": "crowd",
+    "snr_db": 10,
+    "command": "go to room",
+    "file_stem": "go-to-room",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-room_1_crowd_snr20db.wav",
+    "ground_truth": "go to room",
+    "noise_type": "crowd",
+    "snr_db": 20,
+    "command": "go to room",
+    "file_stem": "go-to-room",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-room_1_machine_snr-5db.wav",
+    "ground_truth": "go to room",
+    "noise_type": "machine",
+    "snr_db": -5,
+    "command": "go to room",
+    "file_stem": "go-to-room",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-room_1_machine_snr0db.wav",
+    "ground_truth": "go to room",
+    "noise_type": "machine",
+    "snr_db": 0,
+    "command": "go to room",
+    "file_stem": "go-to-room",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-room_1_machine_snr10db.wav",
+    "ground_truth": "go to room",
+    "noise_type": "machine",
+    "snr_db": 10,
+    "command": "go to room",
+    "file_stem": "go-to-room",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-room_1_machine_snr20db.wav",
+    "ground_truth": "go to room",
+    "noise_type": "machine",
+    "snr_db": 20,
+    "command": "go to room",
+    "file_stem": "go-to-room",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-room_1_office_snr-5db.wav",
+    "ground_truth": "go to room",
+    "noise_type": "office",
+    "snr_db": -5,
+    "command": "go to room",
+    "file_stem": "go-to-room",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-room_1_office_snr0db.wav",
+    "ground_truth": "go to room",
+    "noise_type": "office",
+    "snr_db": 0,
+    "command": "go to room",
+    "file_stem": "go-to-room",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-room_1_office_snr10db.wav",
+    "ground_truth": "go to room",
+    "noise_type": "office",
+    "snr_db": 10,
+    "command": "go to room",
+    "file_stem": "go-to-room",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-room_1_office_snr20db.wav",
+    "ground_truth": "go to room",
+    "noise_type": "office",
+    "snr_db": 20,
+    "command": "go to room",
+    "file_stem": "go-to-room",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-room_1_street_snr-5db.wav",
+    "ground_truth": "go to room",
+    "noise_type": "street",
+    "snr_db": -5,
+    "command": "go to room",
+    "file_stem": "go-to-room",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-room_1_street_snr0db.wav",
+    "ground_truth": "go to room",
+    "noise_type": "street",
+    "snr_db": 0,
+    "command": "go to room",
+    "file_stem": "go-to-room",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-room_1_street_snr10db.wav",
+    "ground_truth": "go to room",
+    "noise_type": "street",
+    "snr_db": 10,
+    "command": "go to room",
+    "file_stem": "go-to-room",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-room_1_street_snr20db.wav",
+    "ground_truth": "go to room",
+    "noise_type": "street",
+    "snr_db": 20,
+    "command": "go to room",
+    "file_stem": "go-to-room",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-room_2_crowd_snr-5db.wav",
+    "ground_truth": "go to room",
+    "noise_type": "crowd",
+    "snr_db": -5,
+    "command": "go to room",
+    "file_stem": "go-to-room",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-room_2_crowd_snr0db.wav",
+    "ground_truth": "go to room",
+    "noise_type": "crowd",
+    "snr_db": 0,
+    "command": "go to room",
+    "file_stem": "go-to-room",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-room_2_crowd_snr10db.wav",
+    "ground_truth": "go to room",
+    "noise_type": "crowd",
+    "snr_db": 10,
+    "command": "go to room",
+    "file_stem": "go-to-room",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-room_2_crowd_snr20db.wav",
+    "ground_truth": "go to room",
+    "noise_type": "crowd",
+    "snr_db": 20,
+    "command": "go to room",
+    "file_stem": "go-to-room",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-room_2_machine_snr-5db.wav",
+    "ground_truth": "go to room",
+    "noise_type": "machine",
+    "snr_db": -5,
+    "command": "go to room",
+    "file_stem": "go-to-room",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-room_2_machine_snr0db.wav",
+    "ground_truth": "go to room",
+    "noise_type": "machine",
+    "snr_db": 0,
+    "command": "go to room",
+    "file_stem": "go-to-room",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-room_2_machine_snr10db.wav",
+    "ground_truth": "go to room",
+    "noise_type": "machine",
+    "snr_db": 10,
+    "command": "go to room",
+    "file_stem": "go-to-room",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-room_2_machine_snr20db.wav",
+    "ground_truth": "go to room",
+    "noise_type": "machine",
+    "snr_db": 20,
+    "command": "go to room",
+    "file_stem": "go-to-room",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-room_2_office_snr-5db.wav",
+    "ground_truth": "go to room",
+    "noise_type": "office",
+    "snr_db": -5,
+    "command": "go to room",
+    "file_stem": "go-to-room",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-room_2_office_snr0db.wav",
+    "ground_truth": "go to room",
+    "noise_type": "office",
+    "snr_db": 0,
+    "command": "go to room",
+    "file_stem": "go-to-room",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-room_2_office_snr10db.wav",
+    "ground_truth": "go to room",
+    "noise_type": "office",
+    "snr_db": 10,
+    "command": "go to room",
+    "file_stem": "go-to-room",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-room_2_office_snr20db.wav",
+    "ground_truth": "go to room",
+    "noise_type": "office",
+    "snr_db": 20,
+    "command": "go to room",
+    "file_stem": "go-to-room",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-room_2_street_snr-5db.wav",
+    "ground_truth": "go to room",
+    "noise_type": "street",
+    "snr_db": -5,
+    "command": "go to room",
+    "file_stem": "go-to-room",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-room_2_street_snr0db.wav",
+    "ground_truth": "go to room",
+    "noise_type": "street",
+    "snr_db": 0,
+    "command": "go to room",
+    "file_stem": "go-to-room",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-room_2_street_snr10db.wav",
+    "ground_truth": "go to room",
+    "noise_type": "street",
+    "snr_db": 10,
+    "command": "go to room",
+    "file_stem": "go-to-room",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-room_2_street_snr20db.wav",
+    "ground_truth": "go to room",
+    "noise_type": "street",
+    "snr_db": 20,
+    "command": "go to room",
+    "file_stem": "go-to-room",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-room_3_crowd_snr-5db.wav",
+    "ground_truth": "go to room",
+    "noise_type": "crowd",
+    "snr_db": -5,
+    "command": "go to room",
+    "file_stem": "go-to-room",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-room_3_crowd_snr0db.wav",
+    "ground_truth": "go to room",
+    "noise_type": "crowd",
+    "snr_db": 0,
+    "command": "go to room",
+    "file_stem": "go-to-room",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-room_3_crowd_snr10db.wav",
+    "ground_truth": "go to room",
+    "noise_type": "crowd",
+    "snr_db": 10,
+    "command": "go to room",
+    "file_stem": "go-to-room",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-room_3_crowd_snr20db.wav",
+    "ground_truth": "go to room",
+    "noise_type": "crowd",
+    "snr_db": 20,
+    "command": "go to room",
+    "file_stem": "go-to-room",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-room_3_machine_snr-5db.wav",
+    "ground_truth": "go to room",
+    "noise_type": "machine",
+    "snr_db": -5,
+    "command": "go to room",
+    "file_stem": "go-to-room",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-room_3_machine_snr0db.wav",
+    "ground_truth": "go to room",
+    "noise_type": "machine",
+    "snr_db": 0,
+    "command": "go to room",
+    "file_stem": "go-to-room",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-room_3_machine_snr10db.wav",
+    "ground_truth": "go to room",
+    "noise_type": "machine",
+    "snr_db": 10,
+    "command": "go to room",
+    "file_stem": "go-to-room",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-room_3_machine_snr20db.wav",
+    "ground_truth": "go to room",
+    "noise_type": "machine",
+    "snr_db": 20,
+    "command": "go to room",
+    "file_stem": "go-to-room",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-room_3_office_snr-5db.wav",
+    "ground_truth": "go to room",
+    "noise_type": "office",
+    "snr_db": -5,
+    "command": "go to room",
+    "file_stem": "go-to-room",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-room_3_office_snr0db.wav",
+    "ground_truth": "go to room",
+    "noise_type": "office",
+    "snr_db": 0,
+    "command": "go to room",
+    "file_stem": "go-to-room",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-room_3_office_snr10db.wav",
+    "ground_truth": "go to room",
+    "noise_type": "office",
+    "snr_db": 10,
+    "command": "go to room",
+    "file_stem": "go-to-room",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-room_3_office_snr20db.wav",
+    "ground_truth": "go to room",
+    "noise_type": "office",
+    "snr_db": 20,
+    "command": "go to room",
+    "file_stem": "go-to-room",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-room_3_street_snr-5db.wav",
+    "ground_truth": "go to room",
+    "noise_type": "street",
+    "snr_db": -5,
+    "command": "go to room",
+    "file_stem": "go-to-room",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-room_3_street_snr0db.wav",
+    "ground_truth": "go to room",
+    "noise_type": "street",
+    "snr_db": 0,
+    "command": "go to room",
+    "file_stem": "go-to-room",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-room_3_street_snr10db.wav",
+    "ground_truth": "go to room",
+    "noise_type": "street",
+    "snr_db": 10,
+    "command": "go to room",
+    "file_stem": "go-to-room",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-room_3_street_snr20db.wav",
+    "ground_truth": "go to room",
+    "noise_type": "street",
+    "snr_db": 20,
+    "command": "go to room",
+    "file_stem": "go-to-room",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-table_1_crowd_snr-5db.wav",
+    "ground_truth": "go to table",
+    "noise_type": "crowd",
+    "snr_db": -5,
+    "command": "go to table",
+    "file_stem": "go-to-table",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-table_1_crowd_snr0db.wav",
+    "ground_truth": "go to table",
+    "noise_type": "crowd",
+    "snr_db": 0,
+    "command": "go to table",
+    "file_stem": "go-to-table",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-table_1_crowd_snr10db.wav",
+    "ground_truth": "go to table",
+    "noise_type": "crowd",
+    "snr_db": 10,
+    "command": "go to table",
+    "file_stem": "go-to-table",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-table_1_crowd_snr20db.wav",
+    "ground_truth": "go to table",
+    "noise_type": "crowd",
+    "snr_db": 20,
+    "command": "go to table",
+    "file_stem": "go-to-table",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-table_1_machine_snr-5db.wav",
+    "ground_truth": "go to table",
+    "noise_type": "machine",
+    "snr_db": -5,
+    "command": "go to table",
+    "file_stem": "go-to-table",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-table_1_machine_snr0db.wav",
+    "ground_truth": "go to table",
+    "noise_type": "machine",
+    "snr_db": 0,
+    "command": "go to table",
+    "file_stem": "go-to-table",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-table_1_machine_snr10db.wav",
+    "ground_truth": "go to table",
+    "noise_type": "machine",
+    "snr_db": 10,
+    "command": "go to table",
+    "file_stem": "go-to-table",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-table_1_machine_snr20db.wav",
+    "ground_truth": "go to table",
+    "noise_type": "machine",
+    "snr_db": 20,
+    "command": "go to table",
+    "file_stem": "go-to-table",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-table_1_office_snr-5db.wav",
+    "ground_truth": "go to table",
+    "noise_type": "office",
+    "snr_db": -5,
+    "command": "go to table",
+    "file_stem": "go-to-table",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-table_1_office_snr0db.wav",
+    "ground_truth": "go to table",
+    "noise_type": "office",
+    "snr_db": 0,
+    "command": "go to table",
+    "file_stem": "go-to-table",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-table_1_office_snr10db.wav",
+    "ground_truth": "go to table",
+    "noise_type": "office",
+    "snr_db": 10,
+    "command": "go to table",
+    "file_stem": "go-to-table",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-table_1_office_snr20db.wav",
+    "ground_truth": "go to table",
+    "noise_type": "office",
+    "snr_db": 20,
+    "command": "go to table",
+    "file_stem": "go-to-table",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-table_1_street_snr-5db.wav",
+    "ground_truth": "go to table",
+    "noise_type": "street",
+    "snr_db": -5,
+    "command": "go to table",
+    "file_stem": "go-to-table",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-table_1_street_snr0db.wav",
+    "ground_truth": "go to table",
+    "noise_type": "street",
+    "snr_db": 0,
+    "command": "go to table",
+    "file_stem": "go-to-table",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-table_1_street_snr10db.wav",
+    "ground_truth": "go to table",
+    "noise_type": "street",
+    "snr_db": 10,
+    "command": "go to table",
+    "file_stem": "go-to-table",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-table_1_street_snr20db.wav",
+    "ground_truth": "go to table",
+    "noise_type": "street",
+    "snr_db": 20,
+    "command": "go to table",
+    "file_stem": "go-to-table",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/go-to-table_2_crowd_snr-5db.wav",
+    "ground_truth": "go to table",
+    "noise_type": "crowd",
+    "snr_db": -5,
+    "command": "go to table",
+    "file_stem": "go-to-table",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-table_2_crowd_snr0db.wav",
+    "ground_truth": "go to table",
+    "noise_type": "crowd",
+    "snr_db": 0,
+    "command": "go to table",
+    "file_stem": "go-to-table",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-table_2_crowd_snr10db.wav",
+    "ground_truth": "go to table",
+    "noise_type": "crowd",
+    "snr_db": 10,
+    "command": "go to table",
+    "file_stem": "go-to-table",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-table_2_crowd_snr20db.wav",
+    "ground_truth": "go to table",
+    "noise_type": "crowd",
+    "snr_db": 20,
+    "command": "go to table",
+    "file_stem": "go-to-table",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-table_2_machine_snr-5db.wav",
+    "ground_truth": "go to table",
+    "noise_type": "machine",
+    "snr_db": -5,
+    "command": "go to table",
+    "file_stem": "go-to-table",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-table_2_machine_snr0db.wav",
+    "ground_truth": "go to table",
+    "noise_type": "machine",
+    "snr_db": 0,
+    "command": "go to table",
+    "file_stem": "go-to-table",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-table_2_machine_snr10db.wav",
+    "ground_truth": "go to table",
+    "noise_type": "machine",
+    "snr_db": 10,
+    "command": "go to table",
+    "file_stem": "go-to-table",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-table_2_machine_snr20db.wav",
+    "ground_truth": "go to table",
+    "noise_type": "machine",
+    "snr_db": 20,
+    "command": "go to table",
+    "file_stem": "go-to-table",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-table_2_office_snr-5db.wav",
+    "ground_truth": "go to table",
+    "noise_type": "office",
+    "snr_db": -5,
+    "command": "go to table",
+    "file_stem": "go-to-table",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-table_2_office_snr0db.wav",
+    "ground_truth": "go to table",
+    "noise_type": "office",
+    "snr_db": 0,
+    "command": "go to table",
+    "file_stem": "go-to-table",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-table_2_office_snr10db.wav",
+    "ground_truth": "go to table",
+    "noise_type": "office",
+    "snr_db": 10,
+    "command": "go to table",
+    "file_stem": "go-to-table",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-table_2_office_snr20db.wav",
+    "ground_truth": "go to table",
+    "noise_type": "office",
+    "snr_db": 20,
+    "command": "go to table",
+    "file_stem": "go-to-table",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-table_2_street_snr-5db.wav",
+    "ground_truth": "go to table",
+    "noise_type": "street",
+    "snr_db": -5,
+    "command": "go to table",
+    "file_stem": "go-to-table",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-table_2_street_snr0db.wav",
+    "ground_truth": "go to table",
+    "noise_type": "street",
+    "snr_db": 0,
+    "command": "go to table",
+    "file_stem": "go-to-table",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-table_2_street_snr10db.wav",
+    "ground_truth": "go to table",
+    "noise_type": "street",
+    "snr_db": 10,
+    "command": "go to table",
+    "file_stem": "go-to-table",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-table_2_street_snr20db.wav",
+    "ground_truth": "go to table",
+    "noise_type": "street",
+    "snr_db": 20,
+    "command": "go to table",
+    "file_stem": "go-to-table",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/go-to-table_3_crowd_snr-5db.wav",
+    "ground_truth": "go to table",
+    "noise_type": "crowd",
+    "snr_db": -5,
+    "command": "go to table",
+    "file_stem": "go-to-table",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-table_3_crowd_snr0db.wav",
+    "ground_truth": "go to table",
+    "noise_type": "crowd",
+    "snr_db": 0,
+    "command": "go to table",
+    "file_stem": "go-to-table",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-table_3_crowd_snr10db.wav",
+    "ground_truth": "go to table",
+    "noise_type": "crowd",
+    "snr_db": 10,
+    "command": "go to table",
+    "file_stem": "go-to-table",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-table_3_crowd_snr20db.wav",
+    "ground_truth": "go to table",
+    "noise_type": "crowd",
+    "snr_db": 20,
+    "command": "go to table",
+    "file_stem": "go-to-table",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-table_3_machine_snr-5db.wav",
+    "ground_truth": "go to table",
+    "noise_type": "machine",
+    "snr_db": -5,
+    "command": "go to table",
+    "file_stem": "go-to-table",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-table_3_machine_snr0db.wav",
+    "ground_truth": "go to table",
+    "noise_type": "machine",
+    "snr_db": 0,
+    "command": "go to table",
+    "file_stem": "go-to-table",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-table_3_machine_snr10db.wav",
+    "ground_truth": "go to table",
+    "noise_type": "machine",
+    "snr_db": 10,
+    "command": "go to table",
+    "file_stem": "go-to-table",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-table_3_machine_snr20db.wav",
+    "ground_truth": "go to table",
+    "noise_type": "machine",
+    "snr_db": 20,
+    "command": "go to table",
+    "file_stem": "go-to-table",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-table_3_office_snr-5db.wav",
+    "ground_truth": "go to table",
+    "noise_type": "office",
+    "snr_db": -5,
+    "command": "go to table",
+    "file_stem": "go-to-table",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-table_3_office_snr0db.wav",
+    "ground_truth": "go to table",
+    "noise_type": "office",
+    "snr_db": 0,
+    "command": "go to table",
+    "file_stem": "go-to-table",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-table_3_office_snr10db.wav",
+    "ground_truth": "go to table",
+    "noise_type": "office",
+    "snr_db": 10,
+    "command": "go to table",
+    "file_stem": "go-to-table",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-table_3_office_snr20db.wav",
+    "ground_truth": "go to table",
+    "noise_type": "office",
+    "snr_db": 20,
+    "command": "go to table",
+    "file_stem": "go-to-table",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-table_3_street_snr-5db.wav",
+    "ground_truth": "go to table",
+    "noise_type": "street",
+    "snr_db": -5,
+    "command": "go to table",
+    "file_stem": "go-to-table",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-table_3_street_snr0db.wav",
+    "ground_truth": "go to table",
+    "noise_type": "street",
+    "snr_db": 0,
+    "command": "go to table",
+    "file_stem": "go-to-table",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-table_3_street_snr10db.wav",
+    "ground_truth": "go to table",
+    "noise_type": "street",
+    "snr_db": 10,
+    "command": "go to table",
+    "file_stem": "go-to-table",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/go-to-table_3_street_snr20db.wav",
+    "ground_truth": "go to table",
+    "noise_type": "street",
+    "snr_db": 20,
+    "command": "go to table",
+    "file_stem": "go-to-table",
     "take": 3
   },
   {
@@ -773,6 +3029,7 @@
     "noise_type": "crowd",
     "snr_db": -5,
     "command": "left",
+    "file_stem": "left",
     "take": 1
   },
   {
@@ -781,6 +3038,7 @@
     "noise_type": "crowd",
     "snr_db": 0,
     "command": "left",
+    "file_stem": "left",
     "take": 1
   },
   {
@@ -789,6 +3047,7 @@
     "noise_type": "crowd",
     "snr_db": 10,
     "command": "left",
+    "file_stem": "left",
     "take": 1
   },
   {
@@ -797,6 +3056,7 @@
     "noise_type": "crowd",
     "snr_db": 20,
     "command": "left",
+    "file_stem": "left",
     "take": 1
   },
   {
@@ -805,6 +3065,7 @@
     "noise_type": "machine",
     "snr_db": -5,
     "command": "left",
+    "file_stem": "left",
     "take": 1
   },
   {
@@ -813,6 +3074,7 @@
     "noise_type": "machine",
     "snr_db": 0,
     "command": "left",
+    "file_stem": "left",
     "take": 1
   },
   {
@@ -821,6 +3083,7 @@
     "noise_type": "machine",
     "snr_db": 10,
     "command": "left",
+    "file_stem": "left",
     "take": 1
   },
   {
@@ -829,6 +3092,7 @@
     "noise_type": "machine",
     "snr_db": 20,
     "command": "left",
+    "file_stem": "left",
     "take": 1
   },
   {
@@ -837,6 +3101,7 @@
     "noise_type": "office",
     "snr_db": -5,
     "command": "left",
+    "file_stem": "left",
     "take": 1
   },
   {
@@ -845,6 +3110,7 @@
     "noise_type": "office",
     "snr_db": 0,
     "command": "left",
+    "file_stem": "left",
     "take": 1
   },
   {
@@ -853,6 +3119,7 @@
     "noise_type": "office",
     "snr_db": 10,
     "command": "left",
+    "file_stem": "left",
     "take": 1
   },
   {
@@ -861,6 +3128,7 @@
     "noise_type": "office",
     "snr_db": 20,
     "command": "left",
+    "file_stem": "left",
     "take": 1
   },
   {
@@ -869,6 +3137,7 @@
     "noise_type": "street",
     "snr_db": -5,
     "command": "left",
+    "file_stem": "left",
     "take": 1
   },
   {
@@ -877,6 +3146,7 @@
     "noise_type": "street",
     "snr_db": 0,
     "command": "left",
+    "file_stem": "left",
     "take": 1
   },
   {
@@ -885,6 +3155,7 @@
     "noise_type": "street",
     "snr_db": 10,
     "command": "left",
+    "file_stem": "left",
     "take": 1
   },
   {
@@ -893,6 +3164,7 @@
     "noise_type": "street",
     "snr_db": 20,
     "command": "left",
+    "file_stem": "left",
     "take": 1
   },
   {
@@ -901,6 +3173,7 @@
     "noise_type": "crowd",
     "snr_db": -5,
     "command": "left",
+    "file_stem": "left",
     "take": 2
   },
   {
@@ -909,6 +3182,7 @@
     "noise_type": "crowd",
     "snr_db": 0,
     "command": "left",
+    "file_stem": "left",
     "take": 2
   },
   {
@@ -917,6 +3191,7 @@
     "noise_type": "crowd",
     "snr_db": 10,
     "command": "left",
+    "file_stem": "left",
     "take": 2
   },
   {
@@ -925,6 +3200,7 @@
     "noise_type": "crowd",
     "snr_db": 20,
     "command": "left",
+    "file_stem": "left",
     "take": 2
   },
   {
@@ -933,6 +3209,7 @@
     "noise_type": "machine",
     "snr_db": -5,
     "command": "left",
+    "file_stem": "left",
     "take": 2
   },
   {
@@ -941,6 +3218,7 @@
     "noise_type": "machine",
     "snr_db": 0,
     "command": "left",
+    "file_stem": "left",
     "take": 2
   },
   {
@@ -949,6 +3227,7 @@
     "noise_type": "machine",
     "snr_db": 10,
     "command": "left",
+    "file_stem": "left",
     "take": 2
   },
   {
@@ -957,6 +3236,7 @@
     "noise_type": "machine",
     "snr_db": 20,
     "command": "left",
+    "file_stem": "left",
     "take": 2
   },
   {
@@ -965,6 +3245,7 @@
     "noise_type": "office",
     "snr_db": -5,
     "command": "left",
+    "file_stem": "left",
     "take": 2
   },
   {
@@ -973,6 +3254,7 @@
     "noise_type": "office",
     "snr_db": 0,
     "command": "left",
+    "file_stem": "left",
     "take": 2
   },
   {
@@ -981,6 +3263,7 @@
     "noise_type": "office",
     "snr_db": 10,
     "command": "left",
+    "file_stem": "left",
     "take": 2
   },
   {
@@ -989,6 +3272,7 @@
     "noise_type": "office",
     "snr_db": 20,
     "command": "left",
+    "file_stem": "left",
     "take": 2
   },
   {
@@ -997,6 +3281,7 @@
     "noise_type": "street",
     "snr_db": -5,
     "command": "left",
+    "file_stem": "left",
     "take": 2
   },
   {
@@ -1005,6 +3290,7 @@
     "noise_type": "street",
     "snr_db": 0,
     "command": "left",
+    "file_stem": "left",
     "take": 2
   },
   {
@@ -1013,6 +3299,7 @@
     "noise_type": "street",
     "snr_db": 10,
     "command": "left",
+    "file_stem": "left",
     "take": 2
   },
   {
@@ -1021,6 +3308,7 @@
     "noise_type": "street",
     "snr_db": 20,
     "command": "left",
+    "file_stem": "left",
     "take": 2
   },
   {
@@ -1029,6 +3317,7 @@
     "noise_type": "crowd",
     "snr_db": -5,
     "command": "left",
+    "file_stem": "left",
     "take": 3
   },
   {
@@ -1037,6 +3326,7 @@
     "noise_type": "crowd",
     "snr_db": 0,
     "command": "left",
+    "file_stem": "left",
     "take": 3
   },
   {
@@ -1045,6 +3335,7 @@
     "noise_type": "crowd",
     "snr_db": 10,
     "command": "left",
+    "file_stem": "left",
     "take": 3
   },
   {
@@ -1053,6 +3344,7 @@
     "noise_type": "crowd",
     "snr_db": 20,
     "command": "left",
+    "file_stem": "left",
     "take": 3
   },
   {
@@ -1061,6 +3353,7 @@
     "noise_type": "machine",
     "snr_db": -5,
     "command": "left",
+    "file_stem": "left",
     "take": 3
   },
   {
@@ -1069,6 +3362,7 @@
     "noise_type": "machine",
     "snr_db": 0,
     "command": "left",
+    "file_stem": "left",
     "take": 3
   },
   {
@@ -1077,6 +3371,7 @@
     "noise_type": "machine",
     "snr_db": 10,
     "command": "left",
+    "file_stem": "left",
     "take": 3
   },
   {
@@ -1085,6 +3380,7 @@
     "noise_type": "machine",
     "snr_db": 20,
     "command": "left",
+    "file_stem": "left",
     "take": 3
   },
   {
@@ -1093,6 +3389,7 @@
     "noise_type": "office",
     "snr_db": -5,
     "command": "left",
+    "file_stem": "left",
     "take": 3
   },
   {
@@ -1101,6 +3398,7 @@
     "noise_type": "office",
     "snr_db": 0,
     "command": "left",
+    "file_stem": "left",
     "take": 3
   },
   {
@@ -1109,6 +3407,7 @@
     "noise_type": "office",
     "snr_db": 10,
     "command": "left",
+    "file_stem": "left",
     "take": 3
   },
   {
@@ -1117,6 +3416,7 @@
     "noise_type": "office",
     "snr_db": 20,
     "command": "left",
+    "file_stem": "left",
     "take": 3
   },
   {
@@ -1125,6 +3425,7 @@
     "noise_type": "street",
     "snr_db": -5,
     "command": "left",
+    "file_stem": "left",
     "take": 3
   },
   {
@@ -1133,6 +3434,7 @@
     "noise_type": "street",
     "snr_db": 0,
     "command": "left",
+    "file_stem": "left",
     "take": 3
   },
   {
@@ -1141,6 +3443,7 @@
     "noise_type": "street",
     "snr_db": 10,
     "command": "left",
+    "file_stem": "left",
     "take": 3
   },
   {
@@ -1149,6 +3452,7 @@
     "noise_type": "street",
     "snr_db": 20,
     "command": "left",
+    "file_stem": "left",
     "take": 3
   },
   {
@@ -1157,6 +3461,7 @@
     "noise_type": "crowd",
     "snr_db": -5,
     "command": "right",
+    "file_stem": "right",
     "take": 1
   },
   {
@@ -1165,6 +3470,7 @@
     "noise_type": "crowd",
     "snr_db": 0,
     "command": "right",
+    "file_stem": "right",
     "take": 1
   },
   {
@@ -1173,6 +3479,7 @@
     "noise_type": "crowd",
     "snr_db": 10,
     "command": "right",
+    "file_stem": "right",
     "take": 1
   },
   {
@@ -1181,6 +3488,7 @@
     "noise_type": "crowd",
     "snr_db": 20,
     "command": "right",
+    "file_stem": "right",
     "take": 1
   },
   {
@@ -1189,6 +3497,7 @@
     "noise_type": "machine",
     "snr_db": -5,
     "command": "right",
+    "file_stem": "right",
     "take": 1
   },
   {
@@ -1197,6 +3506,7 @@
     "noise_type": "machine",
     "snr_db": 0,
     "command": "right",
+    "file_stem": "right",
     "take": 1
   },
   {
@@ -1205,6 +3515,7 @@
     "noise_type": "machine",
     "snr_db": 10,
     "command": "right",
+    "file_stem": "right",
     "take": 1
   },
   {
@@ -1213,6 +3524,7 @@
     "noise_type": "machine",
     "snr_db": 20,
     "command": "right",
+    "file_stem": "right",
     "take": 1
   },
   {
@@ -1221,6 +3533,7 @@
     "noise_type": "office",
     "snr_db": -5,
     "command": "right",
+    "file_stem": "right",
     "take": 1
   },
   {
@@ -1229,6 +3542,7 @@
     "noise_type": "office",
     "snr_db": 0,
     "command": "right",
+    "file_stem": "right",
     "take": 1
   },
   {
@@ -1237,6 +3551,7 @@
     "noise_type": "office",
     "snr_db": 10,
     "command": "right",
+    "file_stem": "right",
     "take": 1
   },
   {
@@ -1245,6 +3560,7 @@
     "noise_type": "office",
     "snr_db": 20,
     "command": "right",
+    "file_stem": "right",
     "take": 1
   },
   {
@@ -1253,6 +3569,7 @@
     "noise_type": "street",
     "snr_db": -5,
     "command": "right",
+    "file_stem": "right",
     "take": 1
   },
   {
@@ -1261,6 +3578,7 @@
     "noise_type": "street",
     "snr_db": 0,
     "command": "right",
+    "file_stem": "right",
     "take": 1
   },
   {
@@ -1269,6 +3587,7 @@
     "noise_type": "street",
     "snr_db": 10,
     "command": "right",
+    "file_stem": "right",
     "take": 1
   },
   {
@@ -1277,6 +3596,7 @@
     "noise_type": "street",
     "snr_db": 20,
     "command": "right",
+    "file_stem": "right",
     "take": 1
   },
   {
@@ -1285,6 +3605,7 @@
     "noise_type": "crowd",
     "snr_db": -5,
     "command": "right",
+    "file_stem": "right",
     "take": 2
   },
   {
@@ -1293,6 +3614,7 @@
     "noise_type": "crowd",
     "snr_db": 0,
     "command": "right",
+    "file_stem": "right",
     "take": 2
   },
   {
@@ -1301,6 +3623,7 @@
     "noise_type": "crowd",
     "snr_db": 10,
     "command": "right",
+    "file_stem": "right",
     "take": 2
   },
   {
@@ -1309,6 +3632,7 @@
     "noise_type": "crowd",
     "snr_db": 20,
     "command": "right",
+    "file_stem": "right",
     "take": 2
   },
   {
@@ -1317,6 +3641,7 @@
     "noise_type": "machine",
     "snr_db": -5,
     "command": "right",
+    "file_stem": "right",
     "take": 2
   },
   {
@@ -1325,6 +3650,7 @@
     "noise_type": "machine",
     "snr_db": 0,
     "command": "right",
+    "file_stem": "right",
     "take": 2
   },
   {
@@ -1333,6 +3659,7 @@
     "noise_type": "machine",
     "snr_db": 10,
     "command": "right",
+    "file_stem": "right",
     "take": 2
   },
   {
@@ -1341,6 +3668,7 @@
     "noise_type": "machine",
     "snr_db": 20,
     "command": "right",
+    "file_stem": "right",
     "take": 2
   },
   {
@@ -1349,6 +3677,7 @@
     "noise_type": "office",
     "snr_db": -5,
     "command": "right",
+    "file_stem": "right",
     "take": 2
   },
   {
@@ -1357,6 +3686,7 @@
     "noise_type": "office",
     "snr_db": 0,
     "command": "right",
+    "file_stem": "right",
     "take": 2
   },
   {
@@ -1365,6 +3695,7 @@
     "noise_type": "office",
     "snr_db": 10,
     "command": "right",
+    "file_stem": "right",
     "take": 2
   },
   {
@@ -1373,6 +3704,7 @@
     "noise_type": "office",
     "snr_db": 20,
     "command": "right",
+    "file_stem": "right",
     "take": 2
   },
   {
@@ -1381,6 +3713,7 @@
     "noise_type": "street",
     "snr_db": -5,
     "command": "right",
+    "file_stem": "right",
     "take": 2
   },
   {
@@ -1389,6 +3722,7 @@
     "noise_type": "street",
     "snr_db": 0,
     "command": "right",
+    "file_stem": "right",
     "take": 2
   },
   {
@@ -1397,6 +3731,7 @@
     "noise_type": "street",
     "snr_db": 10,
     "command": "right",
+    "file_stem": "right",
     "take": 2
   },
   {
@@ -1405,6 +3740,7 @@
     "noise_type": "street",
     "snr_db": 20,
     "command": "right",
+    "file_stem": "right",
     "take": 2
   },
   {
@@ -1413,6 +3749,7 @@
     "noise_type": "crowd",
     "snr_db": -5,
     "command": "right",
+    "file_stem": "right",
     "take": 3
   },
   {
@@ -1421,6 +3758,7 @@
     "noise_type": "crowd",
     "snr_db": 0,
     "command": "right",
+    "file_stem": "right",
     "take": 3
   },
   {
@@ -1429,6 +3767,7 @@
     "noise_type": "crowd",
     "snr_db": 10,
     "command": "right",
+    "file_stem": "right",
     "take": 3
   },
   {
@@ -1437,6 +3776,7 @@
     "noise_type": "crowd",
     "snr_db": 20,
     "command": "right",
+    "file_stem": "right",
     "take": 3
   },
   {
@@ -1445,6 +3785,7 @@
     "noise_type": "machine",
     "snr_db": -5,
     "command": "right",
+    "file_stem": "right",
     "take": 3
   },
   {
@@ -1453,6 +3794,7 @@
     "noise_type": "machine",
     "snr_db": 0,
     "command": "right",
+    "file_stem": "right",
     "take": 3
   },
   {
@@ -1461,6 +3803,7 @@
     "noise_type": "machine",
     "snr_db": 10,
     "command": "right",
+    "file_stem": "right",
     "take": 3
   },
   {
@@ -1469,6 +3812,7 @@
     "noise_type": "machine",
     "snr_db": 20,
     "command": "right",
+    "file_stem": "right",
     "take": 3
   },
   {
@@ -1477,6 +3821,7 @@
     "noise_type": "office",
     "snr_db": -5,
     "command": "right",
+    "file_stem": "right",
     "take": 3
   },
   {
@@ -1485,6 +3830,7 @@
     "noise_type": "office",
     "snr_db": 0,
     "command": "right",
+    "file_stem": "right",
     "take": 3
   },
   {
@@ -1493,6 +3839,7 @@
     "noise_type": "office",
     "snr_db": 10,
     "command": "right",
+    "file_stem": "right",
     "take": 3
   },
   {
@@ -1501,6 +3848,7 @@
     "noise_type": "office",
     "snr_db": 20,
     "command": "right",
+    "file_stem": "right",
     "take": 3
   },
   {
@@ -1509,6 +3857,7 @@
     "noise_type": "street",
     "snr_db": -5,
     "command": "right",
+    "file_stem": "right",
     "take": 3
   },
   {
@@ -1517,6 +3866,7 @@
     "noise_type": "street",
     "snr_db": 0,
     "command": "right",
+    "file_stem": "right",
     "take": 3
   },
   {
@@ -1525,6 +3875,7 @@
     "noise_type": "street",
     "snr_db": 10,
     "command": "right",
+    "file_stem": "right",
     "take": 3
   },
   {
@@ -1533,6 +3884,7 @@
     "noise_type": "street",
     "snr_db": 20,
     "command": "right",
+    "file_stem": "right",
     "take": 3
   },
   {
@@ -1541,6 +3893,7 @@
     "noise_type": "crowd",
     "snr_db": -5,
     "command": "stop",
+    "file_stem": "stop",
     "take": 1
   },
   {
@@ -1549,6 +3902,7 @@
     "noise_type": "crowd",
     "snr_db": 0,
     "command": "stop",
+    "file_stem": "stop",
     "take": 1
   },
   {
@@ -1557,6 +3911,7 @@
     "noise_type": "crowd",
     "snr_db": 10,
     "command": "stop",
+    "file_stem": "stop",
     "take": 1
   },
   {
@@ -1565,6 +3920,7 @@
     "noise_type": "crowd",
     "snr_db": 20,
     "command": "stop",
+    "file_stem": "stop",
     "take": 1
   },
   {
@@ -1573,6 +3929,7 @@
     "noise_type": "machine",
     "snr_db": -5,
     "command": "stop",
+    "file_stem": "stop",
     "take": 1
   },
   {
@@ -1581,6 +3938,7 @@
     "noise_type": "machine",
     "snr_db": 0,
     "command": "stop",
+    "file_stem": "stop",
     "take": 1
   },
   {
@@ -1589,6 +3947,7 @@
     "noise_type": "machine",
     "snr_db": 10,
     "command": "stop",
+    "file_stem": "stop",
     "take": 1
   },
   {
@@ -1597,6 +3956,7 @@
     "noise_type": "machine",
     "snr_db": 20,
     "command": "stop",
+    "file_stem": "stop",
     "take": 1
   },
   {
@@ -1605,6 +3965,7 @@
     "noise_type": "office",
     "snr_db": -5,
     "command": "stop",
+    "file_stem": "stop",
     "take": 1
   },
   {
@@ -1613,6 +3974,7 @@
     "noise_type": "office",
     "snr_db": 0,
     "command": "stop",
+    "file_stem": "stop",
     "take": 1
   },
   {
@@ -1621,6 +3983,7 @@
     "noise_type": "office",
     "snr_db": 10,
     "command": "stop",
+    "file_stem": "stop",
     "take": 1
   },
   {
@@ -1629,6 +3992,7 @@
     "noise_type": "office",
     "snr_db": 20,
     "command": "stop",
+    "file_stem": "stop",
     "take": 1
   },
   {
@@ -1637,6 +4001,7 @@
     "noise_type": "street",
     "snr_db": -5,
     "command": "stop",
+    "file_stem": "stop",
     "take": 1
   },
   {
@@ -1645,6 +4010,7 @@
     "noise_type": "street",
     "snr_db": 0,
     "command": "stop",
+    "file_stem": "stop",
     "take": 1
   },
   {
@@ -1653,6 +4019,7 @@
     "noise_type": "street",
     "snr_db": 10,
     "command": "stop",
+    "file_stem": "stop",
     "take": 1
   },
   {
@@ -1661,6 +4028,7 @@
     "noise_type": "street",
     "snr_db": 20,
     "command": "stop",
+    "file_stem": "stop",
     "take": 1
   },
   {
@@ -1669,6 +4037,7 @@
     "noise_type": "crowd",
     "snr_db": -5,
     "command": "stop",
+    "file_stem": "stop",
     "take": 2
   },
   {
@@ -1677,6 +4046,7 @@
     "noise_type": "crowd",
     "snr_db": 0,
     "command": "stop",
+    "file_stem": "stop",
     "take": 2
   },
   {
@@ -1685,6 +4055,7 @@
     "noise_type": "crowd",
     "snr_db": 10,
     "command": "stop",
+    "file_stem": "stop",
     "take": 2
   },
   {
@@ -1693,6 +4064,7 @@
     "noise_type": "crowd",
     "snr_db": 20,
     "command": "stop",
+    "file_stem": "stop",
     "take": 2
   },
   {
@@ -1701,6 +4073,7 @@
     "noise_type": "machine",
     "snr_db": -5,
     "command": "stop",
+    "file_stem": "stop",
     "take": 2
   },
   {
@@ -1709,6 +4082,7 @@
     "noise_type": "machine",
     "snr_db": 0,
     "command": "stop",
+    "file_stem": "stop",
     "take": 2
   },
   {
@@ -1717,6 +4091,7 @@
     "noise_type": "machine",
     "snr_db": 10,
     "command": "stop",
+    "file_stem": "stop",
     "take": 2
   },
   {
@@ -1725,6 +4100,7 @@
     "noise_type": "machine",
     "snr_db": 20,
     "command": "stop",
+    "file_stem": "stop",
     "take": 2
   },
   {
@@ -1733,6 +4109,7 @@
     "noise_type": "office",
     "snr_db": -5,
     "command": "stop",
+    "file_stem": "stop",
     "take": 2
   },
   {
@@ -1741,6 +4118,7 @@
     "noise_type": "office",
     "snr_db": 0,
     "command": "stop",
+    "file_stem": "stop",
     "take": 2
   },
   {
@@ -1749,6 +4127,7 @@
     "noise_type": "office",
     "snr_db": 10,
     "command": "stop",
+    "file_stem": "stop",
     "take": 2
   },
   {
@@ -1757,6 +4136,7 @@
     "noise_type": "office",
     "snr_db": 20,
     "command": "stop",
+    "file_stem": "stop",
     "take": 2
   },
   {
@@ -1765,6 +4145,7 @@
     "noise_type": "street",
     "snr_db": -5,
     "command": "stop",
+    "file_stem": "stop",
     "take": 2
   },
   {
@@ -1773,6 +4154,7 @@
     "noise_type": "street",
     "snr_db": 0,
     "command": "stop",
+    "file_stem": "stop",
     "take": 2
   },
   {
@@ -1781,6 +4163,7 @@
     "noise_type": "street",
     "snr_db": 10,
     "command": "stop",
+    "file_stem": "stop",
     "take": 2
   },
   {
@@ -1789,6 +4172,7 @@
     "noise_type": "street",
     "snr_db": 20,
     "command": "stop",
+    "file_stem": "stop",
     "take": 2
   },
   {
@@ -1797,6 +4181,7 @@
     "noise_type": "crowd",
     "snr_db": -5,
     "command": "stop",
+    "file_stem": "stop",
     "take": 3
   },
   {
@@ -1805,6 +4190,7 @@
     "noise_type": "crowd",
     "snr_db": 0,
     "command": "stop",
+    "file_stem": "stop",
     "take": 3
   },
   {
@@ -1813,6 +4199,7 @@
     "noise_type": "crowd",
     "snr_db": 10,
     "command": "stop",
+    "file_stem": "stop",
     "take": 3
   },
   {
@@ -1821,6 +4208,7 @@
     "noise_type": "crowd",
     "snr_db": 20,
     "command": "stop",
+    "file_stem": "stop",
     "take": 3
   },
   {
@@ -1829,6 +4217,7 @@
     "noise_type": "machine",
     "snr_db": -5,
     "command": "stop",
+    "file_stem": "stop",
     "take": 3
   },
   {
@@ -1837,6 +4226,7 @@
     "noise_type": "machine",
     "snr_db": 0,
     "command": "stop",
+    "file_stem": "stop",
     "take": 3
   },
   {
@@ -1845,6 +4235,7 @@
     "noise_type": "machine",
     "snr_db": 10,
     "command": "stop",
+    "file_stem": "stop",
     "take": 3
   },
   {
@@ -1853,6 +4244,7 @@
     "noise_type": "machine",
     "snr_db": 20,
     "command": "stop",
+    "file_stem": "stop",
     "take": 3
   },
   {
@@ -1861,6 +4253,7 @@
     "noise_type": "office",
     "snr_db": -5,
     "command": "stop",
+    "file_stem": "stop",
     "take": 3
   },
   {
@@ -1869,6 +4262,7 @@
     "noise_type": "office",
     "snr_db": 0,
     "command": "stop",
+    "file_stem": "stop",
     "take": 3
   },
   {
@@ -1877,6 +4271,7 @@
     "noise_type": "office",
     "snr_db": 10,
     "command": "stop",
+    "file_stem": "stop",
     "take": 3
   },
   {
@@ -1885,6 +4280,7 @@
     "noise_type": "office",
     "snr_db": 20,
     "command": "stop",
+    "file_stem": "stop",
     "take": 3
   },
   {
@@ -1893,6 +4289,7 @@
     "noise_type": "street",
     "snr_db": -5,
     "command": "stop",
+    "file_stem": "stop",
     "take": 3
   },
   {
@@ -1901,6 +4298,7 @@
     "noise_type": "street",
     "snr_db": 0,
     "command": "stop",
+    "file_stem": "stop",
     "take": 3
   },
   {
@@ -1909,6 +4307,7 @@
     "noise_type": "street",
     "snr_db": 10,
     "command": "stop",
+    "file_stem": "stop",
     "take": 3
   },
   {
@@ -1917,6 +4316,1303 @@
     "noise_type": "street",
     "snr_db": 20,
     "command": "stop",
+    "file_stem": "stop",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/turn-around_1_crowd_snr-5db.wav",
+    "ground_truth": "turn around",
+    "noise_type": "crowd",
+    "snr_db": -5,
+    "command": "turn around",
+    "file_stem": "turn-around",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/turn-around_1_crowd_snr0db.wav",
+    "ground_truth": "turn around",
+    "noise_type": "crowd",
+    "snr_db": 0,
+    "command": "turn around",
+    "file_stem": "turn-around",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/turn-around_1_crowd_snr10db.wav",
+    "ground_truth": "turn around",
+    "noise_type": "crowd",
+    "snr_db": 10,
+    "command": "turn around",
+    "file_stem": "turn-around",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/turn-around_1_crowd_snr20db.wav",
+    "ground_truth": "turn around",
+    "noise_type": "crowd",
+    "snr_db": 20,
+    "command": "turn around",
+    "file_stem": "turn-around",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/turn-around_1_machine_snr-5db.wav",
+    "ground_truth": "turn around",
+    "noise_type": "machine",
+    "snr_db": -5,
+    "command": "turn around",
+    "file_stem": "turn-around",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/turn-around_1_machine_snr0db.wav",
+    "ground_truth": "turn around",
+    "noise_type": "machine",
+    "snr_db": 0,
+    "command": "turn around",
+    "file_stem": "turn-around",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/turn-around_1_machine_snr10db.wav",
+    "ground_truth": "turn around",
+    "noise_type": "machine",
+    "snr_db": 10,
+    "command": "turn around",
+    "file_stem": "turn-around",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/turn-around_1_machine_snr20db.wav",
+    "ground_truth": "turn around",
+    "noise_type": "machine",
+    "snr_db": 20,
+    "command": "turn around",
+    "file_stem": "turn-around",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/turn-around_1_office_snr-5db.wav",
+    "ground_truth": "turn around",
+    "noise_type": "office",
+    "snr_db": -5,
+    "command": "turn around",
+    "file_stem": "turn-around",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/turn-around_1_office_snr0db.wav",
+    "ground_truth": "turn around",
+    "noise_type": "office",
+    "snr_db": 0,
+    "command": "turn around",
+    "file_stem": "turn-around",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/turn-around_1_office_snr10db.wav",
+    "ground_truth": "turn around",
+    "noise_type": "office",
+    "snr_db": 10,
+    "command": "turn around",
+    "file_stem": "turn-around",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/turn-around_1_office_snr20db.wav",
+    "ground_truth": "turn around",
+    "noise_type": "office",
+    "snr_db": 20,
+    "command": "turn around",
+    "file_stem": "turn-around",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/turn-around_1_street_snr-5db.wav",
+    "ground_truth": "turn around",
+    "noise_type": "street",
+    "snr_db": -5,
+    "command": "turn around",
+    "file_stem": "turn-around",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/turn-around_1_street_snr0db.wav",
+    "ground_truth": "turn around",
+    "noise_type": "street",
+    "snr_db": 0,
+    "command": "turn around",
+    "file_stem": "turn-around",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/turn-around_1_street_snr10db.wav",
+    "ground_truth": "turn around",
+    "noise_type": "street",
+    "snr_db": 10,
+    "command": "turn around",
+    "file_stem": "turn-around",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/turn-around_1_street_snr20db.wav",
+    "ground_truth": "turn around",
+    "noise_type": "street",
+    "snr_db": 20,
+    "command": "turn around",
+    "file_stem": "turn-around",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/turn-around_2_crowd_snr-5db.wav",
+    "ground_truth": "turn around",
+    "noise_type": "crowd",
+    "snr_db": -5,
+    "command": "turn around",
+    "file_stem": "turn-around",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/turn-around_2_crowd_snr0db.wav",
+    "ground_truth": "turn around",
+    "noise_type": "crowd",
+    "snr_db": 0,
+    "command": "turn around",
+    "file_stem": "turn-around",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/turn-around_2_crowd_snr10db.wav",
+    "ground_truth": "turn around",
+    "noise_type": "crowd",
+    "snr_db": 10,
+    "command": "turn around",
+    "file_stem": "turn-around",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/turn-around_2_crowd_snr20db.wav",
+    "ground_truth": "turn around",
+    "noise_type": "crowd",
+    "snr_db": 20,
+    "command": "turn around",
+    "file_stem": "turn-around",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/turn-around_2_machine_snr-5db.wav",
+    "ground_truth": "turn around",
+    "noise_type": "machine",
+    "snr_db": -5,
+    "command": "turn around",
+    "file_stem": "turn-around",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/turn-around_2_machine_snr0db.wav",
+    "ground_truth": "turn around",
+    "noise_type": "machine",
+    "snr_db": 0,
+    "command": "turn around",
+    "file_stem": "turn-around",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/turn-around_2_machine_snr10db.wav",
+    "ground_truth": "turn around",
+    "noise_type": "machine",
+    "snr_db": 10,
+    "command": "turn around",
+    "file_stem": "turn-around",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/turn-around_2_machine_snr20db.wav",
+    "ground_truth": "turn around",
+    "noise_type": "machine",
+    "snr_db": 20,
+    "command": "turn around",
+    "file_stem": "turn-around",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/turn-around_2_office_snr-5db.wav",
+    "ground_truth": "turn around",
+    "noise_type": "office",
+    "snr_db": -5,
+    "command": "turn around",
+    "file_stem": "turn-around",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/turn-around_2_office_snr0db.wav",
+    "ground_truth": "turn around",
+    "noise_type": "office",
+    "snr_db": 0,
+    "command": "turn around",
+    "file_stem": "turn-around",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/turn-around_2_office_snr10db.wav",
+    "ground_truth": "turn around",
+    "noise_type": "office",
+    "snr_db": 10,
+    "command": "turn around",
+    "file_stem": "turn-around",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/turn-around_2_office_snr20db.wav",
+    "ground_truth": "turn around",
+    "noise_type": "office",
+    "snr_db": 20,
+    "command": "turn around",
+    "file_stem": "turn-around",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/turn-around_2_street_snr-5db.wav",
+    "ground_truth": "turn around",
+    "noise_type": "street",
+    "snr_db": -5,
+    "command": "turn around",
+    "file_stem": "turn-around",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/turn-around_2_street_snr0db.wav",
+    "ground_truth": "turn around",
+    "noise_type": "street",
+    "snr_db": 0,
+    "command": "turn around",
+    "file_stem": "turn-around",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/turn-around_2_street_snr10db.wav",
+    "ground_truth": "turn around",
+    "noise_type": "street",
+    "snr_db": 10,
+    "command": "turn around",
+    "file_stem": "turn-around",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/turn-around_2_street_snr20db.wav",
+    "ground_truth": "turn around",
+    "noise_type": "street",
+    "snr_db": 20,
+    "command": "turn around",
+    "file_stem": "turn-around",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/turn-around_3_crowd_snr-5db.wav",
+    "ground_truth": "turn around",
+    "noise_type": "crowd",
+    "snr_db": -5,
+    "command": "turn around",
+    "file_stem": "turn-around",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/turn-around_3_crowd_snr0db.wav",
+    "ground_truth": "turn around",
+    "noise_type": "crowd",
+    "snr_db": 0,
+    "command": "turn around",
+    "file_stem": "turn-around",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/turn-around_3_crowd_snr10db.wav",
+    "ground_truth": "turn around",
+    "noise_type": "crowd",
+    "snr_db": 10,
+    "command": "turn around",
+    "file_stem": "turn-around",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/turn-around_3_crowd_snr20db.wav",
+    "ground_truth": "turn around",
+    "noise_type": "crowd",
+    "snr_db": 20,
+    "command": "turn around",
+    "file_stem": "turn-around",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/turn-around_3_machine_snr-5db.wav",
+    "ground_truth": "turn around",
+    "noise_type": "machine",
+    "snr_db": -5,
+    "command": "turn around",
+    "file_stem": "turn-around",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/turn-around_3_machine_snr0db.wav",
+    "ground_truth": "turn around",
+    "noise_type": "machine",
+    "snr_db": 0,
+    "command": "turn around",
+    "file_stem": "turn-around",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/turn-around_3_machine_snr10db.wav",
+    "ground_truth": "turn around",
+    "noise_type": "machine",
+    "snr_db": 10,
+    "command": "turn around",
+    "file_stem": "turn-around",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/turn-around_3_machine_snr20db.wav",
+    "ground_truth": "turn around",
+    "noise_type": "machine",
+    "snr_db": 20,
+    "command": "turn around",
+    "file_stem": "turn-around",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/turn-around_3_office_snr-5db.wav",
+    "ground_truth": "turn around",
+    "noise_type": "office",
+    "snr_db": -5,
+    "command": "turn around",
+    "file_stem": "turn-around",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/turn-around_3_office_snr0db.wav",
+    "ground_truth": "turn around",
+    "noise_type": "office",
+    "snr_db": 0,
+    "command": "turn around",
+    "file_stem": "turn-around",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/turn-around_3_office_snr10db.wav",
+    "ground_truth": "turn around",
+    "noise_type": "office",
+    "snr_db": 10,
+    "command": "turn around",
+    "file_stem": "turn-around",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/turn-around_3_office_snr20db.wav",
+    "ground_truth": "turn around",
+    "noise_type": "office",
+    "snr_db": 20,
+    "command": "turn around",
+    "file_stem": "turn-around",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/turn-around_3_street_snr-5db.wav",
+    "ground_truth": "turn around",
+    "noise_type": "street",
+    "snr_db": -5,
+    "command": "turn around",
+    "file_stem": "turn-around",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/turn-around_3_street_snr0db.wav",
+    "ground_truth": "turn around",
+    "noise_type": "street",
+    "snr_db": 0,
+    "command": "turn around",
+    "file_stem": "turn-around",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/turn-around_3_street_snr10db.wav",
+    "ground_truth": "turn around",
+    "noise_type": "street",
+    "snr_db": 10,
+    "command": "turn around",
+    "file_stem": "turn-around",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/turn-around_3_street_snr20db.wav",
+    "ground_truth": "turn around",
+    "noise_type": "street",
+    "snr_db": 20,
+    "command": "turn around",
+    "file_stem": "turn-around",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/turn-left_1_crowd_snr-5db.wav",
+    "ground_truth": "turn left",
+    "noise_type": "crowd",
+    "snr_db": -5,
+    "command": "turn left",
+    "file_stem": "turn-left",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/turn-left_1_crowd_snr0db.wav",
+    "ground_truth": "turn left",
+    "noise_type": "crowd",
+    "snr_db": 0,
+    "command": "turn left",
+    "file_stem": "turn-left",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/turn-left_1_crowd_snr10db.wav",
+    "ground_truth": "turn left",
+    "noise_type": "crowd",
+    "snr_db": 10,
+    "command": "turn left",
+    "file_stem": "turn-left",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/turn-left_1_crowd_snr20db.wav",
+    "ground_truth": "turn left",
+    "noise_type": "crowd",
+    "snr_db": 20,
+    "command": "turn left",
+    "file_stem": "turn-left",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/turn-left_1_machine_snr-5db.wav",
+    "ground_truth": "turn left",
+    "noise_type": "machine",
+    "snr_db": -5,
+    "command": "turn left",
+    "file_stem": "turn-left",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/turn-left_1_machine_snr0db.wav",
+    "ground_truth": "turn left",
+    "noise_type": "machine",
+    "snr_db": 0,
+    "command": "turn left",
+    "file_stem": "turn-left",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/turn-left_1_machine_snr10db.wav",
+    "ground_truth": "turn left",
+    "noise_type": "machine",
+    "snr_db": 10,
+    "command": "turn left",
+    "file_stem": "turn-left",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/turn-left_1_machine_snr20db.wav",
+    "ground_truth": "turn left",
+    "noise_type": "machine",
+    "snr_db": 20,
+    "command": "turn left",
+    "file_stem": "turn-left",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/turn-left_1_office_snr-5db.wav",
+    "ground_truth": "turn left",
+    "noise_type": "office",
+    "snr_db": -5,
+    "command": "turn left",
+    "file_stem": "turn-left",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/turn-left_1_office_snr0db.wav",
+    "ground_truth": "turn left",
+    "noise_type": "office",
+    "snr_db": 0,
+    "command": "turn left",
+    "file_stem": "turn-left",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/turn-left_1_office_snr10db.wav",
+    "ground_truth": "turn left",
+    "noise_type": "office",
+    "snr_db": 10,
+    "command": "turn left",
+    "file_stem": "turn-left",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/turn-left_1_office_snr20db.wav",
+    "ground_truth": "turn left",
+    "noise_type": "office",
+    "snr_db": 20,
+    "command": "turn left",
+    "file_stem": "turn-left",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/turn-left_1_street_snr-5db.wav",
+    "ground_truth": "turn left",
+    "noise_type": "street",
+    "snr_db": -5,
+    "command": "turn left",
+    "file_stem": "turn-left",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/turn-left_1_street_snr0db.wav",
+    "ground_truth": "turn left",
+    "noise_type": "street",
+    "snr_db": 0,
+    "command": "turn left",
+    "file_stem": "turn-left",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/turn-left_1_street_snr10db.wav",
+    "ground_truth": "turn left",
+    "noise_type": "street",
+    "snr_db": 10,
+    "command": "turn left",
+    "file_stem": "turn-left",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/turn-left_1_street_snr20db.wav",
+    "ground_truth": "turn left",
+    "noise_type": "street",
+    "snr_db": 20,
+    "command": "turn left",
+    "file_stem": "turn-left",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/turn-left_2_crowd_snr-5db.wav",
+    "ground_truth": "turn left",
+    "noise_type": "crowd",
+    "snr_db": -5,
+    "command": "turn left",
+    "file_stem": "turn-left",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/turn-left_2_crowd_snr0db.wav",
+    "ground_truth": "turn left",
+    "noise_type": "crowd",
+    "snr_db": 0,
+    "command": "turn left",
+    "file_stem": "turn-left",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/turn-left_2_crowd_snr10db.wav",
+    "ground_truth": "turn left",
+    "noise_type": "crowd",
+    "snr_db": 10,
+    "command": "turn left",
+    "file_stem": "turn-left",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/turn-left_2_crowd_snr20db.wav",
+    "ground_truth": "turn left",
+    "noise_type": "crowd",
+    "snr_db": 20,
+    "command": "turn left",
+    "file_stem": "turn-left",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/turn-left_2_machine_snr-5db.wav",
+    "ground_truth": "turn left",
+    "noise_type": "machine",
+    "snr_db": -5,
+    "command": "turn left",
+    "file_stem": "turn-left",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/turn-left_2_machine_snr0db.wav",
+    "ground_truth": "turn left",
+    "noise_type": "machine",
+    "snr_db": 0,
+    "command": "turn left",
+    "file_stem": "turn-left",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/turn-left_2_machine_snr10db.wav",
+    "ground_truth": "turn left",
+    "noise_type": "machine",
+    "snr_db": 10,
+    "command": "turn left",
+    "file_stem": "turn-left",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/turn-left_2_machine_snr20db.wav",
+    "ground_truth": "turn left",
+    "noise_type": "machine",
+    "snr_db": 20,
+    "command": "turn left",
+    "file_stem": "turn-left",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/turn-left_2_office_snr-5db.wav",
+    "ground_truth": "turn left",
+    "noise_type": "office",
+    "snr_db": -5,
+    "command": "turn left",
+    "file_stem": "turn-left",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/turn-left_2_office_snr0db.wav",
+    "ground_truth": "turn left",
+    "noise_type": "office",
+    "snr_db": 0,
+    "command": "turn left",
+    "file_stem": "turn-left",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/turn-left_2_office_snr10db.wav",
+    "ground_truth": "turn left",
+    "noise_type": "office",
+    "snr_db": 10,
+    "command": "turn left",
+    "file_stem": "turn-left",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/turn-left_2_office_snr20db.wav",
+    "ground_truth": "turn left",
+    "noise_type": "office",
+    "snr_db": 20,
+    "command": "turn left",
+    "file_stem": "turn-left",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/turn-left_2_street_snr-5db.wav",
+    "ground_truth": "turn left",
+    "noise_type": "street",
+    "snr_db": -5,
+    "command": "turn left",
+    "file_stem": "turn-left",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/turn-left_2_street_snr0db.wav",
+    "ground_truth": "turn left",
+    "noise_type": "street",
+    "snr_db": 0,
+    "command": "turn left",
+    "file_stem": "turn-left",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/turn-left_2_street_snr10db.wav",
+    "ground_truth": "turn left",
+    "noise_type": "street",
+    "snr_db": 10,
+    "command": "turn left",
+    "file_stem": "turn-left",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/turn-left_2_street_snr20db.wav",
+    "ground_truth": "turn left",
+    "noise_type": "street",
+    "snr_db": 20,
+    "command": "turn left",
+    "file_stem": "turn-left",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/turn-left_3_crowd_snr-5db.wav",
+    "ground_truth": "turn left",
+    "noise_type": "crowd",
+    "snr_db": -5,
+    "command": "turn left",
+    "file_stem": "turn-left",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/turn-left_3_crowd_snr0db.wav",
+    "ground_truth": "turn left",
+    "noise_type": "crowd",
+    "snr_db": 0,
+    "command": "turn left",
+    "file_stem": "turn-left",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/turn-left_3_crowd_snr10db.wav",
+    "ground_truth": "turn left",
+    "noise_type": "crowd",
+    "snr_db": 10,
+    "command": "turn left",
+    "file_stem": "turn-left",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/turn-left_3_crowd_snr20db.wav",
+    "ground_truth": "turn left",
+    "noise_type": "crowd",
+    "snr_db": 20,
+    "command": "turn left",
+    "file_stem": "turn-left",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/turn-left_3_machine_snr-5db.wav",
+    "ground_truth": "turn left",
+    "noise_type": "machine",
+    "snr_db": -5,
+    "command": "turn left",
+    "file_stem": "turn-left",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/turn-left_3_machine_snr0db.wav",
+    "ground_truth": "turn left",
+    "noise_type": "machine",
+    "snr_db": 0,
+    "command": "turn left",
+    "file_stem": "turn-left",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/turn-left_3_machine_snr10db.wav",
+    "ground_truth": "turn left",
+    "noise_type": "machine",
+    "snr_db": 10,
+    "command": "turn left",
+    "file_stem": "turn-left",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/turn-left_3_machine_snr20db.wav",
+    "ground_truth": "turn left",
+    "noise_type": "machine",
+    "snr_db": 20,
+    "command": "turn left",
+    "file_stem": "turn-left",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/turn-left_3_office_snr-5db.wav",
+    "ground_truth": "turn left",
+    "noise_type": "office",
+    "snr_db": -5,
+    "command": "turn left",
+    "file_stem": "turn-left",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/turn-left_3_office_snr0db.wav",
+    "ground_truth": "turn left",
+    "noise_type": "office",
+    "snr_db": 0,
+    "command": "turn left",
+    "file_stem": "turn-left",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/turn-left_3_office_snr10db.wav",
+    "ground_truth": "turn left",
+    "noise_type": "office",
+    "snr_db": 10,
+    "command": "turn left",
+    "file_stem": "turn-left",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/turn-left_3_office_snr20db.wav",
+    "ground_truth": "turn left",
+    "noise_type": "office",
+    "snr_db": 20,
+    "command": "turn left",
+    "file_stem": "turn-left",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/turn-left_3_street_snr-5db.wav",
+    "ground_truth": "turn left",
+    "noise_type": "street",
+    "snr_db": -5,
+    "command": "turn left",
+    "file_stem": "turn-left",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/turn-left_3_street_snr0db.wav",
+    "ground_truth": "turn left",
+    "noise_type": "street",
+    "snr_db": 0,
+    "command": "turn left",
+    "file_stem": "turn-left",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/turn-left_3_street_snr10db.wav",
+    "ground_truth": "turn left",
+    "noise_type": "street",
+    "snr_db": 10,
+    "command": "turn left",
+    "file_stem": "turn-left",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/turn-left_3_street_snr20db.wav",
+    "ground_truth": "turn left",
+    "noise_type": "street",
+    "snr_db": 20,
+    "command": "turn left",
+    "file_stem": "turn-left",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/turn-right_1_crowd_snr-5db.wav",
+    "ground_truth": "turn right",
+    "noise_type": "crowd",
+    "snr_db": -5,
+    "command": "turn right",
+    "file_stem": "turn-right",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/turn-right_1_crowd_snr0db.wav",
+    "ground_truth": "turn right",
+    "noise_type": "crowd",
+    "snr_db": 0,
+    "command": "turn right",
+    "file_stem": "turn-right",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/turn-right_1_crowd_snr10db.wav",
+    "ground_truth": "turn right",
+    "noise_type": "crowd",
+    "snr_db": 10,
+    "command": "turn right",
+    "file_stem": "turn-right",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/turn-right_1_crowd_snr20db.wav",
+    "ground_truth": "turn right",
+    "noise_type": "crowd",
+    "snr_db": 20,
+    "command": "turn right",
+    "file_stem": "turn-right",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/turn-right_1_machine_snr-5db.wav",
+    "ground_truth": "turn right",
+    "noise_type": "machine",
+    "snr_db": -5,
+    "command": "turn right",
+    "file_stem": "turn-right",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/turn-right_1_machine_snr0db.wav",
+    "ground_truth": "turn right",
+    "noise_type": "machine",
+    "snr_db": 0,
+    "command": "turn right",
+    "file_stem": "turn-right",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/turn-right_1_machine_snr10db.wav",
+    "ground_truth": "turn right",
+    "noise_type": "machine",
+    "snr_db": 10,
+    "command": "turn right",
+    "file_stem": "turn-right",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/turn-right_1_machine_snr20db.wav",
+    "ground_truth": "turn right",
+    "noise_type": "machine",
+    "snr_db": 20,
+    "command": "turn right",
+    "file_stem": "turn-right",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/turn-right_1_office_snr-5db.wav",
+    "ground_truth": "turn right",
+    "noise_type": "office",
+    "snr_db": -5,
+    "command": "turn right",
+    "file_stem": "turn-right",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/turn-right_1_office_snr0db.wav",
+    "ground_truth": "turn right",
+    "noise_type": "office",
+    "snr_db": 0,
+    "command": "turn right",
+    "file_stem": "turn-right",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/turn-right_1_office_snr10db.wav",
+    "ground_truth": "turn right",
+    "noise_type": "office",
+    "snr_db": 10,
+    "command": "turn right",
+    "file_stem": "turn-right",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/turn-right_1_office_snr20db.wav",
+    "ground_truth": "turn right",
+    "noise_type": "office",
+    "snr_db": 20,
+    "command": "turn right",
+    "file_stem": "turn-right",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/turn-right_1_street_snr-5db.wav",
+    "ground_truth": "turn right",
+    "noise_type": "street",
+    "snr_db": -5,
+    "command": "turn right",
+    "file_stem": "turn-right",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/turn-right_1_street_snr0db.wav",
+    "ground_truth": "turn right",
+    "noise_type": "street",
+    "snr_db": 0,
+    "command": "turn right",
+    "file_stem": "turn-right",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/turn-right_1_street_snr10db.wav",
+    "ground_truth": "turn right",
+    "noise_type": "street",
+    "snr_db": 10,
+    "command": "turn right",
+    "file_stem": "turn-right",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/turn-right_1_street_snr20db.wav",
+    "ground_truth": "turn right",
+    "noise_type": "street",
+    "snr_db": 20,
+    "command": "turn right",
+    "file_stem": "turn-right",
+    "take": 1
+  },
+  {
+    "audio_path": "/root/test_data/turn-right_2_crowd_snr-5db.wav",
+    "ground_truth": "turn right",
+    "noise_type": "crowd",
+    "snr_db": -5,
+    "command": "turn right",
+    "file_stem": "turn-right",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/turn-right_2_crowd_snr0db.wav",
+    "ground_truth": "turn right",
+    "noise_type": "crowd",
+    "snr_db": 0,
+    "command": "turn right",
+    "file_stem": "turn-right",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/turn-right_2_crowd_snr10db.wav",
+    "ground_truth": "turn right",
+    "noise_type": "crowd",
+    "snr_db": 10,
+    "command": "turn right",
+    "file_stem": "turn-right",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/turn-right_2_crowd_snr20db.wav",
+    "ground_truth": "turn right",
+    "noise_type": "crowd",
+    "snr_db": 20,
+    "command": "turn right",
+    "file_stem": "turn-right",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/turn-right_2_machine_snr-5db.wav",
+    "ground_truth": "turn right",
+    "noise_type": "machine",
+    "snr_db": -5,
+    "command": "turn right",
+    "file_stem": "turn-right",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/turn-right_2_machine_snr0db.wav",
+    "ground_truth": "turn right",
+    "noise_type": "machine",
+    "snr_db": 0,
+    "command": "turn right",
+    "file_stem": "turn-right",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/turn-right_2_machine_snr10db.wav",
+    "ground_truth": "turn right",
+    "noise_type": "machine",
+    "snr_db": 10,
+    "command": "turn right",
+    "file_stem": "turn-right",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/turn-right_2_machine_snr20db.wav",
+    "ground_truth": "turn right",
+    "noise_type": "machine",
+    "snr_db": 20,
+    "command": "turn right",
+    "file_stem": "turn-right",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/turn-right_2_office_snr-5db.wav",
+    "ground_truth": "turn right",
+    "noise_type": "office",
+    "snr_db": -5,
+    "command": "turn right",
+    "file_stem": "turn-right",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/turn-right_2_office_snr0db.wav",
+    "ground_truth": "turn right",
+    "noise_type": "office",
+    "snr_db": 0,
+    "command": "turn right",
+    "file_stem": "turn-right",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/turn-right_2_office_snr10db.wav",
+    "ground_truth": "turn right",
+    "noise_type": "office",
+    "snr_db": 10,
+    "command": "turn right",
+    "file_stem": "turn-right",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/turn-right_2_office_snr20db.wav",
+    "ground_truth": "turn right",
+    "noise_type": "office",
+    "snr_db": 20,
+    "command": "turn right",
+    "file_stem": "turn-right",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/turn-right_2_street_snr-5db.wav",
+    "ground_truth": "turn right",
+    "noise_type": "street",
+    "snr_db": -5,
+    "command": "turn right",
+    "file_stem": "turn-right",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/turn-right_2_street_snr0db.wav",
+    "ground_truth": "turn right",
+    "noise_type": "street",
+    "snr_db": 0,
+    "command": "turn right",
+    "file_stem": "turn-right",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/turn-right_2_street_snr10db.wav",
+    "ground_truth": "turn right",
+    "noise_type": "street",
+    "snr_db": 10,
+    "command": "turn right",
+    "file_stem": "turn-right",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/turn-right_2_street_snr20db.wav",
+    "ground_truth": "turn right",
+    "noise_type": "street",
+    "snr_db": 20,
+    "command": "turn right",
+    "file_stem": "turn-right",
+    "take": 2
+  },
+  {
+    "audio_path": "/root/test_data/turn-right_3_crowd_snr-5db.wav",
+    "ground_truth": "turn right",
+    "noise_type": "crowd",
+    "snr_db": -5,
+    "command": "turn right",
+    "file_stem": "turn-right",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/turn-right_3_crowd_snr0db.wav",
+    "ground_truth": "turn right",
+    "noise_type": "crowd",
+    "snr_db": 0,
+    "command": "turn right",
+    "file_stem": "turn-right",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/turn-right_3_crowd_snr10db.wav",
+    "ground_truth": "turn right",
+    "noise_type": "crowd",
+    "snr_db": 10,
+    "command": "turn right",
+    "file_stem": "turn-right",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/turn-right_3_crowd_snr20db.wav",
+    "ground_truth": "turn right",
+    "noise_type": "crowd",
+    "snr_db": 20,
+    "command": "turn right",
+    "file_stem": "turn-right",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/turn-right_3_machine_snr-5db.wav",
+    "ground_truth": "turn right",
+    "noise_type": "machine",
+    "snr_db": -5,
+    "command": "turn right",
+    "file_stem": "turn-right",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/turn-right_3_machine_snr0db.wav",
+    "ground_truth": "turn right",
+    "noise_type": "machine",
+    "snr_db": 0,
+    "command": "turn right",
+    "file_stem": "turn-right",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/turn-right_3_machine_snr10db.wav",
+    "ground_truth": "turn right",
+    "noise_type": "machine",
+    "snr_db": 10,
+    "command": "turn right",
+    "file_stem": "turn-right",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/turn-right_3_machine_snr20db.wav",
+    "ground_truth": "turn right",
+    "noise_type": "machine",
+    "snr_db": 20,
+    "command": "turn right",
+    "file_stem": "turn-right",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/turn-right_3_office_snr-5db.wav",
+    "ground_truth": "turn right",
+    "noise_type": "office",
+    "snr_db": -5,
+    "command": "turn right",
+    "file_stem": "turn-right",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/turn-right_3_office_snr0db.wav",
+    "ground_truth": "turn right",
+    "noise_type": "office",
+    "snr_db": 0,
+    "command": "turn right",
+    "file_stem": "turn-right",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/turn-right_3_office_snr10db.wav",
+    "ground_truth": "turn right",
+    "noise_type": "office",
+    "snr_db": 10,
+    "command": "turn right",
+    "file_stem": "turn-right",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/turn-right_3_office_snr20db.wav",
+    "ground_truth": "turn right",
+    "noise_type": "office",
+    "snr_db": 20,
+    "command": "turn right",
+    "file_stem": "turn-right",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/turn-right_3_street_snr-5db.wav",
+    "ground_truth": "turn right",
+    "noise_type": "street",
+    "snr_db": -5,
+    "command": "turn right",
+    "file_stem": "turn-right",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/turn-right_3_street_snr0db.wav",
+    "ground_truth": "turn right",
+    "noise_type": "street",
+    "snr_db": 0,
+    "command": "turn right",
+    "file_stem": "turn-right",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/turn-right_3_street_snr10db.wav",
+    "ground_truth": "turn right",
+    "noise_type": "street",
+    "snr_db": 10,
+    "command": "turn right",
+    "file_stem": "turn-right",
+    "take": 3
+  },
+  {
+    "audio_path": "/root/test_data/turn-right_3_street_snr20db.wav",
+    "ground_truth": "turn right",
+    "noise_type": "street",
+    "snr_db": 20,
+    "command": "turn right",
+    "file_stem": "turn-right",
     "take": 3
   }
 ]
